@@ -1,0 +1,2161 @@
+model,setting,split_seed,run_seed,videoId,tn,fp,fn,tp
+Bangla-Bert-Base,context,0,7,2jRtDDXJMgk,35,16,7,86
+Bangla-Bert-Base,context,0,7,3HMGbsKXVTQ,61,14,15,37
+Bangla-Bert-Base,context,0,7,5dG8tT87yw8,343,210,58,700
+Bangla-Bert-Base,context,0,7,6UWavQM5Y48,406,46,38,105
+Bangla-Bert-Base,context,0,7,9Itykg6EntI,103,35,41,207
+Bangla-Bert-Base,context,0,7,C3IP88UdTXM,69,13,7,25
+Bangla-Bert-Base,context,0,7,C6WT8dEpHuA,130,128,32,388
+Bangla-Bert-Base,context,0,7,HdEhGZVUnJk,326,60,47,244
+Bangla-Bert-Base,context,0,7,OkeUG12Xqac,137,34,25,207
+Bangla-Bert-Base,context,0,7,QSU9xsQq38M,42,19,11,40
+Bangla-Bert-Base,context,0,7,_41lgrQJZzU,105,120,150,537
+Bangla-Bert-Base,context,0,7,aaOQ_4CrlQo,101,35,70,581
+Bangla-Bert-Base,context,0,7,dL3CrQfYfms,274,127,105,598
+Bangla-Bert-Base,context,0,7,iUfJOp1C6l0,108,50,29,51
+Bangla-Bert-Base,context,0,7,mA-hGlHuNCY,88,53,58,377
+Bangla-Bert-Base,context,0,7,mA9rhOUG-tc,93,37,28,188
+Bangla-Bert-Base,context,0,7,o5pdVVI8JAs,177,62,59,130
+Bangla-Bert-Base,context,0,7,tUwJ8oSgF0s,12,9,8,57
+Bangla-Bert-Base,context,0,7,v4rFykrH0qk,28,25,25,117
+Bangla-Bert-Base,context,0,7,zdYKroNWdok,216,93,89,349
+Bangla-Bert-Base,context,0,12,2jRtDDXJMgk,36,15,6,87
+Bangla-Bert-Base,context,0,12,3HMGbsKXVTQ,50,25,15,37
+Bangla-Bert-Base,context,0,12,5dG8tT87yw8,350,203,64,694
+Bangla-Bert-Base,context,0,12,6UWavQM5Y48,425,27,43,100
+Bangla-Bert-Base,context,0,12,9Itykg6EntI,101,37,37,211
+Bangla-Bert-Base,context,0,12,C3IP88UdTXM,69,13,10,22
+Bangla-Bert-Base,context,0,12,C6WT8dEpHuA,141,117,48,372
+Bangla-Bert-Base,context,0,12,HdEhGZVUnJk,320,66,52,239
+Bangla-Bert-Base,context,0,12,OkeUG12Xqac,137,34,28,204
+Bangla-Bert-Base,context,0,12,QSU9xsQq38M,45,16,10,41
+Bangla-Bert-Base,context,0,12,_41lgrQJZzU,112,113,156,531
+Bangla-Bert-Base,context,0,12,aaOQ_4CrlQo,110,26,103,548
+Bangla-Bert-Base,context,0,12,dL3CrQfYfms,268,133,109,594
+Bangla-Bert-Base,context,0,12,iUfJOp1C6l0,113,45,29,51
+Bangla-Bert-Base,context,0,12,mA-hGlHuNCY,91,50,51,384
+Bangla-Bert-Base,context,0,12,mA9rhOUG-tc,93,37,32,184
+Bangla-Bert-Base,context,0,12,o5pdVVI8JAs,194,45,57,132
+Bangla-Bert-Base,context,0,12,tUwJ8oSgF0s,10,11,7,58
+Bangla-Bert-Base,context,0,12,v4rFykrH0qk,25,28,24,118
+Bangla-Bert-Base,context,0,12,zdYKroNWdok,185,124,59,379
+Bangla-Bert-Base,context,0,51,2jRtDDXJMgk,37,14,4,89
+Bangla-Bert-Base,context,0,51,3HMGbsKXVTQ,57,18,13,39
+Bangla-Bert-Base,context,0,51,5dG8tT87yw8,360,193,92,666
+Bangla-Bert-Base,context,0,51,6UWavQM5Y48,418,34,36,107
+Bangla-Bert-Base,context,0,51,9Itykg6EntI,100,38,36,212
+Bangla-Bert-Base,context,0,51,C3IP88UdTXM,71,11,9,23
+Bangla-Bert-Base,context,0,51,C6WT8dEpHuA,149,109,52,368
+Bangla-Bert-Base,context,0,51,HdEhGZVUnJk,328,58,55,236
+Bangla-Bert-Base,context,0,51,OkeUG12Xqac,140,31,24,208
+Bangla-Bert-Base,context,0,51,QSU9xsQq38M,45,16,12,39
+Bangla-Bert-Base,context,0,51,_41lgrQJZzU,107,118,128,559
+Bangla-Bert-Base,context,0,51,aaOQ_4CrlQo,101,35,95,556
+Bangla-Bert-Base,context,0,51,dL3CrQfYfms,281,120,110,593
+Bangla-Bert-Base,context,0,51,iUfJOp1C6l0,114,44,32,48
+Bangla-Bert-Base,context,0,51,mA-hGlHuNCY,92,49,52,383
+Bangla-Bert-Base,context,0,51,mA9rhOUG-tc,86,44,27,189
+Bangla-Bert-Base,context,0,51,o5pdVVI8JAs,185,54,62,127
+Bangla-Bert-Base,context,0,51,tUwJ8oSgF0s,13,8,12,53
+Bangla-Bert-Base,context,0,51,v4rFykrH0qk,31,22,33,109
+Bangla-Bert-Base,context,0,51,zdYKroNWdok,197,112,62,376
+Bangla-Bert-Base,context,42,7,3HMGbsKXVTQ,47,28,8,44
+Bangla-Bert-Base,context,42,7,7BSKyDBYhoQ,17,6,15,78
+Bangla-Bert-Base,context,42,7,8JZHXUY_ZS0,291,70,180,440
+Bangla-Bert-Base,context,42,7,AFOJysjyOTw,412,109,26,96
+Bangla-Bert-Base,context,42,7,BXzPCy2jW3Y,51,55,25,404
+Bangla-Bert-Base,context,42,7,C3IP88UdTXM,73,9,10,22
+Bangla-Bert-Base,context,42,7,H6S8bmEkg5I,176,166,62,649
+Bangla-Bert-Base,context,42,7,Iplto7-fdjY,74,14,21,47
+Bangla-Bert-Base,context,42,7,Q-FDhqGAIiQ,89,36,17,70
+Bangla-Bert-Base,context,42,7,XMWLrxD9CT0,26,11,16,68
+Bangla-Bert-Base,context,42,7,_41lgrQJZzU,92,133,124,563
+Bangla-Bert-Base,context,42,7,_FufZXYPRIY,88,113,73,633
+Bangla-Bert-Base,context,42,7,aaOQ_4CrlQo,74,62,39,612
+Bangla-Bert-Base,context,42,7,eSdVn64a09w,31,20,13,87
+Bangla-Bert-Base,context,42,7,j4VDOFet49E,113,98,20,138
+Bangla-Bert-Base,context,42,7,jx-f3p8Nve0,149,72,43,186
+Bangla-Bert-Base,context,42,7,ksqJer25Lkk,272,150,146,390
+Bangla-Bert-Base,context,42,7,o5pdVVI8JAs,186,53,56,133
+Bangla-Bert-Base,context,42,7,yi5Cxshlzuo,93,67,28,142
+Bangla-Bert-Base,context,42,7,zdYKroNWdok,213,96,87,351
+Bangla-Bert-Base,context,42,12,3HMGbsKXVTQ,47,28,9,43
+Bangla-Bert-Base,context,42,12,7BSKyDBYhoQ,17,6,14,79
+Bangla-Bert-Base,context,42,12,8JZHXUY_ZS0,257,104,133,487
+Bangla-Bert-Base,context,42,12,AFOJysjyOTw,417,104,25,97
+Bangla-Bert-Base,context,42,12,BXzPCy2jW3Y,61,45,24,405
+Bangla-Bert-Base,context,42,12,C3IP88UdTXM,70,12,8,24
+Bangla-Bert-Base,context,42,12,H6S8bmEkg5I,193,149,78,633
+Bangla-Bert-Base,context,42,12,Iplto7-fdjY,71,17,22,46
+Bangla-Bert-Base,context,42,12,Q-FDhqGAIiQ,90,35,20,67
+Bangla-Bert-Base,context,42,12,XMWLrxD9CT0,27,10,8,76
+Bangla-Bert-Base,context,42,12,_41lgrQJZzU,103,122,133,554
+Bangla-Bert-Base,context,42,12,_FufZXYPRIY,94,107,67,639
+Bangla-Bert-Base,context,42,12,aaOQ_4CrlQo,95,41,50,601
+Bangla-Bert-Base,context,42,12,eSdVn64a09w,32,19,12,88
+Bangla-Bert-Base,context,42,12,j4VDOFet49E,133,78,29,129
+Bangla-Bert-Base,context,42,12,jx-f3p8Nve0,132,89,37,192
+Bangla-Bert-Base,context,42,12,ksqJer25Lkk,278,144,136,400
+Bangla-Bert-Base,context,42,12,o5pdVVI8JAs,177,62,58,131
+Bangla-Bert-Base,context,42,12,yi5Cxshlzuo,88,72,23,147
+Bangla-Bert-Base,context,42,12,zdYKroNWdok,220,89,87,351
+Bangla-Bert-Base,context,42,51,3HMGbsKXVTQ,53,22,10,42
+Bangla-Bert-Base,context,42,51,7BSKyDBYhoQ,17,6,15,78
+Bangla-Bert-Base,context,42,51,8JZHXUY_ZS0,289,72,176,444
+Bangla-Bert-Base,context,42,51,AFOJysjyOTw,413,108,22,100
+Bangla-Bert-Base,context,42,51,BXzPCy2jW3Y,55,51,27,402
+Bangla-Bert-Base,context,42,51,C3IP88UdTXM,72,10,8,24
+Bangla-Bert-Base,context,42,51,H6S8bmEkg5I,168,174,65,646
+Bangla-Bert-Base,context,42,51,Iplto7-fdjY,70,18,21,47
+Bangla-Bert-Base,context,42,51,Q-FDhqGAIiQ,85,40,15,72
+Bangla-Bert-Base,context,42,51,XMWLrxD9CT0,25,12,10,74
+Bangla-Bert-Base,context,42,51,_41lgrQJZzU,115,110,145,542
+Bangla-Bert-Base,context,42,51,_FufZXYPRIY,115,86,72,634
+Bangla-Bert-Base,context,42,51,aaOQ_4CrlQo,95,41,71,580
+Bangla-Bert-Base,context,42,51,eSdVn64a09w,32,19,13,87
+Bangla-Bert-Base,context,42,51,j4VDOFet49E,127,84,32,126
+Bangla-Bert-Base,context,42,51,jx-f3p8Nve0,140,81,35,194
+Bangla-Bert-Base,context,42,51,ksqJer25Lkk,281,141,142,394
+Bangla-Bert-Base,context,42,51,o5pdVVI8JAs,186,53,58,131
+Bangla-Bert-Base,context,42,51,yi5Cxshlzuo,99,61,25,145
+Bangla-Bert-Base,context,42,51,zdYKroNWdok,225,84,87,351
+Bangla-Bert-Base,context,85,7,2eCmv5pY_Vs,91,83,82,320
+Bangla-Bert-Base,context,85,7,3HMGbsKXVTQ,54,21,11,41
+Bangla-Bert-Base,context,85,7,AFOJysjyOTw,403,118,22,100
+Bangla-Bert-Base,context,85,7,BXzPCy2jW3Y,70,36,40,389
+Bangla-Bert-Base,context,85,7,Bvv8V2MCsLs,207,50,37,116
+Bangla-Bert-Base,context,85,7,C3IP88UdTXM,74,8,8,24
+Bangla-Bert-Base,context,85,7,H6S8bmEkg5I,191,151,77,634
+Bangla-Bert-Base,context,85,7,IrTFrS2AhLU,459,27,96,121
+Bangla-Bert-Base,context,85,7,KaxZ6WkiMyo,34,10,28,187
+Bangla-Bert-Base,context,85,7,QSU9xsQq38M,50,11,11,40
+Bangla-Bert-Base,context,85,7,TVwFdBkyJc8,83,43,48,527
+Bangla-Bert-Base,context,85,7,aexEIN9BY6w,66,24,32,99
+Bangla-Bert-Base,context,85,7,gZmMyrofgdw,288,46,97,235
+Bangla-Bert-Base,context,85,7,l69ZckU1DVo,103,13,7,22
+Bangla-Bert-Base,context,85,7,lRm3KH2zoCM,81,44,78,803
+Bangla-Bert-Base,context,85,7,mA-hGlHuNCY,100,41,58,377
+Bangla-Bert-Base,context,85,7,o5pdVVI8JAs,205,34,80,109
+Bangla-Bert-Base,context,85,7,rFnDk9oC9-g,76,40,35,162
+Bangla-Bert-Base,context,85,7,tYmRHHEb1Yo,208,116,61,422
+Bangla-Bert-Base,context,85,7,yRYNZM_zXxs,103,55,116,289
+Bangla-Bert-Base,context,85,12,2eCmv5pY_Vs,97,77,92,310
+Bangla-Bert-Base,context,85,12,3HMGbsKXVTQ,54,21,10,42
+Bangla-Bert-Base,context,85,12,AFOJysjyOTw,418,103,30,92
+Bangla-Bert-Base,context,85,12,BXzPCy2jW3Y,63,43,33,396
+Bangla-Bert-Base,context,85,12,Bvv8V2MCsLs,204,53,27,126
+Bangla-Bert-Base,context,85,12,C3IP88UdTXM,75,7,7,25
+Bangla-Bert-Base,context,85,12,H6S8bmEkg5I,200,142,98,613
+Bangla-Bert-Base,context,85,12,IrTFrS2AhLU,441,45,79,138
+Bangla-Bert-Base,context,85,12,KaxZ6WkiMyo,35,9,33,182
+Bangla-Bert-Base,context,85,12,QSU9xsQq38M,46,15,11,40
+Bangla-Bert-Base,context,85,12,TVwFdBkyJc8,79,47,59,516
+Bangla-Bert-Base,context,85,12,aexEIN9BY6w,65,25,29,102
+Bangla-Bert-Base,context,85,12,gZmMyrofgdw,247,87,76,256
+Bangla-Bert-Base,context,85,12,l69ZckU1DVo,107,9,6,23
+Bangla-Bert-Base,context,85,12,lRm3KH2zoCM,77,48,65,816
+Bangla-Bert-Base,context,85,12,mA-hGlHuNCY,100,41,71,364
+Bangla-Bert-Base,context,85,12,o5pdVVI8JAs,192,47,68,121
+Bangla-Bert-Base,context,85,12,rFnDk9oC9-g,84,32,38,159
+Bangla-Bert-Base,context,85,12,tYmRHHEb1Yo,231,93,77,406
+Bangla-Bert-Base,context,85,12,yRYNZM_zXxs,111,47,149,256
+Bangla-Bert-Base,context,85,51,2eCmv5pY_Vs,95,79,86,316
+Bangla-Bert-Base,context,85,51,3HMGbsKXVTQ,58,17,12,40
+Bangla-Bert-Base,context,85,51,AFOJysjyOTw,413,108,29,93
+Bangla-Bert-Base,context,85,51,BXzPCy2jW3Y,68,38,45,384
+Bangla-Bert-Base,context,85,51,Bvv8V2MCsLs,209,48,37,116
+Bangla-Bert-Base,context,85,51,C3IP88UdTXM,74,8,8,24
+Bangla-Bert-Base,context,85,51,H6S8bmEkg5I,205,137,129,582
+Bangla-Bert-Base,context,85,51,IrTFrS2AhLU,430,56,70,147
+Bangla-Bert-Base,context,85,51,KaxZ6WkiMyo,35,9,31,184
+Bangla-Bert-Base,context,85,51,QSU9xsQq38M,42,19,10,41
+Bangla-Bert-Base,context,85,51,TVwFdBkyJc8,93,33,85,490
+Bangla-Bert-Base,context,85,51,aexEIN9BY6w,63,27,17,114
+Bangla-Bert-Base,context,85,51,gZmMyrofgdw,280,54,109,223
+Bangla-Bert-Base,context,85,51,l69ZckU1DVo,100,16,6,23
+Bangla-Bert-Base,context,85,51,lRm3KH2zoCM,89,36,83,798
+Bangla-Bert-Base,context,85,51,mA-hGlHuNCY,93,48,67,368
+Bangla-Bert-Base,context,85,51,o5pdVVI8JAs,197,42,69,120
+Bangla-Bert-Base,context,85,51,rFnDk9oC9-g,75,41,28,169
+Bangla-Bert-Base,context,85,51,tYmRHHEb1Yo,218,106,57,426
+Bangla-Bert-Base,context,85,51,yRYNZM_zXxs,109,49,129,276
+Bangla-Bert-Base,context_free,0,7,2jRtDDXJMgk,42,9,13,80
+Bangla-Bert-Base,context_free,0,7,3HMGbsKXVTQ,60,15,16,36
+Bangla-Bert-Base,context_free,0,7,5dG8tT87yw8,374,179,108,650
+Bangla-Bert-Base,context_free,0,7,6UWavQM5Y48,411,41,45,98
+Bangla-Bert-Base,context_free,0,7,9Itykg6EntI,103,35,35,213
+Bangla-Bert-Base,context_free,0,7,C3IP88UdTXM,71,11,9,23
+Bangla-Bert-Base,context_free,0,7,C6WT8dEpHuA,170,88,62,358
+Bangla-Bert-Base,context_free,0,7,HdEhGZVUnJk,330,56,59,232
+Bangla-Bert-Base,context_free,0,7,OkeUG12Xqac,144,27,35,197
+Bangla-Bert-Base,context_free,0,7,QSU9xsQq38M,44,17,10,41
+Bangla-Bert-Base,context_free,0,7,_41lgrQJZzU,120,105,187,500
+Bangla-Bert-Base,context_free,0,7,aaOQ_4CrlQo,112,24,125,526
+Bangla-Bert-Base,context_free,0,7,dL3CrQfYfms,291,110,171,532
+Bangla-Bert-Base,context_free,0,7,iUfJOp1C6l0,104,54,25,55
+Bangla-Bert-Base,context_free,0,7,mA-hGlHuNCY,92,49,50,385
+Bangla-Bert-Base,context_free,0,7,mA9rhOUG-tc,104,26,36,180
+Bangla-Bert-Base,context_free,0,7,o5pdVVI8JAs,185,54,52,137
+Bangla-Bert-Base,context_free,0,7,tUwJ8oSgF0s,15,6,14,51
+Bangla-Bert-Base,context_free,0,7,v4rFykrH0qk,37,16,33,109
+Bangla-Bert-Base,context_free,0,7,zdYKroNWdok,210,99,84,354
+Bangla-Bert-Base,context_free,0,12,2jRtDDXJMgk,35,16,9,84
+Bangla-Bert-Base,context_free,0,12,3HMGbsKXVTQ,53,22,12,40
+Bangla-Bert-Base,context_free,0,12,5dG8tT87yw8,360,193,89,669
+Bangla-Bert-Base,context_free,0,12,6UWavQM5Y48,404,48,43,100
+Bangla-Bert-Base,context_free,0,12,9Itykg6EntI,99,39,26,222
+Bangla-Bert-Base,context_free,0,12,C3IP88UdTXM,69,13,5,27
+Bangla-Bert-Base,context_free,0,12,C6WT8dEpHuA,152,106,47,373
+Bangla-Bert-Base,context_free,0,12,HdEhGZVUnJk,318,68,60,231
+Bangla-Bert-Base,context_free,0,12,OkeUG12Xqac,135,36,21,211
+Bangla-Bert-Base,context_free,0,12,QSU9xsQq38M,46,15,8,43
+Bangla-Bert-Base,context_free,0,12,_41lgrQJZzU,115,110,167,520
+Bangla-Bert-Base,context_free,0,12,aaOQ_4CrlQo,110,26,123,528
+Bangla-Bert-Base,context_free,0,12,dL3CrQfYfms,279,122,116,587
+Bangla-Bert-Base,context_free,0,12,iUfJOp1C6l0,99,59,28,52
+Bangla-Bert-Base,context_free,0,12,mA-hGlHuNCY,87,54,49,386
+Bangla-Bert-Base,context_free,0,12,mA9rhOUG-tc,98,32,31,185
+Bangla-Bert-Base,context_free,0,12,o5pdVVI8JAs,170,69,51,138
+Bangla-Bert-Base,context_free,0,12,tUwJ8oSgF0s,13,8,8,57
+Bangla-Bert-Base,context_free,0,12,v4rFykrH0qk,35,18,28,114
+Bangla-Bert-Base,context_free,0,12,zdYKroNWdok,197,112,62,376
+Bangla-Bert-Base,context_free,0,51,2jRtDDXJMgk,37,14,8,85
+Bangla-Bert-Base,context_free,0,51,3HMGbsKXVTQ,58,17,13,39
+Bangla-Bert-Base,context_free,0,51,5dG8tT87yw8,356,197,78,680
+Bangla-Bert-Base,context_free,0,51,6UWavQM5Y48,388,64,35,108
+Bangla-Bert-Base,context_free,0,51,9Itykg6EntI,97,41,34,214
+Bangla-Bert-Base,context_free,0,51,C3IP88UdTXM,70,12,8,24
+Bangla-Bert-Base,context_free,0,51,C6WT8dEpHuA,160,98,45,375
+Bangla-Bert-Base,context_free,0,51,HdEhGZVUnJk,319,67,49,242
+Bangla-Bert-Base,context_free,0,51,OkeUG12Xqac,138,33,15,217
+Bangla-Bert-Base,context_free,0,51,QSU9xsQq38M,45,16,8,43
+Bangla-Bert-Base,context_free,0,51,_41lgrQJZzU,122,103,175,512
+Bangla-Bert-Base,context_free,0,51,aaOQ_4CrlQo,103,33,120,531
+Bangla-Bert-Base,context_free,0,51,dL3CrQfYfms,282,119,110,593
+Bangla-Bert-Base,context_free,0,51,iUfJOp1C6l0,102,56,29,51
+Bangla-Bert-Base,context_free,0,51,mA-hGlHuNCY,90,51,52,383
+Bangla-Bert-Base,context_free,0,51,mA9rhOUG-tc,92,38,23,193
+Bangla-Bert-Base,context_free,0,51,o5pdVVI8JAs,167,72,44,145
+Bangla-Bert-Base,context_free,0,51,tUwJ8oSgF0s,13,8,8,57
+Bangla-Bert-Base,context_free,0,51,v4rFykrH0qk,36,17,34,108
+Bangla-Bert-Base,context_free,0,51,zdYKroNWdok,203,106,75,363
+Bangla-Bert-Base,context_free,42,7,3HMGbsKXVTQ,49,26,9,43
+Bangla-Bert-Base,context_free,42,7,7BSKyDBYhoQ,17,6,11,82
+Bangla-Bert-Base,context_free,42,7,8JZHXUY_ZS0,260,101,148,472
+Bangla-Bert-Base,context_free,42,7,AFOJysjyOTw,420,101,22,100
+Bangla-Bert-Base,context_free,42,7,BXzPCy2jW3Y,63,43,43,386
+Bangla-Bert-Base,context_free,42,7,C3IP88UdTXM,72,10,6,26
+Bangla-Bert-Base,context_free,42,7,H6S8bmEkg5I,212,130,153,558
+Bangla-Bert-Base,context_free,42,7,Iplto7-fdjY,65,23,18,50
+Bangla-Bert-Base,context_free,42,7,Q-FDhqGAIiQ,91,34,11,76
+Bangla-Bert-Base,context_free,42,7,XMWLrxD9CT0,29,8,10,74
+Bangla-Bert-Base,context_free,42,7,_41lgrQJZzU,120,105,159,528
+Bangla-Bert-Base,context_free,42,7,_FufZXYPRIY,134,67,113,593
+Bangla-Bert-Base,context_free,42,7,aaOQ_4CrlQo,97,39,94,557
+Bangla-Bert-Base,context_free,42,7,eSdVn64a09w,28,23,13,87
+Bangla-Bert-Base,context_free,42,7,j4VDOFet49E,128,83,31,127
+Bangla-Bert-Base,context_free,42,7,jx-f3p8Nve0,147,74,39,190
+Bangla-Bert-Base,context_free,42,7,ksqJer25Lkk,264,158,143,393
+Bangla-Bert-Base,context_free,42,7,o5pdVVI8JAs,172,67,48,141
+Bangla-Bert-Base,context_free,42,7,yi5Cxshlzuo,113,47,37,133
+Bangla-Bert-Base,context_free,42,7,zdYKroNWdok,202,107,72,366
+Bangla-Bert-Base,context_free,42,12,3HMGbsKXVTQ,55,20,17,35
+Bangla-Bert-Base,context_free,42,12,7BSKyDBYhoQ,18,5,15,78
+Bangla-Bert-Base,context_free,42,12,8JZHXUY_ZS0,273,88,162,458
+Bangla-Bert-Base,context_free,42,12,AFOJysjyOTw,416,105,24,98
+Bangla-Bert-Base,context_free,42,12,BXzPCy2jW3Y,67,39,58,371
+Bangla-Bert-Base,context_free,42,12,C3IP88UdTXM,70,12,9,23
+Bangla-Bert-Base,context_free,42,12,H6S8bmEkg5I,230,112,159,552
+Bangla-Bert-Base,context_free,42,12,Iplto7-fdjY,68,20,21,47
+Bangla-Bert-Base,context_free,42,12,Q-FDhqGAIiQ,97,28,20,67
+Bangla-Bert-Base,context_free,42,12,XMWLrxD9CT0,25,12,10,74
+Bangla-Bert-Base,context_free,42,12,_41lgrQJZzU,127,98,175,512
+Bangla-Bert-Base,context_free,42,12,_FufZXYPRIY,140,61,130,576
+Bangla-Bert-Base,context_free,42,12,aaOQ_4CrlQo,110,26,108,543
+Bangla-Bert-Base,context_free,42,12,eSdVn64a09w,35,16,14,86
+Bangla-Bert-Base,context_free,42,12,j4VDOFet49E,133,78,31,127
+Bangla-Bert-Base,context_free,42,12,jx-f3p8Nve0,142,79,33,196
+Bangla-Bert-Base,context_free,42,12,ksqJer25Lkk,277,145,145,391
+Bangla-Bert-Base,context_free,42,12,o5pdVVI8JAs,179,60,50,139
+Bangla-Bert-Base,context_free,42,12,yi5Cxshlzuo,115,45,38,132
+Bangla-Bert-Base,context_free,42,12,zdYKroNWdok,222,87,82,356
+Bangla-Bert-Base,context_free,42,51,3HMGbsKXVTQ,58,17,13,39
+Bangla-Bert-Base,context_free,42,51,7BSKyDBYhoQ,18,5,14,79
+Bangla-Bert-Base,context_free,42,51,8JZHXUY_ZS0,266,95,146,474
+Bangla-Bert-Base,context_free,42,51,AFOJysjyOTw,421,100,24,98
+Bangla-Bert-Base,context_free,42,51,BXzPCy2jW3Y,67,39,46,383
+Bangla-Bert-Base,context_free,42,51,C3IP88UdTXM,71,11,6,26
+Bangla-Bert-Base,context_free,42,51,H6S8bmEkg5I,220,122,139,572
+Bangla-Bert-Base,context_free,42,51,Iplto7-fdjY,69,19,18,50
+Bangla-Bert-Base,context_free,42,51,Q-FDhqGAIiQ,94,31,20,67
+Bangla-Bert-Base,context_free,42,51,XMWLrxD9CT0,26,11,9,75
+Bangla-Bert-Base,context_free,42,51,_41lgrQJZzU,129,96,185,502
+Bangla-Bert-Base,context_free,42,51,_FufZXYPRIY,140,61,127,579
+Bangla-Bert-Base,context_free,42,51,aaOQ_4CrlQo,109,27,106,545
+Bangla-Bert-Base,context_free,42,51,eSdVn64a09w,33,18,12,88
+Bangla-Bert-Base,context_free,42,51,j4VDOFet49E,135,76,26,132
+Bangla-Bert-Base,context_free,42,51,jx-f3p8Nve0,152,69,38,191
+Bangla-Bert-Base,context_free,42,51,ksqJer25Lkk,275,147,138,398
+Bangla-Bert-Base,context_free,42,51,o5pdVVI8JAs,175,64,49,140
+Bangla-Bert-Base,context_free,42,51,yi5Cxshlzuo,113,47,34,136
+Bangla-Bert-Base,context_free,42,51,zdYKroNWdok,215,94,78,360
+Bangla-Bert-Base,context_free,85,7,2eCmv5pY_Vs,101,73,90,312
+Bangla-Bert-Base,context_free,85,7,3HMGbsKXVTQ,53,22,12,40
+Bangla-Bert-Base,context_free,85,7,AFOJysjyOTw,414,107,22,100
+Bangla-Bert-Base,context_free,85,7,BXzPCy2jW3Y,67,39,47,382
+Bangla-Bert-Base,context_free,85,7,Bvv8V2MCsLs,201,56,26,127
+Bangla-Bert-Base,context_free,85,7,C3IP88UdTXM,70,12,6,26
+Bangla-Bert-Base,context_free,85,7,H6S8bmEkg5I,233,109,167,544
+Bangla-Bert-Base,context_free,85,7,IrTFrS2AhLU,369,117,34,183
+Bangla-Bert-Base,context_free,85,7,KaxZ6WkiMyo,35,9,24,191
+Bangla-Bert-Base,context_free,85,7,QSU9xsQq38M,42,19,9,42
+Bangla-Bert-Base,context_free,85,7,TVwFdBkyJc8,87,39,62,513
+Bangla-Bert-Base,context_free,85,7,aexEIN9BY6w,63,27,18,113
+Bangla-Bert-Base,context_free,85,7,gZmMyrofgdw,255,79,73,259
+Bangla-Bert-Base,context_free,85,7,l69ZckU1DVo,87,29,5,24
+Bangla-Bert-Base,context_free,85,7,lRm3KH2zoCM,85,40,72,809
+Bangla-Bert-Base,context_free,85,7,mA-hGlHuNCY,95,46,57,378
+Bangla-Bert-Base,context_free,85,7,o5pdVVI8JAs,174,65,58,131
+Bangla-Bert-Base,context_free,85,7,rFnDk9oC9-g,86,30,39,158
+Bangla-Bert-Base,context_free,85,7,tYmRHHEb1Yo,237,87,75,408
+Bangla-Bert-Base,context_free,85,7,yRYNZM_zXxs,113,45,133,272
+Bangla-Bert-Base,context_free,85,12,2eCmv5pY_Vs,87,87,91,311
+Bangla-Bert-Base,context_free,85,12,3HMGbsKXVTQ,53,22,13,39
+Bangla-Bert-Base,context_free,85,12,AFOJysjyOTw,398,123,20,102
+Bangla-Bert-Base,context_free,85,12,BXzPCy2jW3Y,66,40,33,396
+Bangla-Bert-Base,context_free,85,12,Bvv8V2MCsLs,193,64,28,125
+Bangla-Bert-Base,context_free,85,12,C3IP88UdTXM,72,10,4,28
+Bangla-Bert-Base,context_free,85,12,H6S8bmEkg5I,225,117,134,577
+Bangla-Bert-Base,context_free,85,12,IrTFrS2AhLU,371,115,27,190
+Bangla-Bert-Base,context_free,85,12,KaxZ6WkiMyo,32,12,23,192
+Bangla-Bert-Base,context_free,85,12,QSU9xsQq38M,42,19,7,44
+Bangla-Bert-Base,context_free,85,12,TVwFdBkyJc8,86,40,52,523
+Bangla-Bert-Base,context_free,85,12,aexEIN9BY6w,61,29,18,113
+Bangla-Bert-Base,context_free,85,12,gZmMyrofgdw,243,91,65,267
+Bangla-Bert-Base,context_free,85,12,l69ZckU1DVo,89,27,4,25
+Bangla-Bert-Base,context_free,85,12,lRm3KH2zoCM,74,51,58,823
+Bangla-Bert-Base,context_free,85,12,mA-hGlHuNCY,94,47,53,382
+Bangla-Bert-Base,context_free,85,12,o5pdVVI8JAs,170,69,48,141
+Bangla-Bert-Base,context_free,85,12,rFnDk9oC9-g,85,31,36,161
+Bangla-Bert-Base,context_free,85,12,tYmRHHEb1Yo,225,99,74,409
+Bangla-Bert-Base,context_free,85,12,yRYNZM_zXxs,110,48,132,273
+Bangla-Bert-Base,context_free,85,51,2eCmv5pY_Vs,90,84,90,312
+Bangla-Bert-Base,context_free,85,51,3HMGbsKXVTQ,57,18,13,39
+Bangla-Bert-Base,context_free,85,51,AFOJysjyOTw,423,98,25,97
+Bangla-Bert-Base,context_free,85,51,BXzPCy2jW3Y,68,38,49,380
+Bangla-Bert-Base,context_free,85,51,Bvv8V2MCsLs,206,51,29,124
+Bangla-Bert-Base,context_free,85,51,C3IP88UdTXM,71,11,6,26
+Bangla-Bert-Base,context_free,85,51,H6S8bmEkg5I,230,112,156,555
+Bangla-Bert-Base,context_free,85,51,IrTFrS2AhLU,368,118,30,187
+Bangla-Bert-Base,context_free,85,51,KaxZ6WkiMyo,33,11,19,196
+Bangla-Bert-Base,context_free,85,51,QSU9xsQq38M,44,17,9,42
+Bangla-Bert-Base,context_free,85,51,TVwFdBkyJc8,91,35,69,506
+Bangla-Bert-Base,context_free,85,51,aexEIN9BY6w,62,28,19,112
+Bangla-Bert-Base,context_free,85,51,gZmMyrofgdw,252,82,85,247
+Bangla-Bert-Base,context_free,85,51,l69ZckU1DVo,88,28,4,25
+Bangla-Bert-Base,context_free,85,51,lRm3KH2zoCM,84,41,69,812
+Bangla-Bert-Base,context_free,85,51,mA-hGlHuNCY,94,47,62,373
+Bangla-Bert-Base,context_free,85,51,o5pdVVI8JAs,177,62,53,136
+Bangla-Bert-Base,context_free,85,51,rFnDk9oC9-g,87,29,41,156
+Bangla-Bert-Base,context_free,85,51,tYmRHHEb1Yo,242,82,77,406
+Bangla-Bert-Base,context_free,85,51,yRYNZM_zXxs,111,47,134,271
+BanglaBERT,context,0,7,2jRtDDXJMgk,43,8,4,89
+BanglaBERT,context,0,7,3HMGbsKXVTQ,59,16,9,43
+BanglaBERT,context,0,7,5dG8tT87yw8,406,147,74,684
+BanglaBERT,context,0,7,6UWavQM5Y48,425,27,26,117
+BanglaBERT,context,0,7,9Itykg6EntI,109,29,18,230
+BanglaBERT,context,0,7,C3IP88UdTXM,77,5,3,29
+BanglaBERT,context,0,7,C6WT8dEpHuA,173,85,23,397
+BanglaBERT,context,0,7,HdEhGZVUnJk,352,34,40,251
+BanglaBERT,context,0,7,OkeUG12Xqac,140,31,8,224
+BanglaBERT,context,0,7,QSU9xsQq38M,53,8,4,47
+BanglaBERT,context,0,7,_41lgrQJZzU,133,92,139,548
+BanglaBERT,context,0,7,aaOQ_4CrlQo,106,30,71,580
+BanglaBERT,context,0,7,dL3CrQfYfms,299,102,71,632
+BanglaBERT,context,0,7,iUfJOp1C6l0,105,53,20,60
+BanglaBERT,context,0,7,mA-hGlHuNCY,93,48,38,397
+BanglaBERT,context,0,7,mA9rhOUG-tc,100,30,16,200
+BanglaBERT,context,0,7,o5pdVVI8JAs,205,34,48,141
+BanglaBERT,context,0,7,tUwJ8oSgF0s,16,5,2,63
+BanglaBERT,context,0,7,v4rFykrH0qk,31,22,9,133
+BanglaBERT,context,0,7,zdYKroNWdok,236,73,41,397
+BanglaBERT,context,0,12,2jRtDDXJMgk,44,7,7,86
+BanglaBERT,context,0,12,3HMGbsKXVTQ,57,18,8,44
+BanglaBERT,context,0,12,5dG8tT87yw8,428,125,78,680
+BanglaBERT,context,0,12,6UWavQM5Y48,426,26,25,118
+BanglaBERT,context,0,12,9Itykg6EntI,108,30,14,234
+BanglaBERT,context,0,12,C3IP88UdTXM,79,3,4,28
+BanglaBERT,context,0,12,C6WT8dEpHuA,186,72,37,383
+BanglaBERT,context,0,12,HdEhGZVUnJk,348,38,43,248
+BanglaBERT,context,0,12,OkeUG12Xqac,142,29,9,223
+BanglaBERT,context,0,12,QSU9xsQq38M,55,6,4,47
+BanglaBERT,context,0,12,_41lgrQJZzU,132,93,140,547
+BanglaBERT,context,0,12,aaOQ_4CrlQo,98,38,49,602
+BanglaBERT,context,0,12,dL3CrQfYfms,302,99,86,617
+BanglaBERT,context,0,12,iUfJOp1C6l0,104,54,16,64
+BanglaBERT,context,0,12,mA-hGlHuNCY,91,50,43,392
+BanglaBERT,context,0,12,mA9rhOUG-tc,99,31,14,202
+BanglaBERT,context,0,12,o5pdVVI8JAs,209,30,45,144
+BanglaBERT,context,0,12,tUwJ8oSgF0s,16,5,2,63
+BanglaBERT,context,0,12,v4rFykrH0qk,39,14,20,122
+BanglaBERT,context,0,12,zdYKroNWdok,241,68,48,390
+BanglaBERT,context,0,51,2jRtDDXJMgk,45,6,9,84
+BanglaBERT,context,0,51,3HMGbsKXVTQ,57,18,7,45
+BanglaBERT,context,0,51,5dG8tT87yw8,418,135,97,661
+BanglaBERT,context,0,51,6UWavQM5Y48,432,20,29,114
+BanglaBERT,context,0,51,9Itykg6EntI,113,25,23,225
+BanglaBERT,context,0,51,C3IP88UdTXM,76,6,4,28
+BanglaBERT,context,0,51,C6WT8dEpHuA,183,75,37,383
+BanglaBERT,context,0,51,HdEhGZVUnJk,349,37,39,252
+BanglaBERT,context,0,51,OkeUG12Xqac,144,27,6,226
+BanglaBERT,context,0,51,QSU9xsQq38M,54,7,3,48
+BanglaBERT,context,0,51,_41lgrQJZzU,124,101,150,537
+BanglaBERT,context,0,51,aaOQ_4CrlQo,111,25,87,564
+BanglaBERT,context,0,51,dL3CrQfYfms,316,85,95,608
+BanglaBERT,context,0,51,iUfJOp1C6l0,107,51,19,61
+BanglaBERT,context,0,51,mA-hGlHuNCY,95,46,49,386
+BanglaBERT,context,0,51,mA9rhOUG-tc,100,30,15,201
+BanglaBERT,context,0,51,o5pdVVI8JAs,210,29,51,138
+BanglaBERT,context,0,51,tUwJ8oSgF0s,17,4,4,61
+BanglaBERT,context,0,51,v4rFykrH0qk,39,14,25,117
+BanglaBERT,context,0,51,zdYKroNWdok,251,58,57,381
+BanglaBERT,context,42,7,3HMGbsKXVTQ,61,14,11,41
+BanglaBERT,context,42,7,7BSKyDBYhoQ,17,6,3,90
+BanglaBERT,context,42,7,8JZHXUY_ZS0,293,68,104,516
+BanglaBERT,context,42,7,AFOJysjyOTw,473,48,20,102
+BanglaBERT,context,42,7,BXzPCy2jW3Y,71,35,18,411
+BanglaBERT,context,42,7,C3IP88UdTXM,76,6,1,31
+BanglaBERT,context,42,7,H6S8bmEkg5I,242,100,74,637
+BanglaBERT,context,42,7,Iplto7-fdjY,85,3,16,52
+BanglaBERT,context,42,7,Q-FDhqGAIiQ,99,26,11,76
+BanglaBERT,context,42,7,XMWLrxD9CT0,27,10,4,80
+BanglaBERT,context,42,7,_41lgrQJZzU,138,87,164,523
+BanglaBERT,context,42,7,_FufZXYPRIY,156,45,101,605
+BanglaBERT,context,42,7,aaOQ_4CrlQo,99,37,46,605
+BanglaBERT,context,42,7,eSdVn64a09w,38,13,3,97
+BanglaBERT,context,42,7,j4VDOFet49E,174,37,12,146
+BanglaBERT,context,42,7,jx-f3p8Nve0,156,65,31,198
+BanglaBERT,context,42,7,ksqJer25Lkk,304,118,88,448
+BanglaBERT,context,42,7,o5pdVVI8JAs,205,34,37,152
+BanglaBERT,context,42,7,yi5Cxshlzuo,123,37,35,135
+BanglaBERT,context,42,7,zdYKroNWdok,252,57,60,378
+BanglaBERT,context,42,12,3HMGbsKXVTQ,57,18,8,44
+BanglaBERT,context,42,12,7BSKyDBYhoQ,19,4,4,89
+BanglaBERT,context,42,12,8JZHXUY_ZS0,299,62,115,505
+BanglaBERT,context,42,12,AFOJysjyOTw,474,47,15,107
+BanglaBERT,context,42,12,BXzPCy2jW3Y,73,33,20,409
+BanglaBERT,context,42,12,C3IP88UdTXM,75,7,4,28
+BanglaBERT,context,42,12,H6S8bmEkg5I,261,81,96,615
+BanglaBERT,context,42,12,Iplto7-fdjY,85,3,17,51
+BanglaBERT,context,42,12,Q-FDhqGAIiQ,102,23,12,75
+BanglaBERT,context,42,12,XMWLrxD9CT0,30,7,5,79
+BanglaBERT,context,42,12,_41lgrQJZzU,136,89,155,532
+BanglaBERT,context,42,12,_FufZXYPRIY,160,41,101,605
+BanglaBERT,context,42,12,aaOQ_4CrlQo,101,35,62,589
+BanglaBERT,context,42,12,eSdVn64a09w,35,16,2,98
+BanglaBERT,context,42,12,j4VDOFet49E,174,37,16,142
+BanglaBERT,context,42,12,jx-f3p8Nve0,158,63,39,190
+BanglaBERT,context,42,12,ksqJer25Lkk,300,122,80,456
+BanglaBERT,context,42,12,o5pdVVI8JAs,208,31,41,148
+BanglaBERT,context,42,12,yi5Cxshlzuo,132,28,36,134
+BanglaBERT,context,42,12,zdYKroNWdok,245,64,52,386
+BanglaBERT,context,42,51,3HMGbsKXVTQ,54,21,8,44
+BanglaBERT,context,42,51,7BSKyDBYhoQ,16,7,3,90
+BanglaBERT,context,42,51,8JZHXUY_ZS0,288,73,95,525
+BanglaBERT,context,42,51,AFOJysjyOTw,479,42,15,107
+BanglaBERT,context,42,51,BXzPCy2jW3Y,72,34,22,407
+BanglaBERT,context,42,51,C3IP88UdTXM,76,6,6,26
+BanglaBERT,context,42,51,H6S8bmEkg5I,258,84,91,620
+BanglaBERT,context,42,51,Iplto7-fdjY,82,6,15,53
+BanglaBERT,context,42,51,Q-FDhqGAIiQ,102,23,12,75
+BanglaBERT,context,42,51,XMWLrxD9CT0,27,10,3,81
+BanglaBERT,context,42,51,_41lgrQJZzU,130,95,153,534
+BanglaBERT,context,42,51,_FufZXYPRIY,151,50,106,600
+BanglaBERT,context,42,51,aaOQ_4CrlQo,106,30,56,595
+BanglaBERT,context,42,51,eSdVn64a09w,36,15,4,96
+BanglaBERT,context,42,51,j4VDOFet49E,176,35,14,144
+BanglaBERT,context,42,51,jx-f3p8Nve0,167,54,32,197
+BanglaBERT,context,42,51,ksqJer25Lkk,315,107,82,454
+BanglaBERT,context,42,51,o5pdVVI8JAs,210,29,48,141
+BanglaBERT,context,42,51,yi5Cxshlzuo,126,34,28,142
+BanglaBERT,context,42,51,zdYKroNWdok,242,67,56,382
+BanglaBERT,context,85,7,2eCmv5pY_Vs,130,44,91,311
+BanglaBERT,context,85,7,3HMGbsKXVTQ,56,19,6,46
+BanglaBERT,context,85,7,AFOJysjyOTw,458,63,12,110
+BanglaBERT,context,85,7,BXzPCy2jW3Y,69,37,22,407
+BanglaBERT,context,85,7,Bvv8V2MCsLs,203,54,17,136
+BanglaBERT,context,85,7,C3IP88UdTXM,75,7,3,29
+BanglaBERT,context,85,7,H6S8bmEkg5I,235,107,78,633
+BanglaBERT,context,85,7,IrTFrS2AhLU,415,71,19,198
+BanglaBERT,context,85,7,KaxZ6WkiMyo,34,10,5,210
+BanglaBERT,context,85,7,QSU9xsQq38M,44,17,5,46
+BanglaBERT,context,85,7,TVwFdBkyJc8,76,50,18,557
+BanglaBERT,context,85,7,aexEIN9BY6w,52,38,3,128
+BanglaBERT,context,85,7,gZmMyrofgdw,293,41,70,262
+BanglaBERT,context,85,7,l69ZckU1DVo,103,13,5,24
+BanglaBERT,context,85,7,lRm3KH2zoCM,95,30,41,840
+BanglaBERT,context,85,7,mA-hGlHuNCY,91,50,36,399
+BanglaBERT,context,85,7,o5pdVVI8JAs,206,33,48,141
+BanglaBERT,context,85,7,rFnDk9oC9-g,85,31,15,182
+BanglaBERT,context,85,7,tYmRHHEb1Yo,223,101,42,441
+BanglaBERT,context,85,7,yRYNZM_zXxs,108,50,91,314
+BanglaBERT,context,85,12,2eCmv5pY_Vs,117,57,98,304
+BanglaBERT,context,85,12,3HMGbsKXVTQ,61,14,8,44
+BanglaBERT,context,85,12,AFOJysjyOTw,477,44,19,103
+BanglaBERT,context,85,12,BXzPCy2jW3Y,81,25,40,389
+BanglaBERT,context,85,12,Bvv8V2MCsLs,218,39,17,136
+BanglaBERT,context,85,12,C3IP88UdTXM,77,5,3,29
+BanglaBERT,context,85,12,H6S8bmEkg5I,251,91,87,624
+BanglaBERT,context,85,12,IrTFrS2AhLU,427,59,23,194
+BanglaBERT,context,85,12,KaxZ6WkiMyo,36,8,1,214
+BanglaBERT,context,85,12,QSU9xsQq38M,48,13,7,44
+BanglaBERT,context,85,12,TVwFdBkyJc8,92,34,28,547
+BanglaBERT,context,85,12,aexEIN9BY6w,60,30,2,129
+BanglaBERT,context,85,12,gZmMyrofgdw,301,33,74,258
+BanglaBERT,context,85,12,l69ZckU1DVo,110,6,3,26
+BanglaBERT,context,85,12,lRm3KH2zoCM,97,28,64,817
+BanglaBERT,context,85,12,mA-hGlHuNCY,98,43,51,384
+BanglaBERT,context,85,12,o5pdVVI8JAs,217,22,58,131
+BanglaBERT,context,85,12,rFnDk9oC9-g,88,28,14,183
+BanglaBERT,context,85,12,tYmRHHEb1Yo,246,78,60,423
+BanglaBERT,context,85,12,yRYNZM_zXxs,117,41,114,291
+BanglaBERT,context,85,51,2eCmv5pY_Vs,137,37,107,295
+BanglaBERT,context,85,51,3HMGbsKXVTQ,60,15,10,42
+BanglaBERT,context,85,51,AFOJysjyOTw,480,41,19,103
+BanglaBERT,context,85,51,BXzPCy2jW3Y,82,24,46,383
+BanglaBERT,context,85,51,Bvv8V2MCsLs,221,36,26,127
+BanglaBERT,context,85,51,C3IP88UdTXM,76,6,5,27
+BanglaBERT,context,85,51,H6S8bmEkg5I,264,78,117,594
+BanglaBERT,context,85,51,IrTFrS2AhLU,436,50,30,187
+BanglaBERT,context,85,51,KaxZ6WkiMyo,37,7,3,212
+BanglaBERT,context,85,51,QSU9xsQq38M,52,9,5,46
+BanglaBERT,context,85,51,TVwFdBkyJc8,96,30,39,536
+BanglaBERT,context,85,51,aexEIN9BY6w,64,26,5,126
+BanglaBERT,context,85,51,gZmMyrofgdw,305,29,85,247
+BanglaBERT,context,85,51,l69ZckU1DVo,107,9,5,24
+BanglaBERT,context,85,51,lRm3KH2zoCM,101,24,60,821
+BanglaBERT,context,85,51,mA-hGlHuNCY,93,48,52,383
+BanglaBERT,context,85,51,o5pdVVI8JAs,217,22,54,135
+BanglaBERT,context,85,51,rFnDk9oC9-g,89,27,19,178
+BanglaBERT,context,85,51,tYmRHHEb1Yo,247,77,58,425
+BanglaBERT,context,85,51,yRYNZM_zXxs,119,39,113,292
+BanglaBERT,context_free,0,7,2jRtDDXJMgk,45,6,3,90
+BanglaBERT,context_free,0,7,3HMGbsKXVTQ,60,15,11,41
+BanglaBERT,context_free,0,7,5dG8tT87yw8,409,144,85,673
+BanglaBERT,context_free,0,7,6UWavQM5Y48,429,23,27,116
+BanglaBERT,context_free,0,7,9Itykg6EntI,108,30,23,225
+BanglaBERT,context_free,0,7,C3IP88UdTXM,77,5,7,25
+BanglaBERT,context_free,0,7,C6WT8dEpHuA,183,75,31,389
+BanglaBERT,context_free,0,7,HdEhGZVUnJk,343,43,31,260
+BanglaBERT,context_free,0,7,OkeUG12Xqac,145,26,11,221
+BanglaBERT,context_free,0,7,QSU9xsQq38M,52,9,5,46
+BanglaBERT,context_free,0,7,_41lgrQJZzU,138,87,175,512
+BanglaBERT,context_free,0,7,aaOQ_4CrlQo,112,24,97,554
+BanglaBERT,context_free,0,7,dL3CrQfYfms,317,84,97,606
+BanglaBERT,context_free,0,7,iUfJOp1C6l0,121,37,23,57
+BanglaBERT,context_free,0,7,mA-hGlHuNCY,91,50,42,393
+BanglaBERT,context_free,0,7,mA9rhOUG-tc,108,22,22,194
+BanglaBERT,context_free,0,7,o5pdVVI8JAs,207,32,42,147
+BanglaBERT,context_free,0,7,tUwJ8oSgF0s,17,4,7,58
+BanglaBERT,context_free,0,7,v4rFykrH0qk,39,14,25,117
+BanglaBERT,context_free,0,7,zdYKroNWdok,251,58,63,375
+BanglaBERT,context_free,0,12,2jRtDDXJMgk,44,7,5,88
+BanglaBERT,context_free,0,12,3HMGbsKXVTQ,65,10,13,39
+BanglaBERT,context_free,0,12,5dG8tT87yw8,425,128,106,652
+BanglaBERT,context_free,0,12,6UWavQM5Y48,431,21,33,110
+BanglaBERT,context_free,0,12,9Itykg6EntI,109,29,24,224
+BanglaBERT,context_free,0,12,C3IP88UdTXM,76,6,6,26
+BanglaBERT,context_free,0,12,C6WT8dEpHuA,186,72,36,384
+BanglaBERT,context_free,0,12,HdEhGZVUnJk,351,35,34,257
+BanglaBERT,context_free,0,12,OkeUG12Xqac,146,25,12,220
+BanglaBERT,context_free,0,12,QSU9xsQq38M,55,6,8,43
+BanglaBERT,context_free,0,12,_41lgrQJZzU,145,80,197,490
+BanglaBERT,context_free,0,12,aaOQ_4CrlQo,114,22,127,524
+BanglaBERT,context_free,0,12,dL3CrQfYfms,324,77,118,585
+BanglaBERT,context_free,0,12,iUfJOp1C6l0,119,39,29,51
+BanglaBERT,context_free,0,12,mA-hGlHuNCY,96,45,45,390
+BanglaBERT,context_free,0,12,mA9rhOUG-tc,109,21,27,189
+BanglaBERT,context_free,0,12,o5pdVVI8JAs,209,30,48,141
+BanglaBERT,context_free,0,12,tUwJ8oSgF0s,19,2,11,54
+BanglaBERT,context_free,0,12,v4rFykrH0qk,43,10,26,116
+BanglaBERT,context_free,0,12,zdYKroNWdok,261,48,64,374
+BanglaBERT,context_free,0,51,2jRtDDXJMgk,47,4,6,87
+BanglaBERT,context_free,0,51,3HMGbsKXVTQ,61,14,9,43
+BanglaBERT,context_free,0,51,5dG8tT87yw8,430,123,115,643
+BanglaBERT,context_free,0,51,6UWavQM5Y48,429,23,32,111
+BanglaBERT,context_free,0,51,9Itykg6EntI,114,24,23,225
+BanglaBERT,context_free,0,51,C3IP88UdTXM,78,4,9,23
+BanglaBERT,context_free,0,51,C6WT8dEpHuA,191,67,38,382
+BanglaBERT,context_free,0,51,HdEhGZVUnJk,349,37,31,260
+BanglaBERT,context_free,0,51,OkeUG12Xqac,148,23,12,220
+BanglaBERT,context_free,0,51,QSU9xsQq38M,53,8,9,42
+BanglaBERT,context_free,0,51,_41lgrQJZzU,145,80,186,501
+BanglaBERT,context_free,0,51,aaOQ_4CrlQo,111,25,119,532
+BanglaBERT,context_free,0,51,dL3CrQfYfms,342,59,136,567
+BanglaBERT,context_free,0,51,iUfJOp1C6l0,117,41,25,55
+BanglaBERT,context_free,0,51,mA-hGlHuNCY,96,45,45,390
+BanglaBERT,context_free,0,51,mA9rhOUG-tc,107,23,24,192
+BanglaBERT,context_free,0,51,o5pdVVI8JAs,208,31,51,138
+BanglaBERT,context_free,0,51,tUwJ8oSgF0s,19,2,13,52
+BanglaBERT,context_free,0,51,v4rFykrH0qk,43,10,33,109
+BanglaBERT,context_free,0,51,zdYKroNWdok,263,46,56,382
+BanglaBERT,context_free,42,7,3HMGbsKXVTQ,61,14,7,45
+BanglaBERT,context_free,42,7,7BSKyDBYhoQ,18,5,3,90
+BanglaBERT,context_free,42,7,8JZHXUY_ZS0,296,65,111,509
+BanglaBERT,context_free,42,7,AFOJysjyOTw,479,42,20,102
+BanglaBERT,context_free,42,7,BXzPCy2jW3Y,77,29,30,399
+BanglaBERT,context_free,42,7,C3IP88UdTXM,76,6,7,25
+BanglaBERT,context_free,42,7,H6S8bmEkg5I,286,56,140,571
+BanglaBERT,context_free,42,7,Iplto7-fdjY,81,7,13,55
+BanglaBERT,context_free,42,7,Q-FDhqGAIiQ,100,25,13,74
+BanglaBERT,context_free,42,7,XMWLrxD9CT0,26,11,5,79
+BanglaBERT,context_free,42,7,_41lgrQJZzU,144,81,171,516
+BanglaBERT,context_free,42,7,_FufZXYPRIY,164,37,136,570
+BanglaBERT,context_free,42,7,aaOQ_4CrlQo,117,19,84,567
+BanglaBERT,context_free,42,7,eSdVn64a09w,40,11,5,95
+BanglaBERT,context_free,42,7,j4VDOFet49E,174,37,13,145
+BanglaBERT,context_free,42,7,jx-f3p8Nve0,149,72,30,199
+BanglaBERT,context_free,42,7,ksqJer25Lkk,337,85,129,407
+BanglaBERT,context_free,42,7,o5pdVVI8JAs,209,30,43,146
+BanglaBERT,context_free,42,7,yi5Cxshlzuo,132,28,39,131
+BanglaBERT,context_free,42,7,zdYKroNWdok,248,61,59,379
+BanglaBERT,context_free,42,12,3HMGbsKXVTQ,66,9,8,44
+BanglaBERT,context_free,42,12,7BSKyDBYhoQ,20,3,4,89
+BanglaBERT,context_free,42,12,8JZHXUY_ZS0,305,56,124,496
+BanglaBERT,context_free,42,12,AFOJysjyOTw,483,38,18,104
+BanglaBERT,context_free,42,12,BXzPCy2jW3Y,84,22,40,389
+BanglaBERT,context_free,42,12,C3IP88UdTXM,76,6,7,25
+BanglaBERT,context_free,42,12,H6S8bmEkg5I,286,56,157,554
+BanglaBERT,context_free,42,12,Iplto7-fdjY,82,6,15,53
+BanglaBERT,context_free,42,12,Q-FDhqGAIiQ,100,25,13,74
+BanglaBERT,context_free,42,12,XMWLrxD9CT0,33,4,7,77
+BanglaBERT,context_free,42,12,_41lgrQJZzU,145,80,177,510
+BanglaBERT,context_free,42,12,_FufZXYPRIY,169,32,163,543
+BanglaBERT,context_free,42,12,aaOQ_4CrlQo,118,18,119,532
+BanglaBERT,context_free,42,12,eSdVn64a09w,40,11,5,95
+BanglaBERT,context_free,42,12,j4VDOFet49E,187,24,16,142
+BanglaBERT,context_free,42,12,jx-f3p8Nve0,160,61,58,171
+BanglaBERT,context_free,42,12,ksqJer25Lkk,344,78,139,397
+BanglaBERT,context_free,42,12,o5pdVVI8JAs,212,27,53,136
+BanglaBERT,context_free,42,12,yi5Cxshlzuo,135,25,42,128
+BanglaBERT,context_free,42,12,zdYKroNWdok,270,39,68,370
+BanglaBERT,context_free,42,51,3HMGbsKXVTQ,62,13,8,44
+BanglaBERT,context_free,42,51,7BSKyDBYhoQ,21,2,3,90
+BanglaBERT,context_free,42,51,8JZHXUY_ZS0,299,62,107,513
+BanglaBERT,context_free,42,51,AFOJysjyOTw,480,41,16,106
+BanglaBERT,context_free,42,51,BXzPCy2jW3Y,82,24,29,400
+BanglaBERT,context_free,42,51,C3IP88UdTXM,77,5,6,26
+BanglaBERT,context_free,42,51,H6S8bmEkg5I,279,63,152,559
+BanglaBERT,context_free,42,51,Iplto7-fdjY,79,9,13,55
+BanglaBERT,context_free,42,51,Q-FDhqGAIiQ,106,19,15,72
+BanglaBERT,context_free,42,51,XMWLrxD9CT0,30,7,5,79
+BanglaBERT,context_free,42,51,_41lgrQJZzU,144,81,180,507
+BanglaBERT,context_free,42,51,_FufZXYPRIY,170,31,148,558
+BanglaBERT,context_free,42,51,aaOQ_4CrlQo,119,17,117,534
+BanglaBERT,context_free,42,51,eSdVn64a09w,42,9,5,95
+BanglaBERT,context_free,42,51,j4VDOFet49E,185,26,16,142
+BanglaBERT,context_free,42,51,jx-f3p8Nve0,155,66,53,176
+BanglaBERT,context_free,42,51,ksqJer25Lkk,342,80,130,406
+BanglaBERT,context_free,42,51,o5pdVVI8JAs,208,31,52,137
+BanglaBERT,context_free,42,51,yi5Cxshlzuo,133,27,46,124
+BanglaBERT,context_free,42,51,zdYKroNWdok,258,51,68,370
+BanglaBERT,context_free,85,7,2eCmv5pY_Vs,116,58,100,302
+BanglaBERT,context_free,85,7,3HMGbsKXVTQ,63,12,8,44
+BanglaBERT,context_free,85,7,AFOJysjyOTw,485,36,20,102
+BanglaBERT,context_free,85,7,BXzPCy2jW3Y,80,26,38,391
+BanglaBERT,context_free,85,7,Bvv8V2MCsLs,219,38,24,129
+BanglaBERT,context_free,85,7,C3IP88UdTXM,76,6,4,28
+BanglaBERT,context_free,85,7,H6S8bmEkg5I,277,65,144,567
+BanglaBERT,context_free,85,7,IrTFrS2AhLU,387,99,17,200
+BanglaBERT,context_free,85,7,KaxZ6WkiMyo,34,10,6,209
+BanglaBERT,context_free,85,7,QSU9xsQq38M,50,11,5,46
+BanglaBERT,context_free,85,7,TVwFdBkyJc8,100,26,42,533
+BanglaBERT,context_free,85,7,aexEIN9BY6w,66,24,6,125
+BanglaBERT,context_free,85,7,gZmMyrofgdw,284,50,59,273
+BanglaBERT,context_free,85,7,l69ZckU1DVo,104,12,4,25
+BanglaBERT,context_free,85,7,lRm3KH2zoCM,102,23,57,824
+BanglaBERT,context_free,85,7,mA-hGlHuNCY,91,50,43,392
+BanglaBERT,context_free,85,7,o5pdVVI8JAs,212,27,50,139
+BanglaBERT,context_free,85,7,rFnDk9oC9-g,90,26,30,167
+BanglaBERT,context_free,85,7,tYmRHHEb1Yo,249,75,63,420
+BanglaBERT,context_free,85,7,yRYNZM_zXxs,130,28,128,277
+BanglaBERT,context_free,85,12,2eCmv5pY_Vs,118,56,93,309
+BanglaBERT,context_free,85,12,3HMGbsKXVTQ,62,13,4,48
+BanglaBERT,context_free,85,12,AFOJysjyOTw,473,48,11,111
+BanglaBERT,context_free,85,12,BXzPCy2jW3Y,65,41,26,403
+BanglaBERT,context_free,85,12,Bvv8V2MCsLs,210,47,19,134
+BanglaBERT,context_free,85,12,C3IP88UdTXM,75,7,3,29
+BanglaBERT,context_free,85,12,H6S8bmEkg5I,267,75,119,592
+BanglaBERT,context_free,85,12,IrTFrS2AhLU,385,101,13,204
+BanglaBERT,context_free,85,12,KaxZ6WkiMyo,31,13,4,211
+BanglaBERT,context_free,85,12,QSU9xsQq38M,53,8,5,46
+BanglaBERT,context_free,85,12,TVwFdBkyJc8,87,39,29,546
+BanglaBERT,context_free,85,12,aexEIN9BY6w,61,29,4,127
+BanglaBERT,context_free,85,12,gZmMyrofgdw,286,48,51,281
+BanglaBERT,context_free,85,12,l69ZckU1DVo,106,10,3,26
+BanglaBERT,context_free,85,12,lRm3KH2zoCM,67,58,24,857
+BanglaBERT,context_free,85,12,mA-hGlHuNCY,87,54,36,399
+BanglaBERT,context_free,85,12,o5pdVVI8JAs,200,39,42,147
+BanglaBERT,context_free,85,12,rFnDk9oC9-g,89,27,16,181
+BanglaBERT,context_free,85,12,tYmRHHEb1Yo,244,80,52,431
+BanglaBERT,context_free,85,12,yRYNZM_zXxs,127,31,114,291
+BanglaBERT,context_free,85,51,2eCmv5pY_Vs,128,46,98,304
+BanglaBERT,context_free,85,51,3HMGbsKXVTQ,63,12,9,43
+BanglaBERT,context_free,85,51,AFOJysjyOTw,481,40,23,99
+BanglaBERT,context_free,85,51,BXzPCy2jW3Y,81,25,45,384
+BanglaBERT,context_free,85,51,Bvv8V2MCsLs,227,30,25,128
+BanglaBERT,context_free,85,51,C3IP88UdTXM,76,6,5,27
+BanglaBERT,context_free,85,51,H6S8bmEkg5I,278,64,152,559
+BanglaBERT,context_free,85,51,IrTFrS2AhLU,401,85,22,195
+BanglaBERT,context_free,85,51,KaxZ6WkiMyo,37,7,10,205
+BanglaBERT,context_free,85,51,QSU9xsQq38M,57,4,10,41
+BanglaBERT,context_free,85,51,TVwFdBkyJc8,102,24,46,529
+BanglaBERT,context_free,85,51,aexEIN9BY6w,66,24,7,124
+BanglaBERT,context_free,85,51,gZmMyrofgdw,286,48,70,262
+BanglaBERT,context_free,85,51,l69ZckU1DVo,106,10,7,22
+BanglaBERT,context_free,85,51,lRm3KH2zoCM,102,23,49,832
+BanglaBERT,context_free,85,51,mA-hGlHuNCY,97,44,50,385
+BanglaBERT,context_free,85,51,o5pdVVI8JAs,210,29,56,133
+BanglaBERT,context_free,85,51,rFnDk9oC9-g,95,21,27,170
+BanglaBERT,context_free,85,51,tYmRHHEb1Yo,254,70,72,411
+BanglaBERT,context_free,85,51,yRYNZM_zXxs,124,34,108,297
+BanglishBERT,context,0,7,2jRtDDXJMgk,44,7,6,87
+BanglishBERT,context,0,7,3HMGbsKXVTQ,51,24,4,48
+BanglishBERT,context,0,7,5dG8tT87yw8,417,136,102,656
+BanglishBERT,context,0,7,6UWavQM5Y48,431,21,33,110
+BanglishBERT,context,0,7,9Itykg6EntI,112,26,20,228
+BanglishBERT,context,0,7,C3IP88UdTXM,73,9,5,27
+BanglishBERT,context,0,7,C6WT8dEpHuA,185,73,32,388
+BanglishBERT,context,0,7,HdEhGZVUnJk,347,39,43,248
+BanglishBERT,context,0,7,OkeUG12Xqac,142,29,10,222
+BanglishBERT,context,0,7,QSU9xsQq38M,52,9,6,45
+BanglishBERT,context,0,7,_41lgrQJZzU,132,93,161,526
+BanglishBERT,context,0,7,aaOQ_4CrlQo,111,25,99,552
+BanglishBERT,context,0,7,dL3CrQfYfms,288,113,89,614
+BanglishBERT,context,0,7,iUfJOp1C6l0,107,51,18,62
+BanglishBERT,context,0,7,mA-hGlHuNCY,91,50,43,392
+BanglishBERT,context,0,7,mA9rhOUG-tc,97,33,25,191
+BanglishBERT,context,0,7,o5pdVVI8JAs,210,29,43,146
+BanglishBERT,context,0,7,tUwJ8oSgF0s,16,5,9,56
+BanglishBERT,context,0,7,v4rFykrH0qk,38,15,29,113
+BanglishBERT,context,0,7,zdYKroNWdok,244,65,58,380
+BanglishBERT,context,0,12,2jRtDDXJMgk,43,8,5,88
+BanglishBERT,context,0,12,3HMGbsKXVTQ,48,27,6,46
+BanglishBERT,context,0,12,5dG8tT87yw8,399,154,69,689
+BanglishBERT,context,0,12,6UWavQM5Y48,422,30,27,116
+BanglishBERT,context,0,12,9Itykg6EntI,106,32,15,233
+BanglishBERT,context,0,12,C3IP88UdTXM,73,9,3,29
+BanglishBERT,context,0,12,C6WT8dEpHuA,177,81,25,395
+BanglishBERT,context,0,12,HdEhGZVUnJk,339,47,32,259
+BanglishBERT,context,0,12,OkeUG12Xqac,136,35,10,222
+BanglishBERT,context,0,12,QSU9xsQq38M,51,10,3,48
+BanglishBERT,context,0,12,_41lgrQJZzU,130,95,160,527
+BanglishBERT,context,0,12,aaOQ_4CrlQo,102,34,73,578
+BanglishBERT,context,0,12,dL3CrQfYfms,276,125,67,636
+BanglishBERT,context,0,12,iUfJOp1C6l0,105,53,20,60
+BanglishBERT,context,0,12,mA-hGlHuNCY,88,53,37,398
+BanglishBERT,context,0,12,mA9rhOUG-tc,90,40,17,199
+BanglishBERT,context,0,12,o5pdVVI8JAs,199,40,40,149
+BanglishBERT,context,0,12,tUwJ8oSgF0s,16,5,6,59
+BanglishBERT,context,0,12,v4rFykrH0qk,36,17,26,116
+BanglishBERT,context,0,12,zdYKroNWdok,232,77,48,390
+BanglishBERT,context,0,51,2jRtDDXJMgk,40,11,8,85
+BanglishBERT,context,0,51,3HMGbsKXVTQ,45,30,5,47
+BanglishBERT,context,0,51,5dG8tT87yw8,419,134,90,668
+BanglishBERT,context,0,51,6UWavQM5Y48,424,28,30,113
+BanglishBERT,context,0,51,9Itykg6EntI,112,26,25,223
+BanglishBERT,context,0,51,C3IP88UdTXM,75,7,4,28
+BanglishBERT,context,0,51,C6WT8dEpHuA,183,75,35,385
+BanglishBERT,context,0,51,HdEhGZVUnJk,351,35,40,251
+BanglishBERT,context,0,51,OkeUG12Xqac,142,29,12,220
+BanglishBERT,context,0,51,QSU9xsQq38M,50,11,7,44
+BanglishBERT,context,0,51,_41lgrQJZzU,140,85,171,516
+BanglishBERT,context,0,51,aaOQ_4CrlQo,109,27,95,556
+BanglishBERT,context,0,51,dL3CrQfYfms,276,125,82,621
+BanglishBERT,context,0,51,iUfJOp1C6l0,108,50,19,61
+BanglishBERT,context,0,51,mA-hGlHuNCY,93,48,44,391
+BanglishBERT,context,0,51,mA9rhOUG-tc,95,35,22,194
+BanglishBERT,context,0,51,o5pdVVI8JAs,192,47,37,152
+BanglishBERT,context,0,51,tUwJ8oSgF0s,17,4,7,58
+BanglishBERT,context,0,51,v4rFykrH0qk,42,11,31,111
+BanglishBERT,context,0,51,zdYKroNWdok,243,66,50,388
+BanglishBERT,context,42,7,3HMGbsKXVTQ,53,22,9,43
+BanglishBERT,context,42,7,7BSKyDBYhoQ,20,3,5,88
+BanglishBERT,context,42,7,8JZHXUY_ZS0,298,63,125,495
+BanglishBERT,context,42,7,AFOJysjyOTw,476,45,18,104
+BanglishBERT,context,42,7,BXzPCy2jW3Y,66,40,19,410
+BanglishBERT,context,42,7,C3IP88UdTXM,73,9,5,27
+BanglishBERT,context,42,7,H6S8bmEkg5I,257,85,110,601
+BanglishBERT,context,42,7,Iplto7-fdjY,86,2,19,49
+BanglishBERT,context,42,7,Q-FDhqGAIiQ,96,29,10,77
+BanglishBERT,context,42,7,XMWLrxD9CT0,27,10,7,77
+BanglishBERT,context,42,7,_41lgrQJZzU,149,76,184,503
+BanglishBERT,context,42,7,_FufZXYPRIY,149,52,105,601
+BanglishBERT,context,42,7,aaOQ_4CrlQo,104,32,61,590
+BanglishBERT,context,42,7,eSdVn64a09w,39,12,10,90
+BanglishBERT,context,42,7,j4VDOFet49E,163,48,19,139
+BanglishBERT,context,42,7,jx-f3p8Nve0,152,69,39,190
+BanglishBERT,context,42,7,ksqJer25Lkk,316,106,93,443
+BanglishBERT,context,42,7,o5pdVVI8JAs,211,28,45,144
+BanglishBERT,context,42,7,yi5Cxshlzuo,123,37,25,145
+BanglishBERT,context,42,7,zdYKroNWdok,257,52,78,360
+BanglishBERT,context,42,12,3HMGbsKXVTQ,54,21,11,41
+BanglishBERT,context,42,12,7BSKyDBYhoQ,17,6,4,89
+BanglishBERT,context,42,12,8JZHXUY_ZS0,284,77,108,512
+BanglishBERT,context,42,12,AFOJysjyOTw,480,41,16,106
+BanglishBERT,context,42,12,BXzPCy2jW3Y,65,41,24,405
+BanglishBERT,context,42,12,C3IP88UdTXM,72,10,5,27
+BanglishBERT,context,42,12,H6S8bmEkg5I,255,87,98,613
+BanglishBERT,context,42,12,Iplto7-fdjY,81,7,15,53
+BanglishBERT,context,42,12,Q-FDhqGAIiQ,78,47,8,79
+BanglishBERT,context,42,12,XMWLrxD9CT0,27,10,6,78
+BanglishBERT,context,42,12,_41lgrQJZzU,134,91,158,529
+BanglishBERT,context,42,12,_FufZXYPRIY,139,62,89,617
+BanglishBERT,context,42,12,aaOQ_4CrlQo,101,35,53,598
+BanglishBERT,context,42,12,eSdVn64a09w,36,15,8,92
+BanglishBERT,context,42,12,j4VDOFet49E,165,46,15,143
+BanglishBERT,context,42,12,jx-f3p8Nve0,147,74,37,192
+BanglishBERT,context,42,12,ksqJer25Lkk,279,143,51,485
+BanglishBERT,context,42,12,o5pdVVI8JAs,195,44,25,164
+BanglishBERT,context,42,12,yi5Cxshlzuo,120,40,24,146
+BanglishBERT,context,42,12,zdYKroNWdok,262,47,64,374
+BanglishBERT,context,42,51,3HMGbsKXVTQ,54,21,9,43
+BanglishBERT,context,42,51,7BSKyDBYhoQ,20,3,6,87
+BanglishBERT,context,42,51,8JZHXUY_ZS0,295,66,126,494
+BanglishBERT,context,42,51,AFOJysjyOTw,478,43,21,101
+BanglishBERT,context,42,51,BXzPCy2jW3Y,71,35,31,398
+BanglishBERT,context,42,51,C3IP88UdTXM,76,6,4,28
+BanglishBERT,context,42,51,H6S8bmEkg5I,270,72,121,590
+BanglishBERT,context,42,51,Iplto7-fdjY,81,7,16,52
+BanglishBERT,context,42,51,Q-FDhqGAIiQ,96,29,12,75
+BanglishBERT,context,42,51,XMWLrxD9CT0,29,8,8,76
+BanglishBERT,context,42,51,_41lgrQJZzU,144,81,180,507
+BanglishBERT,context,42,51,_FufZXYPRIY,151,50,111,595
+BanglishBERT,context,42,51,aaOQ_4CrlQo,107,29,80,571
+BanglishBERT,context,42,51,eSdVn64a09w,39,12,8,92
+BanglishBERT,context,42,51,j4VDOFet49E,170,41,18,140
+BanglishBERT,context,42,51,jx-f3p8Nve0,153,68,45,184
+BanglishBERT,context,42,51,ksqJer25Lkk,299,123,79,457
+BanglishBERT,context,42,51,o5pdVVI8JAs,203,36,37,152
+BanglishBERT,context,42,51,yi5Cxshlzuo,125,35,37,133
+BanglishBERT,context,42,51,zdYKroNWdok,254,55,63,375
+BanglishBERT,context,85,7,2eCmv5pY_Vs,133,41,103,299
+BanglishBERT,context,85,7,3HMGbsKXVTQ,48,27,10,42
+BanglishBERT,context,85,7,AFOJysjyOTw,475,46,21,101
+BanglishBERT,context,85,7,BXzPCy2jW3Y,74,32,45,384
+BanglishBERT,context,85,7,Bvv8V2MCsLs,219,38,24,129
+BanglishBERT,context,85,7,C3IP88UdTXM,74,8,6,26
+BanglishBERT,context,85,7,H6S8bmEkg5I,245,97,81,630
+BanglishBERT,context,85,7,IrTFrS2AhLU,415,71,23,194
+BanglishBERT,context,85,7,KaxZ6WkiMyo,38,6,8,207
+BanglishBERT,context,85,7,QSU9xsQq38M,52,9,10,41
+BanglishBERT,context,85,7,TVwFdBkyJc8,86,40,36,539
+BanglishBERT,context,85,7,aexEIN9BY6w,65,25,17,114
+BanglishBERT,context,85,7,gZmMyrofgdw,307,27,95,237
+BanglishBERT,context,85,7,l69ZckU1DVo,109,7,5,24
+BanglishBERT,context,85,7,lRm3KH2zoCM,103,22,53,828
+BanglishBERT,context,85,7,mA-hGlHuNCY,99,42,48,387
+BanglishBERT,context,85,7,o5pdVVI8JAs,209,30,56,133
+BanglishBERT,context,85,7,rFnDk9oC9-g,93,23,25,172
+BanglishBERT,context,85,7,tYmRHHEb1Yo,248,76,55,428
+BanglishBERT,context,85,7,yRYNZM_zXxs,120,38,101,304
+BanglishBERT,context,85,12,2eCmv5pY_Vs,131,43,110,292
+BanglishBERT,context,85,12,3HMGbsKXVTQ,59,16,8,44
+BanglishBERT,context,85,12,AFOJysjyOTw,480,41,22,100
+BanglishBERT,context,85,12,BXzPCy2jW3Y,75,31,43,386
+BanglishBERT,context,85,12,Bvv8V2MCsLs,218,39,26,127
+BanglishBERT,context,85,12,C3IP88UdTXM,77,5,6,26
+BanglishBERT,context,85,12,H6S8bmEkg5I,252,90,104,607
+BanglishBERT,context,85,12,IrTFrS2AhLU,430,56,28,189
+BanglishBERT,context,85,12,KaxZ6WkiMyo,37,7,7,208
+BanglishBERT,context,85,12,QSU9xsQq38M,48,13,8,43
+BanglishBERT,context,85,12,TVwFdBkyJc8,91,35,50,525
+BanglishBERT,context,85,12,aexEIN9BY6w,63,27,11,120
+BanglishBERT,context,85,12,gZmMyrofgdw,302,32,90,242
+BanglishBERT,context,85,12,l69ZckU1DVo,105,11,5,24
+BanglishBERT,context,85,12,lRm3KH2zoCM,96,29,57,824
+BanglishBERT,context,85,12,mA-hGlHuNCY,96,45,56,379
+BanglishBERT,context,85,12,o5pdVVI8JAs,209,30,47,142
+BanglishBERT,context,85,12,rFnDk9oC9-g,97,19,20,177
+BanglishBERT,context,85,12,tYmRHHEb1Yo,260,64,74,409
+BanglishBERT,context,85,12,yRYNZM_zXxs,132,26,113,292
+BanglishBERT,context,85,51,2eCmv5pY_Vs,128,46,105,297
+BanglishBERT,context,85,51,3HMGbsKXVTQ,53,22,9,43
+BanglishBERT,context,85,51,AFOJysjyOTw,469,52,14,108
+BanglishBERT,context,85,51,BXzPCy2jW3Y,79,27,51,378
+BanglishBERT,context,85,51,Bvv8V2MCsLs,216,41,29,124
+BanglishBERT,context,85,51,C3IP88UdTXM,76,6,4,28
+BanglishBERT,context,85,51,H6S8bmEkg5I,258,84,114,597
+BanglishBERT,context,85,51,IrTFrS2AhLU,424,62,28,189
+BanglishBERT,context,85,51,KaxZ6WkiMyo,40,4,15,200
+BanglishBERT,context,85,51,QSU9xsQq38M,52,9,10,41
+BanglishBERT,context,85,51,TVwFdBkyJc8,89,37,37,538
+BanglishBERT,context,85,51,aexEIN9BY6w,65,25,12,119
+BanglishBERT,context,85,51,gZmMyrofgdw,299,35,87,245
+BanglishBERT,context,85,51,l69ZckU1DVo,106,10,4,25
+BanglishBERT,context,85,51,lRm3KH2zoCM,97,28,49,832
+BanglishBERT,context,85,51,mA-hGlHuNCY,102,39,56,379
+BanglishBERT,context,85,51,o5pdVVI8JAs,196,43,44,145
+BanglishBERT,context,85,51,rFnDk9oC9-g,96,20,24,173
+BanglishBERT,context,85,51,tYmRHHEb1Yo,243,81,70,413
+BanglishBERT,context,85,51,yRYNZM_zXxs,120,38,110,295
+BanglishBERT,context_free,0,7,2jRtDDXJMgk,40,11,6,87
+BanglishBERT,context_free,0,7,3HMGbsKXVTQ,60,15,13,39
+BanglishBERT,context_free,0,7,5dG8tT87yw8,421,132,97,661
+BanglishBERT,context_free,0,7,6UWavQM5Y48,429,23,44,99
+BanglishBERT,context_free,0,7,9Itykg6EntI,114,24,26,222
+BanglishBERT,context_free,0,7,C3IP88UdTXM,75,7,8,24
+BanglishBERT,context_free,0,7,C6WT8dEpHuA,181,77,36,384
+BanglishBERT,context_free,0,7,HdEhGZVUnJk,339,47,35,256
+BanglishBERT,context_free,0,7,OkeUG12Xqac,151,20,9,223
+BanglishBERT,context_free,0,7,QSU9xsQq38M,54,7,9,42
+BanglishBERT,context_free,0,7,_41lgrQJZzU,140,85,186,501
+BanglishBERT,context_free,0,7,aaOQ_4CrlQo,110,26,115,536
+BanglishBERT,context_free,0,7,dL3CrQfYfms,303,98,114,589
+BanglishBERT,context_free,0,7,iUfJOp1C6l0,125,33,25,55
+BanglishBERT,context_free,0,7,mA-hGlHuNCY,94,47,47,388
+BanglishBERT,context_free,0,7,mA9rhOUG-tc,105,25,26,190
+BanglishBERT,context_free,0,7,o5pdVVI8JAs,202,37,48,141
+BanglishBERT,context_free,0,7,tUwJ8oSgF0s,20,1,12,53
+BanglishBERT,context_free,0,7,v4rFykrH0qk,39,14,30,112
+BanglishBERT,context_free,0,7,zdYKroNWdok,257,52,69,369
+BanglishBERT,context_free,0,12,2jRtDDXJMgk,39,12,5,88
+BanglishBERT,context_free,0,12,3HMGbsKXVTQ,58,17,12,40
+BanglishBERT,context_free,0,12,5dG8tT87yw8,402,151,87,671
+BanglishBERT,context_free,0,12,6UWavQM5Y48,429,23,29,114
+BanglishBERT,context_free,0,12,9Itykg6EntI,106,32,21,227
+BanglishBERT,context_free,0,12,C3IP88UdTXM,72,10,6,26
+BanglishBERT,context_free,0,12,C6WT8dEpHuA,171,87,33,387
+BanglishBERT,context_free,0,12,HdEhGZVUnJk,333,53,29,262
+BanglishBERT,context_free,0,12,OkeUG12Xqac,147,24,11,221
+BanglishBERT,context_free,0,12,QSU9xsQq38M,53,8,8,43
+BanglishBERT,context_free,0,12,_41lgrQJZzU,136,89,171,516
+BanglishBERT,context_free,0,12,aaOQ_4CrlQo,109,27,105,546
+BanglishBERT,context_free,0,12,dL3CrQfYfms,307,94,103,600
+BanglishBERT,context_free,0,12,iUfJOp1C6l0,120,38,24,56
+BanglishBERT,context_free,0,12,mA-hGlHuNCY,96,45,48,387
+BanglishBERT,context_free,0,12,mA9rhOUG-tc,99,31,24,192
+BanglishBERT,context_free,0,12,o5pdVVI8JAs,201,38,44,145
+BanglishBERT,context_free,0,12,tUwJ8oSgF0s,17,4,12,53
+BanglishBERT,context_free,0,12,v4rFykrH0qk,40,13,31,111
+BanglishBERT,context_free,0,12,zdYKroNWdok,248,61,69,369
+BanglishBERT,context_free,0,51,2jRtDDXJMgk,41,10,8,85
+BanglishBERT,context_free,0,51,3HMGbsKXVTQ,64,11,9,43
+BanglishBERT,context_free,0,51,5dG8tT87yw8,423,130,99,659
+BanglishBERT,context_free,0,51,6UWavQM5Y48,431,21,41,102
+BanglishBERT,context_free,0,51,9Itykg6EntI,113,25,26,222
+BanglishBERT,context_free,0,51,C3IP88UdTXM,73,9,7,25
+BanglishBERT,context_free,0,51,C6WT8dEpHuA,180,78,37,383
+BanglishBERT,context_free,0,51,HdEhGZVUnJk,355,31,45,246
+BanglishBERT,context_free,0,51,OkeUG12Xqac,147,24,10,222
+BanglishBERT,context_free,0,51,QSU9xsQq38M,54,7,11,40
+BanglishBERT,context_free,0,51,_41lgrQJZzU,141,84,195,492
+BanglishBERT,context_free,0,51,aaOQ_4CrlQo,114,22,138,513
+BanglishBERT,context_free,0,51,dL3CrQfYfms,307,94,117,586
+BanglishBERT,context_free,0,51,iUfJOp1C6l0,122,36,25,55
+BanglishBERT,context_free,0,51,mA-hGlHuNCY,92,49,49,386
+BanglishBERT,context_free,0,51,mA9rhOUG-tc,104,26,28,188
+BanglishBERT,context_free,0,51,o5pdVVI8JAs,212,27,54,135
+BanglishBERT,context_free,0,51,tUwJ8oSgF0s,18,3,13,52
+BanglishBERT,context_free,0,51,v4rFykrH0qk,38,15,32,110
+BanglishBERT,context_free,0,51,zdYKroNWdok,254,55,70,368
+BanglishBERT,context_free,42,7,3HMGbsKXVTQ,57,18,13,39
+BanglishBERT,context_free,42,7,7BSKyDBYhoQ,19,4,4,89
+BanglishBERT,context_free,42,7,8JZHXUY_ZS0,293,68,124,496
+BanglishBERT,context_free,42,7,AFOJysjyOTw,482,39,20,102
+BanglishBERT,context_free,42,7,BXzPCy2jW3Y,75,31,31,398
+BanglishBERT,context_free,42,7,C3IP88UdTXM,74,8,7,25
+BanglishBERT,context_free,42,7,H6S8bmEkg5I,269,73,151,560
+BanglishBERT,context_free,42,7,Iplto7-fdjY,79,9,17,51
+BanglishBERT,context_free,42,7,Q-FDhqGAIiQ,74,51,13,74
+BanglishBERT,context_free,42,7,XMWLrxD9CT0,33,4,11,73
+BanglishBERT,context_free,42,7,_41lgrQJZzU,146,79,196,491
+BanglishBERT,context_free,42,7,_FufZXYPRIY,160,41,134,572
+BanglishBERT,context_free,42,7,aaOQ_4CrlQo,109,27,95,556
+BanglishBERT,context_free,42,7,eSdVn64a09w,37,14,7,93
+BanglishBERT,context_free,42,7,j4VDOFet49E,164,47,20,138
+BanglishBERT,context_free,42,7,jx-f3p8Nve0,141,80,35,194
+BanglishBERT,context_free,42,7,ksqJer25Lkk,353,69,140,396
+BanglishBERT,context_free,42,7,o5pdVVI8JAs,202,37,47,142
+BanglishBERT,context_free,42,7,yi5Cxshlzuo,132,28,33,137
+BanglishBERT,context_free,42,7,zdYKroNWdok,253,56,73,365
+BanglishBERT,context_free,42,12,3HMGbsKXVTQ,49,26,8,44
+BanglishBERT,context_free,42,12,7BSKyDBYhoQ,20,3,4,89
+BanglishBERT,context_free,42,12,8JZHXUY_ZS0,291,70,109,511
+BanglishBERT,context_free,42,12,AFOJysjyOTw,468,53,14,108
+BanglishBERT,context_free,42,12,BXzPCy2jW3Y,71,35,26,403
+BanglishBERT,context_free,42,12,C3IP88UdTXM,77,5,5,27
+BanglishBERT,context_free,42,12,H6S8bmEkg5I,260,82,117,594
+BanglishBERT,context_free,42,12,Iplto7-fdjY,76,12,12,56
+BanglishBERT,context_free,42,12,Q-FDhqGAIiQ,72,53,10,77
+BanglishBERT,context_free,42,12,XMWLrxD9CT0,31,6,8,76
+BanglishBERT,context_free,42,12,_41lgrQJZzU,134,91,163,524
+BanglishBERT,context_free,42,12,_FufZXYPRIY,158,43,112,594
+BanglishBERT,context_free,42,12,aaOQ_4CrlQo,107,29,86,565
+BanglishBERT,context_free,42,12,eSdVn64a09w,36,15,4,96
+BanglishBERT,context_free,42,12,j4VDOFet49E,161,50,13,145
+BanglishBERT,context_free,42,12,jx-f3p8Nve0,122,99,25,204
+BanglishBERT,context_free,42,12,ksqJer25Lkk,326,96,107,429
+BanglishBERT,context_free,42,12,o5pdVVI8JAs,210,29,36,153
+BanglishBERT,context_free,42,12,yi5Cxshlzuo,121,39,24,146
+BanglishBERT,context_free,42,12,zdYKroNWdok,238,71,60,378
+BanglishBERT,context_free,42,51,3HMGbsKXVTQ,59,16,14,38
+BanglishBERT,context_free,42,51,7BSKyDBYhoQ,20,3,4,89
+BanglishBERT,context_free,42,51,8JZHXUY_ZS0,308,53,129,491
+BanglishBERT,context_free,42,51,AFOJysjyOTw,480,41,24,98
+BanglishBERT,context_free,42,51,BXzPCy2jW3Y,78,28,43,386
+BanglishBERT,context_free,42,51,C3IP88UdTXM,74,8,4,28
+BanglishBERT,context_free,42,51,H6S8bmEkg5I,276,66,146,565
+BanglishBERT,context_free,42,51,Iplto7-fdjY,79,9,14,54
+BanglishBERT,context_free,42,51,Q-FDhqGAIiQ,100,25,11,76
+BanglishBERT,context_free,42,51,XMWLrxD9CT0,29,8,10,74
+BanglishBERT,context_free,42,51,_41lgrQJZzU,145,80,196,491
+BanglishBERT,context_free,42,51,_FufZXYPRIY,160,41,163,543
+BanglishBERT,context_free,42,51,aaOQ_4CrlQo,112,24,115,536
+BanglishBERT,context_free,42,51,eSdVn64a09w,38,13,9,91
+BanglishBERT,context_free,42,51,j4VDOFet49E,175,36,17,141
+BanglishBERT,context_free,42,51,jx-f3p8Nve0,148,73,34,195
+BanglishBERT,context_free,42,51,ksqJer25Lkk,341,81,148,388
+BanglishBERT,context_free,42,51,o5pdVVI8JAs,208,31,51,138
+BanglishBERT,context_free,42,51,yi5Cxshlzuo,134,26,37,133
+BanglishBERT,context_free,42,51,zdYKroNWdok,251,58,79,359
+BanglishBERT,context_free,85,7,2eCmv5pY_Vs,118,56,104,298
+BanglishBERT,context_free,85,7,3HMGbsKXVTQ,56,19,12,40
+BanglishBERT,context_free,85,7,AFOJysjyOTw,477,44,22,100
+BanglishBERT,context_free,85,7,BXzPCy2jW3Y,81,25,48,381
+BanglishBERT,context_free,85,7,Bvv8V2MCsLs,215,42,26,127
+BanglishBERT,context_free,85,7,C3IP88UdTXM,77,5,3,29
+BanglishBERT,context_free,85,7,H6S8bmEkg5I,267,75,142,569
+BanglishBERT,context_free,85,7,IrTFrS2AhLU,415,71,27,190
+BanglishBERT,context_free,85,7,KaxZ6WkiMyo,39,5,12,203
+BanglishBERT,context_free,85,7,QSU9xsQq38M,53,8,8,43
+BanglishBERT,context_free,85,7,TVwFdBkyJc8,93,33,47,528
+BanglishBERT,context_free,85,7,aexEIN9BY6w,66,24,8,123
+BanglishBERT,context_free,85,7,gZmMyrofgdw,295,39,74,258
+BanglishBERT,context_free,85,7,l69ZckU1DVo,111,5,3,26
+BanglishBERT,context_free,85,7,lRm3KH2zoCM,99,26,46,835
+BanglishBERT,context_free,85,7,mA-hGlHuNCY,103,38,51,384
+BanglishBERT,context_free,85,7,o5pdVVI8JAs,203,36,51,138
+BanglishBERT,context_free,85,7,rFnDk9oC9-g,97,19,24,173
+BanglishBERT,context_free,85,7,tYmRHHEb1Yo,245,79,71,412
+BanglishBERT,context_free,85,7,yRYNZM_zXxs,123,35,122,283
+BanglishBERT,context_free,85,12,2eCmv5pY_Vs,120,54,102,300
+BanglishBERT,context_free,85,12,3HMGbsKXVTQ,58,17,13,39
+BanglishBERT,context_free,85,12,AFOJysjyOTw,476,45,22,100
+BanglishBERT,context_free,85,12,BXzPCy2jW3Y,83,23,40,389
+BanglishBERT,context_free,85,12,Bvv8V2MCsLs,222,35,19,134
+BanglishBERT,context_free,85,12,C3IP88UdTXM,75,7,6,26
+BanglishBERT,context_free,85,12,H6S8bmEkg5I,266,76,142,569
+BanglishBERT,context_free,85,12,IrTFrS2AhLU,422,64,19,198
+BanglishBERT,context_free,85,12,KaxZ6WkiMyo,38,6,13,202
+BanglishBERT,context_free,85,12,QSU9xsQq38M,49,12,6,45
+BanglishBERT,context_free,85,12,TVwFdBkyJc8,96,30,61,514
+BanglishBERT,context_free,85,12,aexEIN9BY6w,69,21,13,118
+BanglishBERT,context_free,85,12,gZmMyrofgdw,296,38,80,252
+BanglishBERT,context_free,85,12,l69ZckU1DVo,109,7,5,24
+BanglishBERT,context_free,85,12,lRm3KH2zoCM,93,32,45,836
+BanglishBERT,context_free,85,12,mA-hGlHuNCY,97,44,50,385
+BanglishBERT,context_free,85,12,o5pdVVI8JAs,201,38,56,133
+BanglishBERT,context_free,85,12,rFnDk9oC9-g,102,14,30,167
+BanglishBERT,context_free,85,12,tYmRHHEb1Yo,256,68,80,403
+BanglishBERT,context_free,85,12,yRYNZM_zXxs,126,32,121,284
+BanglishBERT,context_free,85,51,2eCmv5pY_Vs,113,61,100,302
+BanglishBERT,context_free,85,51,3HMGbsKXVTQ,59,16,12,40
+BanglishBERT,context_free,85,51,AFOJysjyOTw,482,39,20,102
+BanglishBERT,context_free,85,51,BXzPCy2jW3Y,76,30,41,388
+BanglishBERT,context_free,85,51,Bvv8V2MCsLs,219,38,30,123
+BanglishBERT,context_free,85,51,C3IP88UdTXM,74,8,8,24
+BanglishBERT,context_free,85,51,H6S8bmEkg5I,269,73,163,548
+BanglishBERT,context_free,85,51,IrTFrS2AhLU,410,76,23,194
+BanglishBERT,context_free,85,51,KaxZ6WkiMyo,41,3,15,200
+BanglishBERT,context_free,85,51,QSU9xsQq38M,52,9,7,44
+BanglishBERT,context_free,85,51,TVwFdBkyJc8,94,32,57,518
+BanglishBERT,context_free,85,51,aexEIN9BY6w,61,29,12,119
+BanglishBERT,context_free,85,51,gZmMyrofgdw,299,35,72,260
+BanglishBERT,context_free,85,51,l69ZckU1DVo,108,8,7,22
+BanglishBERT,context_free,85,51,lRm3KH2zoCM,95,30,55,826
+BanglishBERT,context_free,85,51,mA-hGlHuNCY,100,41,51,384
+BanglishBERT,context_free,85,51,o5pdVVI8JAs,205,34,57,132
+BanglishBERT,context_free,85,51,rFnDk9oC9-g,98,18,23,174
+BanglishBERT,context_free,85,51,tYmRHHEb1Yo,258,66,79,404
+BanglishBERT,context_free,85,51,yRYNZM_zXxs,133,25,128,277
+IndicBERT v2,context,0,7,2jRtDDXJMgk,40,11,3,90
+IndicBERT v2,context,0,7,3HMGbsKXVTQ,58,17,7,45
+IndicBERT v2,context,0,7,5dG8tT87yw8,392,161,66,692
+IndicBERT v2,context,0,7,6UWavQM5Y48,438,14,36,107
+IndicBERT v2,context,0,7,9Itykg6EntI,110,28,23,225
+IndicBERT v2,context,0,7,C3IP88UdTXM,75,7,6,26
+IndicBERT v2,context,0,7,C6WT8dEpHuA,176,82,30,390
+IndicBERT v2,context,0,7,HdEhGZVUnJk,357,29,42,249
+IndicBERT v2,context,0,7,OkeUG12Xqac,141,30,10,222
+IndicBERT v2,context,0,7,QSU9xsQq38M,54,7,8,43
+IndicBERT v2,context,0,7,_41lgrQJZzU,128,97,154,533
+IndicBERT v2,context,0,7,aaOQ_4CrlQo,115,21,84,567
+IndicBERT v2,context,0,7,dL3CrQfYfms,310,91,99,604
+IndicBERT v2,context,0,7,iUfJOp1C6l0,122,36,27,53
+IndicBERT v2,context,0,7,mA-hGlHuNCY,89,52,38,397
+IndicBERT v2,context,0,7,mA9rhOUG-tc,103,27,28,188
+IndicBERT v2,context,0,7,o5pdVVI8JAs,208,31,52,137
+IndicBERT v2,context,0,7,tUwJ8oSgF0s,16,5,5,60
+IndicBERT v2,context,0,7,v4rFykrH0qk,25,28,8,134
+IndicBERT v2,context,0,7,zdYKroNWdok,237,72,66,372
+IndicBERT v2,context,0,12,2jRtDDXJMgk,40,11,4,89
+IndicBERT v2,context,0,12,3HMGbsKXVTQ,56,19,7,45
+IndicBERT v2,context,0,12,5dG8tT87yw8,406,147,83,675
+IndicBERT v2,context,0,12,6UWavQM5Y48,431,21,39,104
+IndicBERT v2,context,0,12,9Itykg6EntI,111,27,26,222
+IndicBERT v2,context,0,12,C3IP88UdTXM,76,6,5,27
+IndicBERT v2,context,0,12,C6WT8dEpHuA,188,70,37,383
+IndicBERT v2,context,0,12,HdEhGZVUnJk,351,35,37,254
+IndicBERT v2,context,0,12,OkeUG12Xqac,143,28,10,222
+IndicBERT v2,context,0,12,QSU9xsQq38M,51,10,9,42
+IndicBERT v2,context,0,12,_41lgrQJZzU,133,92,155,532
+IndicBERT v2,context,0,12,aaOQ_4CrlQo,112,24,71,580
+IndicBERT v2,context,0,12,dL3CrQfYfms,292,109,93,610
+IndicBERT v2,context,0,12,iUfJOp1C6l0,122,36,29,51
+IndicBERT v2,context,0,12,mA-hGlHuNCY,95,46,42,393
+IndicBERT v2,context,0,12,mA9rhOUG-tc,106,24,30,186
+IndicBERT v2,context,0,12,o5pdVVI8JAs,214,25,52,137
+IndicBERT v2,context,0,12,tUwJ8oSgF0s,16,5,4,61
+IndicBERT v2,context,0,12,v4rFykrH0qk,33,20,15,127
+IndicBERT v2,context,0,12,zdYKroNWdok,242,67,62,376
+IndicBERT v2,context,0,51,2jRtDDXJMgk,41,10,3,90
+IndicBERT v2,context,0,51,3HMGbsKXVTQ,59,16,5,47
+IndicBERT v2,context,0,51,5dG8tT87yw8,390,163,62,696
+IndicBERT v2,context,0,51,6UWavQM5Y48,426,26,30,113
+IndicBERT v2,context,0,51,9Itykg6EntI,109,29,18,230
+IndicBERT v2,context,0,51,C3IP88UdTXM,76,6,2,30
+IndicBERT v2,context,0,51,C6WT8dEpHuA,167,91,20,400
+IndicBERT v2,context,0,51,HdEhGZVUnJk,345,41,33,258
+IndicBERT v2,context,0,51,OkeUG12Xqac,141,30,5,227
+IndicBERT v2,context,0,51,QSU9xsQq38M,53,8,6,45
+IndicBERT v2,context,0,51,_41lgrQJZzU,125,100,158,529
+IndicBERT v2,context,0,51,aaOQ_4CrlQo,114,22,78,573
+IndicBERT v2,context,0,51,dL3CrQfYfms,291,110,74,629
+IndicBERT v2,context,0,51,iUfJOp1C6l0,111,47,19,61
+IndicBERT v2,context,0,51,mA-hGlHuNCY,90,51,38,397
+IndicBERT v2,context,0,51,mA9rhOUG-tc,98,32,22,194
+IndicBERT v2,context,0,51,o5pdVVI8JAs,201,38,52,137
+IndicBERT v2,context,0,51,tUwJ8oSgF0s,16,5,3,62
+IndicBERT v2,context,0,51,v4rFykrH0qk,35,18,18,124
+IndicBERT v2,context,0,51,zdYKroNWdok,240,69,60,378
+IndicBERT v2,context,42,7,3HMGbsKXVTQ,64,11,10,42
+IndicBERT v2,context,42,7,7BSKyDBYhoQ,19,4,5,88
+IndicBERT v2,context,42,7,8JZHXUY_ZS0,294,67,113,507
+IndicBERT v2,context,42,7,AFOJysjyOTw,481,40,17,105
+IndicBERT v2,context,42,7,BXzPCy2jW3Y,71,35,19,410
+IndicBERT v2,context,42,7,C3IP88UdTXM,77,5,5,27
+IndicBERT v2,context,42,7,H6S8bmEkg5I,259,83,91,620
+IndicBERT v2,context,42,7,Iplto7-fdjY,82,6,13,55
+IndicBERT v2,context,42,7,Q-FDhqGAIiQ,99,26,5,82
+IndicBERT v2,context,42,7,XMWLrxD9CT0,32,5,4,80
+IndicBERT v2,context,42,7,_41lgrQJZzU,137,88,162,525
+IndicBERT v2,context,42,7,_FufZXYPRIY,149,52,82,624
+IndicBERT v2,context,42,7,aaOQ_4CrlQo,110,26,55,596
+IndicBERT v2,context,42,7,eSdVn64a09w,44,7,14,86
+IndicBERT v2,context,42,7,j4VDOFet49E,170,41,14,144
+IndicBERT v2,context,42,7,jx-f3p8Nve0,144,77,28,201
+IndicBERT v2,context,42,7,ksqJer25Lkk,304,118,70,466
+IndicBERT v2,context,42,7,o5pdVVI8JAs,202,37,44,145
+IndicBERT v2,context,42,7,yi5Cxshlzuo,117,43,26,144
+IndicBERT v2,context,42,7,zdYKroNWdok,249,60,65,373
+IndicBERT v2,context,42,12,3HMGbsKXVTQ,60,15,8,44
+IndicBERT v2,context,42,12,7BSKyDBYhoQ,19,4,2,91
+IndicBERT v2,context,42,12,8JZHXUY_ZS0,288,73,98,522
+IndicBERT v2,context,42,12,AFOJysjyOTw,474,47,15,107
+IndicBERT v2,context,42,12,BXzPCy2jW3Y,66,40,8,421
+IndicBERT v2,context,42,12,C3IP88UdTXM,75,7,3,29
+IndicBERT v2,context,42,12,H6S8bmEkg5I,254,88,82,629
+IndicBERT v2,context,42,12,Iplto7-fdjY,79,9,13,55
+IndicBERT v2,context,42,12,Q-FDhqGAIiQ,94,31,6,81
+IndicBERT v2,context,42,12,XMWLrxD9CT0,29,8,4,80
+IndicBERT v2,context,42,12,_41lgrQJZzU,130,95,141,546
+IndicBERT v2,context,42,12,_FufZXYPRIY,145,56,58,648
+IndicBERT v2,context,42,12,aaOQ_4CrlQo,98,38,49,602
+IndicBERT v2,context,42,12,eSdVn64a09w,38,13,11,89
+IndicBERT v2,context,42,12,j4VDOFet49E,149,62,11,147
+IndicBERT v2,context,42,12,jx-f3p8Nve0,148,73,19,210
+IndicBERT v2,context,42,12,ksqJer25Lkk,288,134,67,469
+IndicBERT v2,context,42,12,o5pdVVI8JAs,207,32,44,145
+IndicBERT v2,context,42,12,yi5Cxshlzuo,110,50,28,142
+IndicBERT v2,context,42,12,zdYKroNWdok,250,59,62,376
+IndicBERT v2,context,42,51,3HMGbsKXVTQ,62,13,10,42
+IndicBERT v2,context,42,51,7BSKyDBYhoQ,20,3,1,92
+IndicBERT v2,context,42,51,8JZHXUY_ZS0,301,60,113,507
+IndicBERT v2,context,42,51,AFOJysjyOTw,482,39,18,104
+IndicBERT v2,context,42,51,BXzPCy2jW3Y,71,35,18,411
+IndicBERT v2,context,42,51,C3IP88UdTXM,77,5,5,27
+IndicBERT v2,context,42,51,H6S8bmEkg5I,263,79,103,608
+IndicBERT v2,context,42,51,Iplto7-fdjY,80,8,14,54
+IndicBERT v2,context,42,51,Q-FDhqGAIiQ,93,32,6,81
+IndicBERT v2,context,42,51,XMWLrxD9CT0,31,6,5,79
+IndicBERT v2,context,42,51,_41lgrQJZzU,135,90,166,521
+IndicBERT v2,context,42,51,_FufZXYPRIY,154,47,81,625
+IndicBERT v2,context,42,51,aaOQ_4CrlQo,113,23,61,590
+IndicBERT v2,context,42,51,eSdVn64a09w,40,11,10,90
+IndicBERT v2,context,42,51,j4VDOFet49E,174,37,19,139
+IndicBERT v2,context,42,51,jx-f3p8Nve0,143,78,22,207
+IndicBERT v2,context,42,51,ksqJer25Lkk,303,119,75,461
+IndicBERT v2,context,42,51,o5pdVVI8JAs,205,34,44,145
+IndicBERT v2,context,42,51,yi5Cxshlzuo,114,46,24,146
+IndicBERT v2,context,42,51,zdYKroNWdok,250,59,62,376
+IndicBERT v2,context,85,7,2eCmv5pY_Vs,132,42,95,307
+IndicBERT v2,context,85,7,3HMGbsKXVTQ,63,12,7,45
+IndicBERT v2,context,85,7,AFOJysjyOTw,481,40,18,104
+IndicBERT v2,context,85,7,BXzPCy2jW3Y,72,34,19,410
+IndicBERT v2,context,85,7,Bvv8V2MCsLs,218,39,26,127
+IndicBERT v2,context,85,7,C3IP88UdTXM,77,5,6,26
+IndicBERT v2,context,85,7,H6S8bmEkg5I,272,70,126,585
+IndicBERT v2,context,85,7,IrTFrS2AhLU,434,52,24,193
+IndicBERT v2,context,85,7,KaxZ6WkiMyo,41,3,12,203
+IndicBERT v2,context,85,7,QSU9xsQq38M,54,7,10,41
+IndicBERT v2,context,85,7,TVwFdBkyJc8,86,40,31,544
+IndicBERT v2,context,85,7,aexEIN9BY6w,64,26,3,128
+IndicBERT v2,context,85,7,gZmMyrofgdw,305,29,80,252
+IndicBERT v2,context,85,7,l69ZckU1DVo,110,6,4,25
+IndicBERT v2,context,85,7,lRm3KH2zoCM,94,31,37,844
+IndicBERT v2,context,85,7,mA-hGlHuNCY,94,47,41,394
+IndicBERT v2,context,85,7,o5pdVVI8JAs,211,28,49,140
+IndicBERT v2,context,85,7,rFnDk9oC9-g,90,26,20,177
+IndicBERT v2,context,85,7,tYmRHHEb1Yo,241,83,49,434
+IndicBERT v2,context,85,7,yRYNZM_zXxs,122,36,123,282
+IndicBERT v2,context,85,12,2eCmv5pY_Vs,122,52,94,308
+IndicBERT v2,context,85,12,3HMGbsKXVTQ,57,18,6,46
+IndicBERT v2,context,85,12,AFOJysjyOTw,485,36,15,107
+IndicBERT v2,context,85,12,BXzPCy2jW3Y,73,33,25,404
+IndicBERT v2,context,85,12,Bvv8V2MCsLs,216,41,20,133
+IndicBERT v2,context,85,12,C3IP88UdTXM,77,5,4,28
+IndicBERT v2,context,85,12,H6S8bmEkg5I,254,88,94,617
+IndicBERT v2,context,85,12,IrTFrS2AhLU,415,71,19,198
+IndicBERT v2,context,85,12,KaxZ6WkiMyo,39,5,8,207
+IndicBERT v2,context,85,12,QSU9xsQq38M,54,7,10,41
+IndicBERT v2,context,85,12,TVwFdBkyJc8,86,40,27,548
+IndicBERT v2,context,85,12,aexEIN9BY6w,69,21,5,126
+IndicBERT v2,context,85,12,gZmMyrofgdw,299,35,73,259
+IndicBERT v2,context,85,12,l69ZckU1DVo,106,10,4,25
+IndicBERT v2,context,85,12,lRm3KH2zoCM,91,34,43,838
+IndicBERT v2,context,85,12,mA-hGlHuNCY,95,46,50,385
+IndicBERT v2,context,85,12,o5pdVVI8JAs,216,23,58,131
+IndicBERT v2,context,85,12,rFnDk9oC9-g,90,26,16,181
+IndicBERT v2,context,85,12,tYmRHHEb1Yo,239,85,36,447
+IndicBERT v2,context,85,12,yRYNZM_zXxs,127,31,123,282
+IndicBERT v2,context,85,51,2eCmv5pY_Vs,130,44,90,312
+IndicBERT v2,context,85,51,3HMGbsKXVTQ,62,13,10,42
+IndicBERT v2,context,85,51,AFOJysjyOTw,487,34,21,101
+IndicBERT v2,context,85,51,BXzPCy2jW3Y,75,31,18,411
+IndicBERT v2,context,85,51,Bvv8V2MCsLs,230,27,28,125
+IndicBERT v2,context,85,51,C3IP88UdTXM,77,5,4,28
+IndicBERT v2,context,85,51,H6S8bmEkg5I,261,81,111,600
+IndicBERT v2,context,85,51,IrTFrS2AhLU,427,59,27,190
+IndicBERT v2,context,85,51,KaxZ6WkiMyo,41,3,15,200
+IndicBERT v2,context,85,51,QSU9xsQq38M,53,8,10,41
+IndicBERT v2,context,85,51,TVwFdBkyJc8,84,42,32,543
+IndicBERT v2,context,85,51,aexEIN9BY6w,66,24,6,125
+IndicBERT v2,context,85,51,gZmMyrofgdw,301,33,82,250
+IndicBERT v2,context,85,51,l69ZckU1DVo,112,4,5,24
+IndicBERT v2,context,85,51,lRm3KH2zoCM,94,31,50,831
+IndicBERT v2,context,85,51,mA-hGlHuNCY,96,45,47,388
+IndicBERT v2,context,85,51,o5pdVVI8JAs,210,29,57,132
+IndicBERT v2,context,85,51,rFnDk9oC9-g,92,24,28,169
+IndicBERT v2,context,85,51,tYmRHHEb1Yo,245,79,52,431
+IndicBERT v2,context,85,51,yRYNZM_zXxs,119,39,112,293
+IndicBERT v2,context_free,0,7,2jRtDDXJMgk,41,10,3,90
+IndicBERT v2,context_free,0,7,3HMGbsKXVTQ,62,13,10,42
+IndicBERT v2,context_free,0,7,5dG8tT87yw8,422,131,107,651
+IndicBERT v2,context_free,0,7,6UWavQM5Y48,434,18,37,106
+IndicBERT v2,context_free,0,7,9Itykg6EntI,119,19,33,215
+IndicBERT v2,context_free,0,7,C3IP88UdTXM,78,4,8,24
+IndicBERT v2,context_free,0,7,C6WT8dEpHuA,192,66,42,378
+IndicBERT v2,context_free,0,7,HdEhGZVUnJk,349,37,42,249
+IndicBERT v2,context_free,0,7,OkeUG12Xqac,151,20,11,221
+IndicBERT v2,context_free,0,7,QSU9xsQq38M,53,8,7,44
+IndicBERT v2,context_free,0,7,_41lgrQJZzU,137,88,185,502
+IndicBERT v2,context_free,0,7,aaOQ_4CrlQo,122,14,105,546
+IndicBERT v2,context_free,0,7,dL3CrQfYfms,322,79,117,586
+IndicBERT v2,context_free,0,7,iUfJOp1C6l0,120,38,33,47
+IndicBERT v2,context_free,0,7,mA-hGlHuNCY,95,46,46,389
+IndicBERT v2,context_free,0,7,mA9rhOUG-tc,101,29,26,190
+IndicBERT v2,context_free,0,7,o5pdVVI8JAs,204,35,48,141
+IndicBERT v2,context_free,0,7,tUwJ8oSgF0s,15,6,8,57
+IndicBERT v2,context_free,0,7,v4rFykrH0qk,41,12,33,109
+IndicBERT v2,context_free,0,7,zdYKroNWdok,259,50,73,365
+IndicBERT v2,context_free,0,12,2jRtDDXJMgk,42,9,4,89
+IndicBERT v2,context_free,0,12,3HMGbsKXVTQ,65,10,8,44
+IndicBERT v2,context_free,0,12,5dG8tT87yw8,408,145,97,661
+IndicBERT v2,context_free,0,12,6UWavQM5Y48,427,25,34,109
+IndicBERT v2,context_free,0,12,9Itykg6EntI,119,19,25,223
+IndicBERT v2,context_free,0,12,C3IP88UdTXM,78,4,7,25
+IndicBERT v2,context_free,0,12,C6WT8dEpHuA,183,75,35,385
+IndicBERT v2,context_free,0,12,HdEhGZVUnJk,342,44,36,255
+IndicBERT v2,context_free,0,12,OkeUG12Xqac,152,19,8,224
+IndicBERT v2,context_free,0,12,QSU9xsQq38M,55,6,8,43
+IndicBERT v2,context_free,0,12,_41lgrQJZzU,136,89,175,512
+IndicBERT v2,context_free,0,12,aaOQ_4CrlQo,123,13,109,542
+IndicBERT v2,context_free,0,12,dL3CrQfYfms,314,87,116,587
+IndicBERT v2,context_free,0,12,iUfJOp1C6l0,121,37,26,54
+IndicBERT v2,context_free,0,12,mA-hGlHuNCY,95,46,47,388
+IndicBERT v2,context_free,0,12,mA9rhOUG-tc,104,26,30,186
+IndicBERT v2,context_free,0,12,o5pdVVI8JAs,205,34,50,139
+IndicBERT v2,context_free,0,12,tUwJ8oSgF0s,17,4,8,57
+IndicBERT v2,context_free,0,12,v4rFykrH0qk,40,13,28,114
+IndicBERT v2,context_free,0,12,zdYKroNWdok,252,57,68,370
+IndicBERT v2,context_free,0,51,2jRtDDXJMgk,41,10,6,87
+IndicBERT v2,context_free,0,51,3HMGbsKXVTQ,58,17,8,44
+IndicBERT v2,context_free,0,51,5dG8tT87yw8,411,142,94,664
+IndicBERT v2,context_free,0,51,6UWavQM5Y48,435,17,33,110
+IndicBERT v2,context_free,0,51,9Itykg6EntI,117,21,29,219
+IndicBERT v2,context_free,0,51,C3IP88UdTXM,79,3,6,26
+IndicBERT v2,context_free,0,51,C6WT8dEpHuA,187,71,38,382
+IndicBERT v2,context_free,0,51,HdEhGZVUnJk,347,39,43,248
+IndicBERT v2,context_free,0,51,OkeUG12Xqac,150,21,8,224
+IndicBERT v2,context_free,0,51,QSU9xsQq38M,52,9,9,42
+IndicBERT v2,context_free,0,51,_41lgrQJZzU,138,87,184,503
+IndicBERT v2,context_free,0,51,aaOQ_4CrlQo,120,16,122,529
+IndicBERT v2,context_free,0,51,dL3CrQfYfms,314,87,119,584
+IndicBERT v2,context_free,0,51,iUfJOp1C6l0,118,40,23,57
+IndicBERT v2,context_free,0,51,mA-hGlHuNCY,96,45,46,389
+IndicBERT v2,context_free,0,51,mA9rhOUG-tc,101,29,32,184
+IndicBERT v2,context_free,0,51,o5pdVVI8JAs,201,38,45,144
+IndicBERT v2,context_free,0,51,tUwJ8oSgF0s,17,4,5,60
+IndicBERT v2,context_free,0,51,v4rFykrH0qk,41,12,33,109
+IndicBERT v2,context_free,0,51,zdYKroNWdok,254,55,73,365
+IndicBERT v2,context_free,42,7,3HMGbsKXVTQ,61,14,12,40
+IndicBERT v2,context_free,42,7,7BSKyDBYhoQ,19,4,6,87
+IndicBERT v2,context_free,42,7,8JZHXUY_ZS0,302,59,125,495
+IndicBERT v2,context_free,42,7,AFOJysjyOTw,483,38,19,103
+IndicBERT v2,context_free,42,7,BXzPCy2jW3Y,83,23,33,396
+IndicBERT v2,context_free,42,7,C3IP88UdTXM,79,3,7,25
+IndicBERT v2,context_free,42,7,H6S8bmEkg5I,284,58,155,556
+IndicBERT v2,context_free,42,7,Iplto7-fdjY,84,4,14,54
+IndicBERT v2,context_free,42,7,Q-FDhqGAIiQ,105,20,11,76
+IndicBERT v2,context_free,42,7,XMWLrxD9CT0,32,5,9,75
+IndicBERT v2,context_free,42,7,_41lgrQJZzU,143,82,185,502
+IndicBERT v2,context_free,42,7,_FufZXYPRIY,162,39,123,583
+IndicBERT v2,context_free,42,7,aaOQ_4CrlQo,116,20,104,547
+IndicBERT v2,context_free,42,7,eSdVn64a09w,40,11,8,92
+IndicBERT v2,context_free,42,7,j4VDOFet49E,174,37,23,135
+IndicBERT v2,context_free,42,7,jx-f3p8Nve0,164,57,48,181
+IndicBERT v2,context_free,42,7,ksqJer25Lkk,344,78,145,391
+IndicBERT v2,context_free,42,7,o5pdVVI8JAs,207,32,63,126
+IndicBERT v2,context_free,42,7,yi5Cxshlzuo,124,36,39,131
+IndicBERT v2,context_free,42,7,zdYKroNWdok,268,41,76,362
+IndicBERT v2,context_free,42,12,3HMGbsKXVTQ,64,11,8,44
+IndicBERT v2,context_free,42,12,7BSKyDBYhoQ,18,5,5,88
+IndicBERT v2,context_free,42,12,8JZHXUY_ZS0,298,63,100,520
+IndicBERT v2,context_free,42,12,AFOJysjyOTw,473,48,12,110
+IndicBERT v2,context_free,42,12,BXzPCy2jW3Y,74,32,24,405
+IndicBERT v2,context_free,42,12,C3IP88UdTXM,78,4,5,27
+IndicBERT v2,context_free,42,12,H6S8bmEkg5I,276,66,120,591
+IndicBERT v2,context_free,42,12,Iplto7-fdjY,82,6,10,58
+IndicBERT v2,context_free,42,12,Q-FDhqGAIiQ,100,25,10,77
+IndicBERT v2,context_free,42,12,XMWLrxD9CT0,32,5,7,77
+IndicBERT v2,context_free,42,12,_41lgrQJZzU,136,89,165,522
+IndicBERT v2,context_free,42,12,_FufZXYPRIY,158,43,96,610
+IndicBERT v2,context_free,42,12,aaOQ_4CrlQo,115,21,86,565
+IndicBERT v2,context_free,42,12,eSdVn64a09w,40,11,4,96
+IndicBERT v2,context_free,42,12,j4VDOFet49E,169,42,19,139
+IndicBERT v2,context_free,42,12,jx-f3p8Nve0,150,71,27,202
+IndicBERT v2,context_free,42,12,ksqJer25Lkk,335,87,118,418
+IndicBERT v2,context_free,42,12,o5pdVVI8JAs,202,37,51,138
+IndicBERT v2,context_free,42,12,yi5Cxshlzuo,118,42,28,142
+IndicBERT v2,context_free,42,12,zdYKroNWdok,252,57,60,378
+IndicBERT v2,context_free,42,51,3HMGbsKXVTQ,61,14,8,44
+IndicBERT v2,context_free,42,51,7BSKyDBYhoQ,19,4,3,90
+IndicBERT v2,context_free,42,51,8JZHXUY_ZS0,289,72,107,513
+IndicBERT v2,context_free,42,51,AFOJysjyOTw,474,47,13,109
+IndicBERT v2,context_free,42,51,BXzPCy2jW3Y,81,25,33,396
+IndicBERT v2,context_free,42,51,C3IP88UdTXM,78,4,5,27
+IndicBERT v2,context_free,42,51,H6S8bmEkg5I,283,59,143,568
+IndicBERT v2,context_free,42,51,Iplto7-fdjY,80,8,13,55
+IndicBERT v2,context_free,42,51,Q-FDhqGAIiQ,107,18,14,73
+IndicBERT v2,context_free,42,51,XMWLrxD9CT0,35,2,5,79
+IndicBERT v2,context_free,42,51,_41lgrQJZzU,141,84,181,506
+IndicBERT v2,context_free,42,51,_FufZXYPRIY,165,36,127,579
+IndicBERT v2,context_free,42,51,aaOQ_4CrlQo,117,19,94,557
+IndicBERT v2,context_free,42,51,eSdVn64a09w,39,12,8,92
+IndicBERT v2,context_free,42,51,j4VDOFet49E,177,34,21,137
+IndicBERT v2,context_free,42,51,jx-f3p8Nve0,157,64,46,183
+IndicBERT v2,context_free,42,51,ksqJer25Lkk,335,87,118,418
+IndicBERT v2,context_free,42,51,o5pdVVI8JAs,202,37,48,141
+IndicBERT v2,context_free,42,51,yi5Cxshlzuo,124,36,39,131
+IndicBERT v2,context_free,42,51,zdYKroNWdok,254,55,69,369
+IndicBERT v2,context_free,85,7,2eCmv5pY_Vs,127,47,96,306
+IndicBERT v2,context_free,85,7,3HMGbsKXVTQ,62,13,7,45
+IndicBERT v2,context_free,85,7,AFOJysjyOTw,479,42,17,105
+IndicBERT v2,context_free,85,7,BXzPCy2jW3Y,80,26,37,392
+IndicBERT v2,context_free,85,7,Bvv8V2MCsLs,217,40,16,137
+IndicBERT v2,context_free,85,7,C3IP88UdTXM,78,4,6,26
+IndicBERT v2,context_free,85,7,H6S8bmEkg5I,280,62,153,558
+IndicBERT v2,context_free,85,7,IrTFrS2AhLU,416,70,17,200
+IndicBERT v2,context_free,85,7,KaxZ6WkiMyo,40,4,12,203
+IndicBERT v2,context_free,85,7,QSU9xsQq38M,53,8,6,45
+IndicBERT v2,context_free,85,7,TVwFdBkyJc8,100,26,48,527
+IndicBERT v2,context_free,85,7,aexEIN9BY6w,69,21,4,127
+IndicBERT v2,context_free,85,7,gZmMyrofgdw,297,37,78,254
+IndicBERT v2,context_free,85,7,l69ZckU1DVo,103,13,5,24
+IndicBERT v2,context_free,85,7,lRm3KH2zoCM,95,30,43,838
+IndicBERT v2,context_free,85,7,mA-hGlHuNCY,99,42,50,385
+IndicBERT v2,context_free,85,7,o5pdVVI8JAs,207,32,57,132
+IndicBERT v2,context_free,85,7,rFnDk9oC9-g,94,22,29,168
+IndicBERT v2,context_free,85,7,tYmRHHEb1Yo,260,64,64,419
+IndicBERT v2,context_free,85,7,yRYNZM_zXxs,129,29,127,278
+IndicBERT v2,context_free,85,12,2eCmv5pY_Vs,127,47,91,311
+IndicBERT v2,context_free,85,12,3HMGbsKXVTQ,59,16,6,46
+IndicBERT v2,context_free,85,12,AFOJysjyOTw,473,48,15,107
+IndicBERT v2,context_free,85,12,BXzPCy2jW3Y,79,27,28,401
+IndicBERT v2,context_free,85,12,Bvv8V2MCsLs,213,44,20,133
+IndicBERT v2,context_free,85,12,C3IP88UdTXM,78,4,5,27
+IndicBERT v2,context_free,85,12,H6S8bmEkg5I,268,74,127,584
+IndicBERT v2,context_free,85,12,IrTFrS2AhLU,404,82,16,201
+IndicBERT v2,context_free,85,12,KaxZ6WkiMyo,37,7,12,203
+IndicBERT v2,context_free,85,12,QSU9xsQq38M,50,11,6,45
+IndicBERT v2,context_free,85,12,TVwFdBkyJc8,96,30,43,532
+IndicBERT v2,context_free,85,12,aexEIN9BY6w,65,25,5,126
+IndicBERT v2,context_free,85,12,gZmMyrofgdw,294,40,69,263
+IndicBERT v2,context_free,85,12,l69ZckU1DVo,101,15,4,25
+IndicBERT v2,context_free,85,12,lRm3KH2zoCM,90,35,43,838
+IndicBERT v2,context_free,85,12,mA-hGlHuNCY,98,43,47,388
+IndicBERT v2,context_free,85,12,o5pdVVI8JAs,204,35,45,144
+IndicBERT v2,context_free,85,12,rFnDk9oC9-g,93,23,31,166
+IndicBERT v2,context_free,85,12,tYmRHHEb1Yo,253,71,51,432
+IndicBERT v2,context_free,85,12,yRYNZM_zXxs,125,33,104,301
+IndicBERT v2,context_free,85,51,2eCmv5pY_Vs,131,43,97,305
+IndicBERT v2,context_free,85,51,3HMGbsKXVTQ,62,13,10,42
+IndicBERT v2,context_free,85,51,AFOJysjyOTw,484,37,17,105
+IndicBERT v2,context_free,85,51,BXzPCy2jW3Y,74,32,44,385
+IndicBERT v2,context_free,85,51,Bvv8V2MCsLs,225,32,20,133
+IndicBERT v2,context_free,85,51,C3IP88UdTXM,78,4,4,28
+IndicBERT v2,context_free,85,51,H6S8bmEkg5I,278,64,159,552
+IndicBERT v2,context_free,85,51,IrTFrS2AhLU,412,74,19,198
+IndicBERT v2,context_free,85,51,KaxZ6WkiMyo,40,4,19,196
+IndicBERT v2,context_free,85,51,QSU9xsQq38M,53,8,7,44
+IndicBERT v2,context_free,85,51,TVwFdBkyJc8,99,27,51,524
+IndicBERT v2,context_free,85,51,aexEIN9BY6w,69,21,6,125
+IndicBERT v2,context_free,85,51,gZmMyrofgdw,299,35,82,250
+IndicBERT v2,context_free,85,51,l69ZckU1DVo,107,9,4,25
+IndicBERT v2,context_free,85,51,lRm3KH2zoCM,99,26,53,828
+IndicBERT v2,context_free,85,51,mA-hGlHuNCY,101,40,53,382
+IndicBERT v2,context_free,85,51,o5pdVVI8JAs,209,30,48,141
+IndicBERT v2,context_free,85,51,rFnDk9oC9-g,94,22,31,166
+IndicBERT v2,context_free,85,51,tYmRHHEb1Yo,257,67,68,415
+IndicBERT v2,context_free,85,51,yRYNZM_zXxs,128,30,127,278
+XLM-R-base,context,0,7,2jRtDDXJMgk,39,12,6,87
+XLM-R-base,context,0,7,3HMGbsKXVTQ,60,15,10,42
+XLM-R-base,context,0,7,5dG8tT87yw8,384,169,67,691
+XLM-R-base,context,0,7,6UWavQM5Y48,428,24,37,106
+XLM-R-base,context,0,7,9Itykg6EntI,103,35,17,231
+XLM-R-base,context,0,7,C3IP88UdTXM,74,8,6,26
+XLM-R-base,context,0,7,C6WT8dEpHuA,149,109,30,390
+XLM-R-base,context,0,7,HdEhGZVUnJk,344,42,33,258
+XLM-R-base,context,0,7,OkeUG12Xqac,135,36,14,218
+XLM-R-base,context,0,7,QSU9xsQq38M,47,14,7,44
+XLM-R-base,context,0,7,_41lgrQJZzU,109,116,126,561
+XLM-R-base,context,0,7,aaOQ_4CrlQo,113,23,69,582
+XLM-R-base,context,0,7,dL3CrQfYfms,297,104,90,613
+XLM-R-base,context,0,7,iUfJOp1C6l0,120,38,25,55
+XLM-R-base,context,0,7,mA-hGlHuNCY,93,48,34,401
+XLM-R-base,context,0,7,mA9rhOUG-tc,102,28,20,196
+XLM-R-base,context,0,7,o5pdVVI8JAs,202,37,46,143
+XLM-R-base,context,0,7,tUwJ8oSgF0s,17,4,6,59
+XLM-R-base,context,0,7,v4rFykrH0qk,33,20,24,118
+XLM-R-base,context,0,7,zdYKroNWdok,238,71,68,370
+XLM-R-base,context,0,12,2jRtDDXJMgk,41,10,7,86
+XLM-R-base,context,0,12,3HMGbsKXVTQ,54,21,6,46
+XLM-R-base,context,0,12,5dG8tT87yw8,393,160,83,675
+XLM-R-base,context,0,12,6UWavQM5Y48,436,16,41,102
+XLM-R-base,context,0,12,9Itykg6EntI,113,25,19,229
+XLM-R-base,context,0,12,C3IP88UdTXM,77,5,9,23
+XLM-R-base,context,0,12,C6WT8dEpHuA,161,97,31,389
+XLM-R-base,context,0,12,HdEhGZVUnJk,350,36,41,250
+XLM-R-base,context,0,12,OkeUG12Xqac,149,22,16,216
+XLM-R-base,context,0,12,QSU9xsQq38M,49,12,5,46
+XLM-R-base,context,0,12,_41lgrQJZzU,117,108,150,537
+XLM-R-base,context,0,12,aaOQ_4CrlQo,108,28,85,566
+XLM-R-base,context,0,12,dL3CrQfYfms,304,97,103,600
+XLM-R-base,context,0,12,iUfJOp1C6l0,121,37,28,52
+XLM-R-base,context,0,12,mA-hGlHuNCY,87,54,32,403
+XLM-R-base,context,0,12,mA9rhOUG-tc,95,35,19,197
+XLM-R-base,context,0,12,o5pdVVI8JAs,199,40,46,143
+XLM-R-base,context,0,12,tUwJ8oSgF0s,19,2,7,58
+XLM-R-base,context,0,12,v4rFykrH0qk,33,20,22,120
+XLM-R-base,context,0,12,zdYKroNWdok,239,70,68,370
+XLM-R-base,context,0,51,2jRtDDXJMgk,43,8,7,86
+XLM-R-base,context,0,51,3HMGbsKXVTQ,58,17,7,45
+XLM-R-base,context,0,51,5dG8tT87yw8,384,169,69,689
+XLM-R-base,context,0,51,6UWavQM5Y48,431,21,46,97
+XLM-R-base,context,0,51,9Itykg6EntI,107,31,22,226
+XLM-R-base,context,0,51,C3IP88UdTXM,73,9,4,28
+XLM-R-base,context,0,51,C6WT8dEpHuA,148,110,24,396
+XLM-R-base,context,0,51,HdEhGZVUnJk,350,36,40,251
+XLM-R-base,context,0,51,OkeUG12Xqac,141,30,15,217
+XLM-R-base,context,0,51,QSU9xsQq38M,50,11,5,46
+XLM-R-base,context,0,51,_41lgrQJZzU,110,115,150,537
+XLM-R-base,context,0,51,aaOQ_4CrlQo,110,26,85,566
+XLM-R-base,context,0,51,dL3CrQfYfms,292,109,67,636
+XLM-R-base,context,0,51,iUfJOp1C6l0,122,36,25,55
+XLM-R-base,context,0,51,mA-hGlHuNCY,92,49,35,400
+XLM-R-base,context,0,51,mA9rhOUG-tc,98,32,24,192
+XLM-R-base,context,0,51,o5pdVVI8JAs,197,42,42,147
+XLM-R-base,context,0,51,tUwJ8oSgF0s,17,4,4,61
+XLM-R-base,context,0,51,v4rFykrH0qk,36,17,22,120
+XLM-R-base,context,0,51,zdYKroNWdok,252,57,66,372
+XLM-R-base,context,42,7,3HMGbsKXVTQ,49,26,5,47
+XLM-R-base,context,42,7,7BSKyDBYhoQ,19,4,4,89
+XLM-R-base,context,42,7,8JZHXUY_ZS0,286,75,109,511
+XLM-R-base,context,42,7,AFOJysjyOTw,467,54,13,109
+XLM-R-base,context,42,7,BXzPCy2jW3Y,73,33,22,407
+XLM-R-base,context,42,7,C3IP88UdTXM,74,8,4,28
+XLM-R-base,context,42,7,H6S8bmEkg5I,272,70,136,575
+XLM-R-base,context,42,7,Iplto7-fdjY,79,9,15,53
+XLM-R-base,context,42,7,Q-FDhqGAIiQ,95,30,11,76
+XLM-R-base,context,42,7,XMWLrxD9CT0,33,4,7,77
+XLM-R-base,context,42,7,_41lgrQJZzU,128,97,166,521
+XLM-R-base,context,42,7,_FufZXYPRIY,147,54,87,619
+XLM-R-base,context,42,7,aaOQ_4CrlQo,103,33,47,604
+XLM-R-base,context,42,7,eSdVn64a09w,40,11,13,87
+XLM-R-base,context,42,7,j4VDOFet49E,143,68,10,148
+XLM-R-base,context,42,7,jx-f3p8Nve0,156,65,28,201
+XLM-R-base,context,42,7,ksqJer25Lkk,300,122,77,459
+XLM-R-base,context,42,7,o5pdVVI8JAs,196,43,37,152
+XLM-R-base,context,42,7,yi5Cxshlzuo,121,39,26,144
+XLM-R-base,context,42,7,zdYKroNWdok,253,56,70,368
+XLM-R-base,context,42,12,3HMGbsKXVTQ,54,21,8,44
+XLM-R-base,context,42,12,7BSKyDBYhoQ,19,4,5,88
+XLM-R-base,context,42,12,8JZHXUY_ZS0,281,80,91,529
+XLM-R-base,context,42,12,AFOJysjyOTw,470,51,19,103
+XLM-R-base,context,42,12,BXzPCy2jW3Y,69,37,19,410
+XLM-R-base,context,42,12,C3IP88UdTXM,79,3,6,26
+XLM-R-base,context,42,12,H6S8bmEkg5I,258,84,83,628
+XLM-R-base,context,42,12,Iplto7-fdjY,77,11,12,56
+XLM-R-base,context,42,12,Q-FDhqGAIiQ,84,41,7,80
+XLM-R-base,context,42,12,XMWLrxD9CT0,32,5,7,77
+XLM-R-base,context,42,12,_41lgrQJZzU,125,100,141,546
+XLM-R-base,context,42,12,_FufZXYPRIY,150,51,81,625
+XLM-R-base,context,42,12,aaOQ_4CrlQo,100,36,49,602
+XLM-R-base,context,42,12,eSdVn64a09w,37,14,11,89
+XLM-R-base,context,42,12,j4VDOFet49E,153,58,9,149
+XLM-R-base,context,42,12,jx-f3p8Nve0,135,86,20,209
+XLM-R-base,context,42,12,ksqJer25Lkk,297,125,83,453
+XLM-R-base,context,42,12,o5pdVVI8JAs,186,53,33,156
+XLM-R-base,context,42,12,yi5Cxshlzuo,121,39,26,144
+XLM-R-base,context,42,12,zdYKroNWdok,243,66,60,378
+XLM-R-base,context,42,51,3HMGbsKXVTQ,55,20,6,46
+XLM-R-base,context,42,51,7BSKyDBYhoQ,20,3,5,88
+XLM-R-base,context,42,51,8JZHXUY_ZS0,293,68,103,517
+XLM-R-base,context,42,51,AFOJysjyOTw,470,51,12,110
+XLM-R-base,context,42,51,BXzPCy2jW3Y,71,35,26,403
+XLM-R-base,context,42,51,C3IP88UdTXM,72,10,9,23
+XLM-R-base,context,42,51,H6S8bmEkg5I,264,78,109,602
+XLM-R-base,context,42,51,Iplto7-fdjY,80,8,11,57
+XLM-R-base,context,42,51,Q-FDhqGAIiQ,88,37,11,76
+XLM-R-base,context,42,51,XMWLrxD9CT0,31,6,3,81
+XLM-R-base,context,42,51,_41lgrQJZzU,119,106,155,532
+XLM-R-base,context,42,51,_FufZXYPRIY,140,61,72,634
+XLM-R-base,context,42,51,aaOQ_4CrlQo,96,40,60,591
+XLM-R-base,context,42,51,eSdVn64a09w,38,13,11,89
+XLM-R-base,context,42,51,j4VDOFet49E,151,60,12,146
+XLM-R-base,context,42,51,jx-f3p8Nve0,142,79,30,199
+XLM-R-base,context,42,51,ksqJer25Lkk,292,130,92,444
+XLM-R-base,context,42,51,o5pdVVI8JAs,188,51,44,145
+XLM-R-base,context,42,51,yi5Cxshlzuo,115,45,20,150
+XLM-R-base,context,42,51,zdYKroNWdok,234,75,62,376
+XLM-R-base,context,85,7,2eCmv5pY_Vs,110,64,93,309
+XLM-R-base,context,85,7,3HMGbsKXVTQ,57,18,9,43
+XLM-R-base,context,85,7,AFOJysjyOTw,479,42,25,97
+XLM-R-base,context,85,7,BXzPCy2jW3Y,74,32,21,408
+XLM-R-base,context,85,7,Bvv8V2MCsLs,214,43,25,128
+XLM-R-base,context,85,7,C3IP88UdTXM,76,6,8,24
+XLM-R-base,context,85,7,H6S8bmEkg5I,261,81,108,603
+XLM-R-base,context,85,7,IrTFrS2AhLU,418,68,22,195
+XLM-R-base,context,85,7,KaxZ6WkiMyo,35,9,10,205
+XLM-R-base,context,85,7,QSU9xsQq38M,53,8,7,44
+XLM-R-base,context,85,7,TVwFdBkyJc8,83,43,34,541
+XLM-R-base,context,85,7,aexEIN9BY6w,67,23,9,122
+XLM-R-base,context,85,7,gZmMyrofgdw,305,29,93,239
+XLM-R-base,context,85,7,l69ZckU1DVo,109,7,7,22
+XLM-R-base,context,85,7,lRm3KH2zoCM,82,43,32,849
+XLM-R-base,context,85,7,mA-hGlHuNCY,95,46,39,396
+XLM-R-base,context,85,7,o5pdVVI8JAs,198,41,47,142
+XLM-R-base,context,85,7,rFnDk9oC9-g,88,28,24,173
+XLM-R-base,context,85,7,tYmRHHEb1Yo,238,86,43,440
+XLM-R-base,context,85,7,yRYNZM_zXxs,126,32,132,273
+XLM-R-base,context,85,12,2eCmv5pY_Vs,119,55,91,311
+XLM-R-base,context,85,12,3HMGbsKXVTQ,61,14,8,44
+XLM-R-base,context,85,12,AFOJysjyOTw,484,37,25,97
+XLM-R-base,context,85,12,BXzPCy2jW3Y,80,26,28,401
+XLM-R-base,context,85,12,Bvv8V2MCsLs,220,37,26,127
+XLM-R-base,context,85,12,C3IP88UdTXM,78,4,5,27
+XLM-R-base,context,85,12,H6S8bmEkg5I,268,74,126,585
+XLM-R-base,context,85,12,IrTFrS2AhLU,420,66,31,186
+XLM-R-base,context,85,12,KaxZ6WkiMyo,35,9,8,207
+XLM-R-base,context,85,12,QSU9xsQq38M,49,12,11,40
+XLM-R-base,context,85,12,TVwFdBkyJc8,87,39,26,549
+XLM-R-base,context,85,12,aexEIN9BY6w,69,21,10,121
+XLM-R-base,context,85,12,gZmMyrofgdw,301,33,104,228
+XLM-R-base,context,85,12,l69ZckU1DVo,105,11,7,22
+XLM-R-base,context,85,12,lRm3KH2zoCM,85,40,45,836
+XLM-R-base,context,85,12,mA-hGlHuNCY,103,38,43,392
+XLM-R-base,context,85,12,o5pdVVI8JAs,203,36,51,138
+XLM-R-base,context,85,12,rFnDk9oC9-g,90,26,19,178
+XLM-R-base,context,85,12,tYmRHHEb1Yo,238,86,45,438
+XLM-R-base,context,85,12,yRYNZM_zXxs,124,34,130,275
+XLM-R-base,context,85,51,2eCmv5pY_Vs,113,61,100,302
+XLM-R-base,context,85,51,3HMGbsKXVTQ,59,16,8,44
+XLM-R-base,context,85,51,AFOJysjyOTw,475,46,17,105
+XLM-R-base,context,85,51,BXzPCy2jW3Y,72,34,18,411
+XLM-R-base,context,85,51,Bvv8V2MCsLs,217,40,32,121
+XLM-R-base,context,85,51,C3IP88UdTXM,75,7,7,25
+XLM-R-base,context,85,51,H6S8bmEkg5I,268,74,132,579
+XLM-R-base,context,85,51,IrTFrS2AhLU,416,70,23,194
+XLM-R-base,context,85,51,KaxZ6WkiMyo,33,11,10,205
+XLM-R-base,context,85,51,QSU9xsQq38M,49,12,8,43
+XLM-R-base,context,85,51,TVwFdBkyJc8,86,40,34,541
+XLM-R-base,context,85,51,aexEIN9BY6w,65,25,8,123
+XLM-R-base,context,85,51,gZmMyrofgdw,301,33,90,242
+XLM-R-base,context,85,51,l69ZckU1DVo,108,8,6,23
+XLM-R-base,context,85,51,lRm3KH2zoCM,85,40,40,841
+XLM-R-base,context,85,51,mA-hGlHuNCY,90,51,34,401
+XLM-R-base,context,85,51,o5pdVVI8JAs,197,42,46,143
+XLM-R-base,context,85,51,rFnDk9oC9-g,93,23,26,171
+XLM-R-base,context,85,51,tYmRHHEb1Yo,231,93,43,440
+XLM-R-base,context,85,51,yRYNZM_zXxs,127,31,137,268
+XLM-R-base,context_free,0,7,2jRtDDXJMgk,40,11,8,85
+XLM-R-base,context_free,0,7,3HMGbsKXVTQ,56,19,10,42
+XLM-R-base,context_free,0,7,5dG8tT87yw8,405,148,93,665
+XLM-R-base,context_free,0,7,6UWavQM5Y48,431,21,40,103
+XLM-R-base,context_free,0,7,9Itykg6EntI,112,26,24,224
+XLM-R-base,context_free,0,7,C3IP88UdTXM,75,7,11,21
+XLM-R-base,context_free,0,7,C6WT8dEpHuA,169,89,46,374
+XLM-R-base,context_free,0,7,HdEhGZVUnJk,348,38,51,240
+XLM-R-base,context_free,0,7,OkeUG12Xqac,143,28,14,218
+XLM-R-base,context_free,0,7,QSU9xsQq38M,52,9,8,43
+XLM-R-base,context_free,0,7,_41lgrQJZzU,137,88,175,512
+XLM-R-base,context_free,0,7,aaOQ_4CrlQo,121,15,102,549
+XLM-R-base,context_free,0,7,dL3CrQfYfms,306,95,121,582
+XLM-R-base,context_free,0,7,iUfJOp1C6l0,125,33,27,53
+XLM-R-base,context_free,0,7,mA-hGlHuNCY,94,47,46,389
+XLM-R-base,context_free,0,7,mA9rhOUG-tc,103,27,26,190
+XLM-R-base,context_free,0,7,o5pdVVI8JAs,199,40,44,145
+XLM-R-base,context_free,0,7,tUwJ8oSgF0s,16,5,4,61
+XLM-R-base,context_free,0,7,v4rFykrH0qk,35,18,28,114
+XLM-R-base,context_free,0,7,zdYKroNWdok,246,63,71,367
+XLM-R-base,context_free,0,12,2jRtDDXJMgk,43,8,9,84
+XLM-R-base,context_free,0,12,3HMGbsKXVTQ,60,15,8,44
+XLM-R-base,context_free,0,12,5dG8tT87yw8,391,162,88,670
+XLM-R-base,context_free,0,12,6UWavQM5Y48,432,20,37,106
+XLM-R-base,context_free,0,12,9Itykg6EntI,108,30,23,225
+XLM-R-base,context_free,0,12,C3IP88UdTXM,79,3,9,23
+XLM-R-base,context_free,0,12,C6WT8dEpHuA,175,83,46,374
+XLM-R-base,context_free,0,12,HdEhGZVUnJk,345,41,42,249
+XLM-R-base,context_free,0,12,OkeUG12Xqac,147,24,15,217
+XLM-R-base,context_free,0,12,QSU9xsQq38M,54,7,8,43
+XLM-R-base,context_free,0,12,_41lgrQJZzU,140,85,194,493
+XLM-R-base,context_free,0,12,aaOQ_4CrlQo,122,14,121,530
+XLM-R-base,context_free,0,12,dL3CrQfYfms,314,87,108,595
+XLM-R-base,context_free,0,12,iUfJOp1C6l0,118,40,31,49
+XLM-R-base,context_free,0,12,mA-hGlHuNCY,96,45,43,392
+XLM-R-base,context_free,0,12,mA9rhOUG-tc,107,23,25,191
+XLM-R-base,context_free,0,12,o5pdVVI8JAs,204,35,50,139
+XLM-R-base,context_free,0,12,tUwJ8oSgF0s,16,5,5,60
+XLM-R-base,context_free,0,12,v4rFykrH0qk,43,10,32,110
+XLM-R-base,context_free,0,12,zdYKroNWdok,243,66,76,362
+XLM-R-base,context_free,0,51,2jRtDDXJMgk,42,9,9,84
+XLM-R-base,context_free,0,51,3HMGbsKXVTQ,56,19,10,42
+XLM-R-base,context_free,0,51,5dG8tT87yw8,389,164,75,683
+XLM-R-base,context_free,0,51,6UWavQM5Y48,430,22,35,108
+XLM-R-base,context_free,0,51,9Itykg6EntI,107,31,24,224
+XLM-R-base,context_free,0,51,C3IP88UdTXM,77,5,6,26
+XLM-R-base,context_free,0,51,C6WT8dEpHuA,170,88,42,378
+XLM-R-base,context_free,0,51,HdEhGZVUnJk,344,42,34,257
+XLM-R-base,context_free,0,51,OkeUG12Xqac,141,30,16,216
+XLM-R-base,context_free,0,51,QSU9xsQq38M,49,12,6,45
+XLM-R-base,context_free,0,51,_41lgrQJZzU,130,95,173,514
+XLM-R-base,context_free,0,51,aaOQ_4CrlQo,119,17,118,533
+XLM-R-base,context_free,0,51,dL3CrQfYfms,301,100,110,593
+XLM-R-base,context_free,0,51,iUfJOp1C6l0,121,37,25,55
+XLM-R-base,context_free,0,51,mA-hGlHuNCY,95,46,40,395
+XLM-R-base,context_free,0,51,mA9rhOUG-tc,103,27,23,193
+XLM-R-base,context_free,0,51,o5pdVVI8JAs,195,44,48,141
+XLM-R-base,context_free,0,51,tUwJ8oSgF0s,17,4,4,61
+XLM-R-base,context_free,0,51,v4rFykrH0qk,43,10,25,117
+XLM-R-base,context_free,0,51,zdYKroNWdok,237,72,57,381
+XLM-R-base,context_free,42,7,3HMGbsKXVTQ,59,16,8,44
+XLM-R-base,context_free,42,7,7BSKyDBYhoQ,20,3,5,88
+XLM-R-base,context_free,42,7,8JZHXUY_ZS0,292,69,128,492
+XLM-R-base,context_free,42,7,AFOJysjyOTw,477,44,18,104
+XLM-R-base,context_free,42,7,BXzPCy2jW3Y,84,22,28,401
+XLM-R-base,context_free,42,7,C3IP88UdTXM,77,5,8,24
+XLM-R-base,context_free,42,7,H6S8bmEkg5I,263,79,135,576
+XLM-R-base,context_free,42,7,Iplto7-fdjY,78,10,19,49
+XLM-R-base,context_free,42,7,Q-FDhqGAIiQ,103,22,14,73
+XLM-R-base,context_free,42,7,XMWLrxD9CT0,32,5,11,73
+XLM-R-base,context_free,42,7,_41lgrQJZzU,132,93,173,514
+XLM-R-base,context_free,42,7,_FufZXYPRIY,160,41,123,583
+XLM-R-base,context_free,42,7,aaOQ_4CrlQo,112,24,93,558
+XLM-R-base,context_free,42,7,eSdVn64a09w,43,8,16,84
+XLM-R-base,context_free,42,7,j4VDOFet49E,170,41,17,141
+XLM-R-base,context_free,42,7,jx-f3p8Nve0,162,59,42,187
+XLM-R-base,context_free,42,7,ksqJer25Lkk,329,93,128,408
+XLM-R-base,context_free,42,7,o5pdVVI8JAs,194,45,45,144
+XLM-R-base,context_free,42,7,yi5Cxshlzuo,117,43,28,142
+XLM-R-base,context_free,42,7,zdYKroNWdok,245,64,76,362
+XLM-R-base,context_free,42,12,3HMGbsKXVTQ,57,18,6,46
+XLM-R-base,context_free,42,12,7BSKyDBYhoQ,21,2,4,89
+XLM-R-base,context_free,42,12,8JZHXUY_ZS0,297,64,115,505
+XLM-R-base,context_free,42,12,AFOJysjyOTw,473,48,19,103
+XLM-R-base,context_free,42,12,BXzPCy2jW3Y,84,22,25,404
+XLM-R-base,context_free,42,12,C3IP88UdTXM,77,5,7,25
+XLM-R-base,context_free,42,12,H6S8bmEkg5I,265,77,131,580
+XLM-R-base,context_free,42,12,Iplto7-fdjY,80,8,16,52
+XLM-R-base,context_free,42,12,Q-FDhqGAIiQ,95,30,13,74
+XLM-R-base,context_free,42,12,XMWLrxD9CT0,34,3,10,74
+XLM-R-base,context_free,42,12,_41lgrQJZzU,140,85,177,510
+XLM-R-base,context_free,42,12,_FufZXYPRIY,159,42,109,597
+XLM-R-base,context_free,42,12,aaOQ_4CrlQo,115,21,97,554
+XLM-R-base,context_free,42,12,eSdVn64a09w,40,11,12,88
+XLM-R-base,context_free,42,12,j4VDOFet49E,173,38,19,139
+XLM-R-base,context_free,42,12,jx-f3p8Nve0,151,70,34,195
+XLM-R-base,context_free,42,12,ksqJer25Lkk,329,93,135,401
+XLM-R-base,context_free,42,12,o5pdVVI8JAs,198,41,52,137
+XLM-R-base,context_free,42,12,yi5Cxshlzuo,120,40,26,144
+XLM-R-base,context_free,42,12,zdYKroNWdok,250,59,70,368
+XLM-R-base,context_free,42,51,3HMGbsKXVTQ,53,22,7,45
+XLM-R-base,context_free,42,51,7BSKyDBYhoQ,21,2,5,88
+XLM-R-base,context_free,42,51,8JZHXUY_ZS0,296,65,105,515
+XLM-R-base,context_free,42,51,AFOJysjyOTw,475,46,11,111
+XLM-R-base,context_free,42,51,BXzPCy2jW3Y,79,27,19,410
+XLM-R-base,context_free,42,51,C3IP88UdTXM,80,2,7,25
+XLM-R-base,context_free,42,51,H6S8bmEkg5I,251,91,122,589
+XLM-R-base,context_free,42,51,Iplto7-fdjY,78,10,15,53
+XLM-R-base,context_free,42,51,Q-FDhqGAIiQ,104,21,11,76
+XLM-R-base,context_free,42,51,XMWLrxD9CT0,31,6,5,79
+XLM-R-base,context_free,42,51,_41lgrQJZzU,128,97,157,530
+XLM-R-base,context_free,42,51,_FufZXYPRIY,150,51,105,601
+XLM-R-base,context_free,42,51,aaOQ_4CrlQo,115,21,95,556
+XLM-R-base,context_free,42,51,eSdVn64a09w,39,12,12,88
+XLM-R-base,context_free,42,51,j4VDOFet49E,151,60,16,142
+XLM-R-base,context_free,42,51,jx-f3p8Nve0,166,55,42,187
+XLM-R-base,context_free,42,51,ksqJer25Lkk,322,100,128,408
+XLM-R-base,context_free,42,51,o5pdVVI8JAs,185,54,46,143
+XLM-R-base,context_free,42,51,yi5Cxshlzuo,115,45,27,143
+XLM-R-base,context_free,42,51,zdYKroNWdok,237,72,69,369
+XLM-R-base,context_free,85,7,2eCmv5pY_Vs,114,60,93,309
+XLM-R-base,context_free,85,7,3HMGbsKXVTQ,58,17,9,43
+XLM-R-base,context_free,85,7,AFOJysjyOTw,475,46,13,109
+XLM-R-base,context_free,85,7,BXzPCy2jW3Y,82,24,33,396
+XLM-R-base,context_free,85,7,Bvv8V2MCsLs,209,48,27,126
+XLM-R-base,context_free,85,7,C3IP88UdTXM,77,5,8,24
+XLM-R-base,context_free,85,7,H6S8bmEkg5I,272,70,155,556
+XLM-R-base,context_free,85,7,IrTFrS2AhLU,402,84,21,196
+XLM-R-base,context_free,85,7,KaxZ6WkiMyo,37,7,11,204
+XLM-R-base,context_free,85,7,QSU9xsQq38M,48,13,9,42
+XLM-R-base,context_free,85,7,TVwFdBkyJc8,90,36,54,521
+XLM-R-base,context_free,85,7,aexEIN9BY6w,69,21,7,124
+XLM-R-base,context_free,85,7,gZmMyrofgdw,285,49,78,254
+XLM-R-base,context_free,85,7,l69ZckU1DVo,105,11,5,24
+XLM-R-base,context_free,85,7,lRm3KH2zoCM,93,32,40,841
+XLM-R-base,context_free,85,7,mA-hGlHuNCY,98,43,40,395
+XLM-R-base,context_free,85,7,o5pdVVI8JAs,201,38,54,135
+XLM-R-base,context_free,85,7,rFnDk9oC9-g,96,20,37,160
+XLM-R-base,context_free,85,7,tYmRHHEb1Yo,243,81,62,421
+XLM-R-base,context_free,85,7,yRYNZM_zXxs,127,31,127,278
+XLM-R-base,context_free,85,12,2eCmv5pY_Vs,103,71,93,309
+XLM-R-base,context_free,85,12,3HMGbsKXVTQ,53,22,8,44
+XLM-R-base,context_free,85,12,AFOJysjyOTw,461,60,14,108
+XLM-R-base,context_free,85,12,BXzPCy2jW3Y,72,34,19,410
+XLM-R-base,context_free,85,12,Bvv8V2MCsLs,205,52,19,134
+XLM-R-base,context_free,85,12,C3IP88UdTXM,75,7,6,26
+XLM-R-base,context_free,85,12,H6S8bmEkg5I,257,85,110,601
+XLM-R-base,context_free,85,12,IrTFrS2AhLU,379,107,13,204
+XLM-R-base,context_free,85,12,KaxZ6WkiMyo,34,10,8,207
+XLM-R-base,context_free,85,12,QSU9xsQq38M,43,18,5,46
+XLM-R-base,context_free,85,12,TVwFdBkyJc8,80,46,34,541
+XLM-R-base,context_free,85,12,aexEIN9BY6w,64,26,11,120
+XLM-R-base,context_free,85,12,gZmMyrofgdw,273,61,57,275
+XLM-R-base,context_free,85,12,l69ZckU1DVo,105,11,4,25
+XLM-R-base,context_free,85,12,lRm3KH2zoCM,76,49,22,859
+XLM-R-base,context_free,85,12,mA-hGlHuNCY,91,50,38,397
+XLM-R-base,context_free,85,12,o5pdVVI8JAs,189,50,42,147
+XLM-R-base,context_free,85,12,rFnDk9oC9-g,92,24,30,167
+XLM-R-base,context_free,85,12,tYmRHHEb1Yo,227,97,50,433
+XLM-R-base,context_free,85,12,yRYNZM_zXxs,122,36,105,300
+XLM-R-base,context_free,85,51,2eCmv5pY_Vs,114,60,98,304
+XLM-R-base,context_free,85,51,3HMGbsKXVTQ,58,17,10,42
+XLM-R-base,context_free,85,51,AFOJysjyOTw,482,39,19,103
+XLM-R-base,context_free,85,51,BXzPCy2jW3Y,83,23,24,405
+XLM-R-base,context_free,85,51,Bvv8V2MCsLs,219,38,26,127
+XLM-R-base,context_free,85,51,C3IP88UdTXM,78,4,8,24
+XLM-R-base,context_free,85,51,H6S8bmEkg5I,278,64,149,562
+XLM-R-base,context_free,85,51,IrTFrS2AhLU,392,94,17,200
+XLM-R-base,context_free,85,51,KaxZ6WkiMyo,37,7,21,194
+XLM-R-base,context_free,85,51,QSU9xsQq38M,52,9,10,41
+XLM-R-base,context_free,85,51,TVwFdBkyJc8,96,30,55,520
+XLM-R-base,context_free,85,51,aexEIN9BY6w,67,23,12,119
+XLM-R-base,context_free,85,51,gZmMyrofgdw,297,37,88,244
+XLM-R-base,context_free,85,51,l69ZckU1DVo,105,11,7,22
+XLM-R-base,context_free,85,51,lRm3KH2zoCM,89,36,43,838
+XLM-R-base,context_free,85,51,mA-hGlHuNCY,105,36,51,384
+XLM-R-base,context_free,85,51,o5pdVVI8JAs,201,38,56,133
+XLM-R-base,context_free,85,51,rFnDk9oC9-g,91,25,32,165
+XLM-R-base,context_free,85,51,tYmRHHEb1Yo,247,77,53,430
+XLM-R-base,context_free,85,51,yRYNZM_zXxs,129,29,128,277
+mBERT,context,0,7,2jRtDDXJMgk,41,10,12,81
+mBERT,context,0,7,3HMGbsKXVTQ,55,20,10,42
+mBERT,context,0,7,5dG8tT87yw8,385,168,114,644
+mBERT,context,0,7,6UWavQM5Y48,418,34,44,99
+mBERT,context,0,7,9Itykg6EntI,109,29,22,226
+mBERT,context,0,7,C3IP88UdTXM,77,5,7,25
+mBERT,context,0,7,C6WT8dEpHuA,160,98,39,381
+mBERT,context,0,7,HdEhGZVUnJk,353,33,56,235
+mBERT,context,0,7,OkeUG12Xqac,132,39,9,223
+mBERT,context,0,7,QSU9xsQq38M,47,14,12,39
+mBERT,context,0,7,_41lgrQJZzU,133,92,164,523
+mBERT,context,0,7,aaOQ_4CrlQo,110,26,102,549
+mBERT,context,0,7,dL3CrQfYfms,308,93,111,592
+mBERT,context,0,7,iUfJOp1C6l0,113,45,23,57
+mBERT,context,0,7,mA-hGlHuNCY,87,54,44,391
+mBERT,context,0,7,mA9rhOUG-tc,106,24,30,186
+mBERT,context,0,7,o5pdVVI8JAs,197,42,63,126
+mBERT,context,0,7,tUwJ8oSgF0s,17,4,7,58
+mBERT,context,0,7,v4rFykrH0qk,40,13,34,108
+mBERT,context,0,7,zdYKroNWdok,243,66,82,356
+mBERT,context,0,12,2jRtDDXJMgk,42,9,12,81
+mBERT,context,0,12,3HMGbsKXVTQ,53,22,10,42
+mBERT,context,0,12,5dG8tT87yw8,411,142,120,638
+mBERT,context,0,12,6UWavQM5Y48,419,33,31,112
+mBERT,context,0,12,9Itykg6EntI,113,25,27,221
+mBERT,context,0,12,C3IP88UdTXM,78,4,8,24
+mBERT,context,0,12,C6WT8dEpHuA,159,99,33,387
+mBERT,context,0,12,HdEhGZVUnJk,341,45,57,234
+mBERT,context,0,12,OkeUG12Xqac,126,45,11,221
+mBERT,context,0,12,QSU9xsQq38M,45,16,9,42
+mBERT,context,0,12,_41lgrQJZzU,132,93,174,513
+mBERT,context,0,12,aaOQ_4CrlQo,106,30,96,555
+mBERT,context,0,12,dL3CrQfYfms,302,99,113,590
+mBERT,context,0,12,iUfJOp1C6l0,105,53,16,64
+mBERT,context,0,12,mA-hGlHuNCY,84,57,44,391
+mBERT,context,0,12,mA9rhOUG-tc,103,27,25,191
+mBERT,context,0,12,o5pdVVI8JAs,191,48,55,134
+mBERT,context,0,12,tUwJ8oSgF0s,18,3,8,57
+mBERT,context,0,12,v4rFykrH0qk,43,10,33,109
+mBERT,context,0,12,zdYKroNWdok,231,78,80,358
+mBERT,context,0,51,2jRtDDXJMgk,43,8,13,80
+mBERT,context,0,51,3HMGbsKXVTQ,61,14,10,42
+mBERT,context,0,51,5dG8tT87yw8,407,146,124,634
+mBERT,context,0,51,6UWavQM5Y48,433,19,51,92
+mBERT,context,0,51,9Itykg6EntI,112,26,31,217
+mBERT,context,0,51,C3IP88UdTXM,78,4,6,26
+mBERT,context,0,51,C6WT8dEpHuA,169,89,42,378
+mBERT,context,0,51,HdEhGZVUnJk,343,43,53,238
+mBERT,context,0,51,OkeUG12Xqac,132,39,12,220
+mBERT,context,0,51,QSU9xsQq38M,46,15,11,40
+mBERT,context,0,51,_41lgrQJZzU,140,85,181,506
+mBERT,context,0,51,aaOQ_4CrlQo,112,24,115,536
+mBERT,context,0,51,dL3CrQfYfms,300,101,117,586
+mBERT,context,0,51,iUfJOp1C6l0,113,45,21,59
+mBERT,context,0,51,mA-hGlHuNCY,93,48,44,391
+mBERT,context,0,51,mA9rhOUG-tc,108,22,32,184
+mBERT,context,0,51,o5pdVVI8JAs,198,41,62,127
+mBERT,context,0,51,tUwJ8oSgF0s,16,5,10,55
+mBERT,context,0,51,v4rFykrH0qk,44,9,34,108
+mBERT,context,0,51,zdYKroNWdok,246,63,95,343
+mBERT,context,42,7,3HMGbsKXVTQ,41,34,8,44
+mBERT,context,42,7,7BSKyDBYhoQ,18,5,6,87
+mBERT,context,42,7,8JZHXUY_ZS0,287,74,132,488
+mBERT,context,42,7,AFOJysjyOTw,466,55,28,94
+mBERT,context,42,7,BXzPCy2jW3Y,66,40,38,391
+mBERT,context,42,7,C3IP88UdTXM,78,4,10,22
+mBERT,context,42,7,H6S8bmEkg5I,240,102,118,593
+mBERT,context,42,7,Iplto7-fdjY,79,9,20,48
+mBERT,context,42,7,Q-FDhqGAIiQ,99,26,12,75
+mBERT,context,42,7,XMWLrxD9CT0,23,14,6,78
+mBERT,context,42,7,_41lgrQJZzU,140,85,171,516
+mBERT,context,42,7,_FufZXYPRIY,144,57,118,588
+mBERT,context,42,7,aaOQ_4CrlQo,106,30,79,572
+mBERT,context,42,7,eSdVn64a09w,38,13,9,91
+mBERT,context,42,7,j4VDOFet49E,167,44,26,132
+mBERT,context,42,7,jx-f3p8Nve0,164,57,47,182
+mBERT,context,42,7,ksqJer25Lkk,298,124,110,426
+mBERT,context,42,7,o5pdVVI8JAs,195,44,48,141
+mBERT,context,42,7,yi5Cxshlzuo,127,33,45,125
+mBERT,context,42,7,zdYKroNWdok,248,61,90,348
+mBERT,context,42,12,3HMGbsKXVTQ,41,34,6,46
+mBERT,context,42,12,7BSKyDBYhoQ,20,3,6,87
+mBERT,context,42,12,8JZHXUY_ZS0,285,76,134,486
+mBERT,context,42,12,AFOJysjyOTw,472,49,27,95
+mBERT,context,42,12,BXzPCy2jW3Y,68,38,27,402
+mBERT,context,42,12,C3IP88UdTXM,79,3,9,23
+mBERT,context,42,12,H6S8bmEkg5I,219,123,92,619
+mBERT,context,42,12,Iplto7-fdjY,80,8,17,51
+mBERT,context,42,12,Q-FDhqGAIiQ,99,26,11,76
+mBERT,context,42,12,XMWLrxD9CT0,27,10,12,72
+mBERT,context,42,12,_41lgrQJZzU,135,90,165,522
+mBERT,context,42,12,_FufZXYPRIY,139,62,103,603
+mBERT,context,42,12,aaOQ_4CrlQo,95,41,72,579
+mBERT,context,42,12,eSdVn64a09w,37,14,14,86
+mBERT,context,42,12,j4VDOFet49E,153,58,26,132
+mBERT,context,42,12,jx-f3p8Nve0,156,65,36,193
+mBERT,context,42,12,ksqJer25Lkk,281,141,100,436
+mBERT,context,42,12,o5pdVVI8JAs,200,39,55,134
+mBERT,context,42,12,yi5Cxshlzuo,133,27,47,123
+mBERT,context,42,12,zdYKroNWdok,237,72,86,352
+mBERT,context,42,51,3HMGbsKXVTQ,44,31,9,43
+mBERT,context,42,51,7BSKyDBYhoQ,19,4,7,86
+mBERT,context,42,51,8JZHXUY_ZS0,289,72,149,471
+mBERT,context,42,51,AFOJysjyOTw,462,59,18,104
+mBERT,context,42,51,BXzPCy2jW3Y,75,31,46,383
+mBERT,context,42,51,C3IP88UdTXM,78,4,10,22
+mBERT,context,42,51,H6S8bmEkg5I,244,98,115,596
+mBERT,context,42,51,Iplto7-fdjY,80,8,14,54
+mBERT,context,42,51,Q-FDhqGAIiQ,94,31,13,74
+mBERT,context,42,51,XMWLrxD9CT0,34,3,8,76
+mBERT,context,42,51,_41lgrQJZzU,145,80,191,496
+mBERT,context,42,51,_FufZXYPRIY,138,63,101,605
+mBERT,context,42,51,aaOQ_4CrlQo,103,33,72,579
+mBERT,context,42,51,eSdVn64a09w,38,13,9,91
+mBERT,context,42,51,j4VDOFet49E,163,48,24,134
+mBERT,context,42,51,jx-f3p8Nve0,158,63,41,188
+mBERT,context,42,51,ksqJer25Lkk,259,163,83,453
+mBERT,context,42,51,o5pdVVI8JAs,202,37,59,130
+mBERT,context,42,51,yi5Cxshlzuo,129,31,53,117
+mBERT,context,42,51,zdYKroNWdok,234,75,73,365
+mBERT,context,85,7,2eCmv5pY_Vs,124,50,101,301
+mBERT,context,85,7,3HMGbsKXVTQ,47,28,9,43
+mBERT,context,85,7,AFOJysjyOTw,454,67,24,98
+mBERT,context,85,7,BXzPCy2jW3Y,70,36,37,392
+mBERT,context,85,7,Bvv8V2MCsLs,193,64,23,130
+mBERT,context,85,7,C3IP88UdTXM,78,4,9,23
+mBERT,context,85,7,H6S8bmEkg5I,240,102,121,590
+mBERT,context,85,7,IrTFrS2AhLU,397,89,30,187
+mBERT,context,85,7,KaxZ6WkiMyo,35,9,9,206
+mBERT,context,85,7,QSU9xsQq38M,45,16,11,40
+mBERT,context,85,7,TVwFdBkyJc8,92,34,57,518
+mBERT,context,85,7,aexEIN9BY6w,71,19,21,110
+mBERT,context,85,7,gZmMyrofgdw,289,45,104,228
+mBERT,context,85,7,l69ZckU1DVo,104,12,4,25
+mBERT,context,85,7,lRm3KH2zoCM,84,41,61,820
+mBERT,context,85,7,mA-hGlHuNCY,100,41,49,386
+mBERT,context,85,7,o5pdVVI8JAs,199,40,61,128
+mBERT,context,85,7,rFnDk9oC9-g,86,30,26,171
+mBERT,context,85,7,tYmRHHEb1Yo,250,74,56,427
+mBERT,context,85,7,yRYNZM_zXxs,122,36,128,277
+mBERT,context,85,12,2eCmv5pY_Vs,117,57,99,303
+mBERT,context,85,12,3HMGbsKXVTQ,49,26,9,43
+mBERT,context,85,12,AFOJysjyOTw,468,53,33,89
+mBERT,context,85,12,BXzPCy2jW3Y,65,41,28,401
+mBERT,context,85,12,Bvv8V2MCsLs,203,54,22,131
+mBERT,context,85,12,C3IP88UdTXM,76,6,7,25
+mBERT,context,85,12,H6S8bmEkg5I,218,124,112,599
+mBERT,context,85,12,IrTFrS2AhLU,415,71,36,181
+mBERT,context,85,12,KaxZ6WkiMyo,33,11,7,208
+mBERT,context,85,12,QSU9xsQq38M,48,13,10,41
+mBERT,context,85,12,TVwFdBkyJc8,93,33,56,519
+mBERT,context,85,12,aexEIN9BY6w,74,16,18,113
+mBERT,context,85,12,gZmMyrofgdw,294,40,118,214
+mBERT,context,85,12,l69ZckU1DVo,102,14,3,26
+mBERT,context,85,12,lRm3KH2zoCM,83,42,50,831
+mBERT,context,85,12,mA-hGlHuNCY,93,48,52,383
+mBERT,context,85,12,o5pdVVI8JAs,205,34,59,130
+mBERT,context,85,12,rFnDk9oC9-g,86,30,24,173
+mBERT,context,85,12,tYmRHHEb1Yo,225,99,52,431
+mBERT,context,85,12,yRYNZM_zXxs,127,31,141,264
+mBERT,context,85,51,2eCmv5pY_Vs,120,54,99,303
+mBERT,context,85,51,3HMGbsKXVTQ,57,18,11,41
+mBERT,context,85,51,AFOJysjyOTw,470,51,33,89
+mBERT,context,85,51,BXzPCy2jW3Y,70,36,44,385
+mBERT,context,85,51,Bvv8V2MCsLs,200,57,23,130
+mBERT,context,85,51,C3IP88UdTXM,78,4,7,25
+mBERT,context,85,51,H6S8bmEkg5I,204,138,80,631
+mBERT,context,85,51,IrTFrS2AhLU,422,64,45,172
+mBERT,context,85,51,KaxZ6WkiMyo,34,10,8,207
+mBERT,context,85,51,QSU9xsQq38M,41,20,13,38
+mBERT,context,85,51,TVwFdBkyJc8,91,35,69,506
+mBERT,context,85,51,aexEIN9BY6w,76,14,22,109
+mBERT,context,85,51,gZmMyrofgdw,291,43,94,238
+mBERT,context,85,51,l69ZckU1DVo,109,7,5,24
+mBERT,context,85,51,lRm3KH2zoCM,90,35,71,810
+mBERT,context,85,51,mA-hGlHuNCY,99,42,50,385
+mBERT,context,85,51,o5pdVVI8JAs,202,37,65,124
+mBERT,context,85,51,rFnDk9oC9-g,78,38,16,181
+mBERT,context,85,51,tYmRHHEb1Yo,248,76,73,410
+mBERT,context,85,51,yRYNZM_zXxs,128,30,139,266
+mBERT,context_free,0,7,2jRtDDXJMgk,38,13,7,86
+mBERT,context_free,0,7,3HMGbsKXVTQ,58,17,10,42
+mBERT,context_free,0,7,5dG8tT87yw8,390,163,124,634
+mBERT,context_free,0,7,6UWavQM5Y48,426,26,40,103
+mBERT,context_free,0,7,9Itykg6EntI,108,30,25,223
+mBERT,context_free,0,7,C3IP88UdTXM,77,5,11,21
+mBERT,context_free,0,7,C6WT8dEpHuA,169,89,48,372
+mBERT,context_free,0,7,HdEhGZVUnJk,336,50,48,243
+mBERT,context_free,0,7,OkeUG12Xqac,144,27,14,218
+mBERT,context_free,0,7,QSU9xsQq38M,53,8,9,42
+mBERT,context_free,0,7,_41lgrQJZzU,137,88,164,523
+mBERT,context_free,0,7,aaOQ_4CrlQo,111,25,148,503
+mBERT,context_free,0,7,dL3CrQfYfms,312,89,124,579
+mBERT,context_free,0,7,iUfJOp1C6l0,118,40,33,47
+mBERT,context_free,0,7,mA-hGlHuNCY,95,46,44,391
+mBERT,context_free,0,7,mA9rhOUG-tc,108,22,33,183
+mBERT,context_free,0,7,o5pdVVI8JAs,199,40,55,134
+mBERT,context_free,0,7,tUwJ8oSgF0s,16,5,9,56
+mBERT,context_free,0,7,v4rFykrH0qk,36,17,33,109
+mBERT,context_free,0,7,zdYKroNWdok,220,89,72,366
+mBERT,context_free,0,12,2jRtDDXJMgk,42,9,9,84
+mBERT,context_free,0,12,3HMGbsKXVTQ,59,16,11,41
+mBERT,context_free,0,12,5dG8tT87yw8,397,156,129,629
+mBERT,context_free,0,12,6UWavQM5Y48,429,23,48,95
+mBERT,context_free,0,12,9Itykg6EntI,110,28,27,221
+mBERT,context_free,0,12,C3IP88UdTXM,78,4,8,24
+mBERT,context_free,0,12,C6WT8dEpHuA,162,96,42,378
+mBERT,context_free,0,12,HdEhGZVUnJk,325,61,40,251
+mBERT,context_free,0,12,OkeUG12Xqac,140,31,15,217
+mBERT,context_free,0,12,QSU9xsQq38M,50,11,11,40
+mBERT,context_free,0,12,_41lgrQJZzU,136,89,174,513
+mBERT,context_free,0,12,aaOQ_4CrlQo,109,27,146,505
+mBERT,context_free,0,12,dL3CrQfYfms,313,88,137,566
+mBERT,context_free,0,12,iUfJOp1C6l0,114,44,30,50
+mBERT,context_free,0,12,mA-hGlHuNCY,92,49,50,385
+mBERT,context_free,0,12,mA9rhOUG-tc,104,26,29,187
+mBERT,context_free,0,12,o5pdVVI8JAs,200,39,55,134
+mBERT,context_free,0,12,tUwJ8oSgF0s,18,3,9,56
+mBERT,context_free,0,12,v4rFykrH0qk,40,13,31,111
+mBERT,context_free,0,12,zdYKroNWdok,229,80,83,355
+mBERT,context_free,0,51,2jRtDDXJMgk,41,10,6,87
+mBERT,context_free,0,51,3HMGbsKXVTQ,56,19,11,41
+mBERT,context_free,0,51,5dG8tT87yw8,408,145,145,613
+mBERT,context_free,0,51,6UWavQM5Y48,428,24,39,104
+mBERT,context_free,0,51,9Itykg6EntI,112,26,32,216
+mBERT,context_free,0,51,C3IP88UdTXM,79,3,10,22
+mBERT,context_free,0,51,C6WT8dEpHuA,179,79,60,360
+mBERT,context_free,0,51,HdEhGZVUnJk,338,48,59,232
+mBERT,context_free,0,51,OkeUG12Xqac,140,31,18,214
+mBERT,context_free,0,51,QSU9xsQq38M,48,13,11,40
+mBERT,context_free,0,51,_41lgrQJZzU,137,88,181,506
+mBERT,context_free,0,51,aaOQ_4CrlQo,116,20,130,521
+mBERT,context_free,0,51,dL3CrQfYfms,312,89,140,563
+mBERT,context_free,0,51,iUfJOp1C6l0,123,35,34,46
+mBERT,context_free,0,51,mA-hGlHuNCY,94,47,46,389
+mBERT,context_free,0,51,mA9rhOUG-tc,110,20,30,186
+mBERT,context_free,0,51,o5pdVVI8JAs,206,33,59,130
+mBERT,context_free,0,51,tUwJ8oSgF0s,18,3,9,56
+mBERT,context_free,0,51,v4rFykrH0qk,35,18,32,110
+mBERT,context_free,0,51,zdYKroNWdok,235,74,78,360
+mBERT,context_free,42,7,3HMGbsKXVTQ,50,25,8,44
+mBERT,context_free,42,7,7BSKyDBYhoQ,21,2,9,84
+mBERT,context_free,42,7,8JZHXUY_ZS0,297,64,154,466
+mBERT,context_free,42,7,AFOJysjyOTw,468,53,22,100
+mBERT,context_free,42,7,BXzPCy2jW3Y,79,27,49,380
+mBERT,context_free,42,7,C3IP88UdTXM,78,4,10,22
+mBERT,context_free,42,7,H6S8bmEkg5I,255,87,171,540
+mBERT,context_free,42,7,Iplto7-fdjY,77,11,20,48
+mBERT,context_free,42,7,Q-FDhqGAIiQ,103,22,13,74
+mBERT,context_free,42,7,XMWLrxD9CT0,29,8,13,71
+mBERT,context_free,42,7,_41lgrQJZzU,140,85,190,497
+mBERT,context_free,42,7,_FufZXYPRIY,158,43,160,546
+mBERT,context_free,42,7,aaOQ_4CrlQo,112,24,121,530
+mBERT,context_free,42,7,eSdVn64a09w,38,13,11,89
+mBERT,context_free,42,7,j4VDOFet49E,169,42,31,127
+mBERT,context_free,42,7,jx-f3p8Nve0,158,63,45,184
+mBERT,context_free,42,7,ksqJer25Lkk,331,91,163,373
+mBERT,context_free,42,7,o5pdVVI8JAs,204,35,50,139
+mBERT,context_free,42,7,yi5Cxshlzuo,125,35,47,123
+mBERT,context_free,42,7,zdYKroNWdok,242,67,85,353
+mBERT,context_free,42,12,3HMGbsKXVTQ,41,34,5,47
+mBERT,context_free,42,12,7BSKyDBYhoQ,19,4,7,86
+mBERT,context_free,42,12,8JZHXUY_ZS0,289,72,145,475
+mBERT,context_free,42,12,AFOJysjyOTw,459,62,18,104
+mBERT,context_free,42,12,BXzPCy2jW3Y,71,35,31,398
+mBERT,context_free,42,12,C3IP88UdTXM,76,6,8,24
+mBERT,context_free,42,12,H6S8bmEkg5I,246,96,136,575
+mBERT,context_free,42,12,Iplto7-fdjY,76,12,18,50
+mBERT,context_free,42,12,Q-FDhqGAIiQ,91,34,10,77
+mBERT,context_free,42,12,XMWLrxD9CT0,32,5,14,70
+mBERT,context_free,42,12,_41lgrQJZzU,139,86,165,522
+mBERT,context_free,42,12,_FufZXYPRIY,150,51,136,570
+mBERT,context_free,42,12,aaOQ_4CrlQo,113,23,106,545
+mBERT,context_free,42,12,eSdVn64a09w,38,13,11,89
+mBERT,context_free,42,12,j4VDOFet49E,155,56,30,128
+mBERT,context_free,42,12,jx-f3p8Nve0,143,78,37,192
+mBERT,context_free,42,12,ksqJer25Lkk,317,105,146,390
+mBERT,context_free,42,12,o5pdVVI8JAs,195,44,49,140
+mBERT,context_free,42,12,yi5Cxshlzuo,119,41,40,130
+mBERT,context_free,42,12,zdYKroNWdok,237,72,77,361
+mBERT,context_free,42,51,3HMGbsKXVTQ,47,28,8,44
+mBERT,context_free,42,51,7BSKyDBYhoQ,18,5,11,82
+mBERT,context_free,42,51,8JZHXUY_ZS0,302,59,153,467
+mBERT,context_free,42,51,AFOJysjyOTw,463,58,23,99
+mBERT,context_free,42,51,BXzPCy2jW3Y,75,31,42,387
+mBERT,context_free,42,51,C3IP88UdTXM,78,4,10,22
+mBERT,context_free,42,51,H6S8bmEkg5I,262,80,184,527
+mBERT,context_free,42,51,Iplto7-fdjY,80,8,19,49
+mBERT,context_free,42,51,Q-FDhqGAIiQ,104,21,12,75
+mBERT,context_free,42,51,XMWLrxD9CT0,29,8,15,69
+mBERT,context_free,42,51,_41lgrQJZzU,137,88,191,496
+mBERT,context_free,42,51,_FufZXYPRIY,159,42,149,557
+mBERT,context_free,42,51,aaOQ_4CrlQo,107,29,130,521
+mBERT,context_free,42,51,eSdVn64a09w,41,10,12,88
+mBERT,context_free,42,51,j4VDOFet49E,164,47,34,124
+mBERT,context_free,42,51,jx-f3p8Nve0,157,64,50,179
+mBERT,context_free,42,51,ksqJer25Lkk,325,97,170,366
+mBERT,context_free,42,51,o5pdVVI8JAs,202,37,61,128
+mBERT,context_free,42,51,yi5Cxshlzuo,127,33,48,122
+mBERT,context_free,42,51,zdYKroNWdok,238,71,87,351
+mBERT,context_free,85,7,2eCmv5pY_Vs,119,55,103,299
+mBERT,context_free,85,7,3HMGbsKXVTQ,57,18,11,41
+mBERT,context_free,85,7,AFOJysjyOTw,468,53,23,99
+mBERT,context_free,85,7,BXzPCy2jW3Y,73,33,46,383
+mBERT,context_free,85,7,Bvv8V2MCsLs,210,47,29,124
+mBERT,context_free,85,7,C3IP88UdTXM,77,5,9,23
+mBERT,context_free,85,7,H6S8bmEkg5I,261,81,172,539
+mBERT,context_free,85,7,IrTFrS2AhLU,383,103,36,181
+mBERT,context_free,85,7,KaxZ6WkiMyo,35,9,17,198
+mBERT,context_free,85,7,QSU9xsQq38M,45,16,17,34
+mBERT,context_free,85,7,TVwFdBkyJc8,95,31,66,509
+mBERT,context_free,85,7,aexEIN9BY6w,72,18,21,110
+mBERT,context_free,85,7,gZmMyrofgdw,280,54,88,244
+mBERT,context_free,85,7,l69ZckU1DVo,102,14,4,25
+mBERT,context_free,85,7,lRm3KH2zoCM,87,38,61,820
+mBERT,context_free,85,7,mA-hGlHuNCY,97,44,53,382
+mBERT,context_free,85,7,o5pdVVI8JAs,203,36,62,127
+mBERT,context_free,85,7,rFnDk9oC9-g,93,23,41,156
+mBERT,context_free,85,7,tYmRHHEb1Yo,256,68,77,406
+mBERT,context_free,85,7,yRYNZM_zXxs,127,31,148,257
+mBERT,context_free,85,12,2eCmv5pY_Vs,113,61,96,306
+mBERT,context_free,85,12,3HMGbsKXVTQ,54,21,12,40
+mBERT,context_free,85,12,AFOJysjyOTw,464,57,21,101
+mBERT,context_free,85,12,BXzPCy2jW3Y,77,29,46,383
+mBERT,context_free,85,12,Bvv8V2MCsLs,215,42,26,127
+mBERT,context_free,85,12,C3IP88UdTXM,77,5,6,26
+mBERT,context_free,85,12,H6S8bmEkg5I,267,75,183,528
+mBERT,context_free,85,12,IrTFrS2AhLU,399,87,33,184
+mBERT,context_free,85,12,KaxZ6WkiMyo,36,8,13,202
+mBERT,context_free,85,12,QSU9xsQq38M,43,18,13,38
+mBERT,context_free,85,12,TVwFdBkyJc8,92,34,65,510
+mBERT,context_free,85,12,aexEIN9BY6w,69,21,18,113
+mBERT,context_free,85,12,gZmMyrofgdw,258,76,88,244
+mBERT,context_free,85,12,l69ZckU1DVo,104,12,4,25
+mBERT,context_free,85,12,lRm3KH2zoCM,95,30,50,831
+mBERT,context_free,85,12,mA-hGlHuNCY,94,47,57,378
+mBERT,context_free,85,12,o5pdVVI8JAs,204,35,69,120
+mBERT,context_free,85,12,rFnDk9oC9-g,91,25,33,164
+mBERT,context_free,85,12,tYmRHHEb1Yo,256,68,84,399
+mBERT,context_free,85,12,yRYNZM_zXxs,133,25,153,252
+mBERT,context_free,85,51,2eCmv5pY_Vs,111,63,102,300
+mBERT,context_free,85,51,3HMGbsKXVTQ,53,22,12,40
+mBERT,context_free,85,51,AFOJysjyOTw,477,44,33,89
+mBERT,context_free,85,51,BXzPCy2jW3Y,72,34,48,381
+mBERT,context_free,85,51,Bvv8V2MCsLs,206,51,32,121
+mBERT,context_free,85,51,C3IP88UdTXM,78,4,9,23
+mBERT,context_free,85,51,H6S8bmEkg5I,257,85,182,529
+mBERT,context_free,85,51,IrTFrS2AhLU,393,93,33,184
+mBERT,context_free,85,51,KaxZ6WkiMyo,34,10,20,195
+mBERT,context_free,85,51,QSU9xsQq38M,46,15,16,35
+mBERT,context_free,85,51,TVwFdBkyJc8,89,37,53,522
+mBERT,context_free,85,51,aexEIN9BY6w,71,19,19,112
+mBERT,context_free,85,51,gZmMyrofgdw,270,64,110,222
+mBERT,context_free,85,51,l69ZckU1DVo,101,15,5,24
+mBERT,context_free,85,51,lRm3KH2zoCM,88,37,54,827
+mBERT,context_free,85,51,mA-hGlHuNCY,98,43,47,388
+mBERT,context_free,85,51,o5pdVVI8JAs,201,38,67,122
+mBERT,context_free,85,51,rFnDk9oC9-g,93,23,35,162
+mBERT,context_free,85,51,tYmRHHEb1Yo,259,65,82,401
+mBERT,context_free,85,51,yRYNZM_zXxs,129,29,159,246

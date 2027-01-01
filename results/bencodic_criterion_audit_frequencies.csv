@@ -1,0 +1,8 @@
+criterion,description,sample_n,yes,no,uncertain,percent_all,yes_original_bully,original_bully_n,percent_original_bully,yes_original_not_bully
+Cat1,Profanity or Slurs,300,15,285,0,5.00,15,181,8.29,0
+Cat2,Direct Personal Attack,300,47,253,0,15.67,47,181,25.97,0
+Cat3,Indirect Personal Attack,300,53,247,0,17.67,53,181,29.28,0
+Cat4,Direct Group or Organizational Attack,300,41,259,0,13.67,41,181,22.65,0
+Cat5,Indirect Group or Organizational Attack,300,58,242,0,19.33,58,181,32.04,0
+Cat6,Support for Bullying Statements,300,4,296,0,1.33,4,181,2.21,0
+Cat7,Insult through Negative Emojis,300,15,285,0,5.00,15,181,8.29,0

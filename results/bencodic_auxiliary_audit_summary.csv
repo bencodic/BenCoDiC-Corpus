@@ -1,0 +1,6 @@
+sample,attribute,n,validator_agreement_count,raw_agreement_percent,cohens_kappa,adjudicated_count,corpus_reference_matches,corpus_reference_mismatches,audit_accuracy_percent
+random_sample,targetName,300,290,96.67,0.9531,17,296,4,98.67
+random_sample,languageName,300,300,100,1,1,299,1,99.67
+caption_census,targetName,100,95,95,0.9329,8,100,0,100
+caption_census,languageName,100,100,100,1,0,100,0,100
+caption_census,partyShortName,100,100,100,1,0,100,0,100

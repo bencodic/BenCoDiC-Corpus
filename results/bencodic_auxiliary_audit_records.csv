@@ -1,1 +1,901 @@
-
+sample,audit_id,slno,contentType,attribute,corpus_label_pre_correction,validator_1_label,validator_2_label,review_status,expert_label,reference_label
+random_sample,T001,42005,comment,targetName,male,male,male,unflagged,,male
+random_sample,T001,42005,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T002,7314,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T002,7314,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T003,1643,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T003,1643,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T004,48715,comment,targetName,male,male,male,unflagged,,male
+random_sample,T004,48715,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T005,18064,comment,targetName,male,male,male,unflagged,,male
+random_sample,T005,18064,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T006,16083,reply,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T006,16083,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T007,14656,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T007,14656,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T008,9168,comment,targetName,people group,male,organization,validator_disagreement,people group,people group
+random_sample,T008,9168,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T009,48382,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T009,48382,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T010,6735,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T010,6735,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T011,44454,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T011,44454,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T012,48657,comment,targetName,male,male,male,unflagged,,male
+random_sample,T012,48657,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T013,35823,reply,targetName,male,male,male,unflagged,,male
+random_sample,T013,35823,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T014,5713,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T014,5713,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T015,38788,comment,targetName,male,male,male,unflagged,,male
+random_sample,T015,38788,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T016,27715,comment,targetName,male,male,male,unflagged,,male
+random_sample,T016,27715,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T017,2086,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T017,2086,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T018,1956,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T018,1956,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T019,6158,comment,targetName,male,male,male,unflagged,,male
+random_sample,T019,6158,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T020,14356,comment,targetName,general people,people group,general people,validator_disagreement,general people,general people
+random_sample,T020,14356,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T021,15280,comment,targetName,male,male,male,unflagged,,male
+random_sample,T021,15280,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T022,33195,reply,targetName,male,people group,people group,consensus_differs_from_corpus,people group,people group
+random_sample,T022,33195,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T023,39545,comment,targetName,male,male,male,unflagged,,male
+random_sample,T023,39545,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T024,1743,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T024,1743,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T025,36864,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T025,36864,comment,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+random_sample,T026,13059,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T026,13059,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T027,47042,comment,targetName,male,male,male,unflagged,,male
+random_sample,T027,47042,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T028,42691,comment,targetName,male,male,male,unflagged,,male
+random_sample,T028,42691,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T029,46074,comment,targetName,male,male,male,unflagged,,male
+random_sample,T029,46074,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T030,35795,reply,targetName,individual,individual,people group,validator_disagreement,organization,organization
+random_sample,T030,35795,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T031,27557,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T031,27557,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T032,14474,comment,targetName,general people,female,general people,validator_disagreement,general people,general people
+random_sample,T032,14474,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T033,29505,comment,targetName,male,male,male,unflagged,,male
+random_sample,T033,29505,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T034,38708,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T034,38708,comment,languageName,english,english,english,unflagged,,english
+random_sample,T035,18271,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T035,18271,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T036,426,comment,targetName,male,male,male,unflagged,,male
+random_sample,T036,426,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T037,49846,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T037,49846,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T038,10489,reply,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T038,10489,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T039,45865,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T039,45865,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T040,27760,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T040,27760,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T041,22351,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T041,22351,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T042,18250,comment,targetName,male,male,male,unflagged,,male
+random_sample,T042,18250,comment,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+random_sample,T043,10215,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T043,10215,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T044,14138,comment,targetName,male,male,male,unflagged,,male
+random_sample,T044,14138,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T045,50153,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T045,50153,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T046,22111,comment,targetName,female,female,female,unflagged,,female
+random_sample,T046,22111,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T047,6716,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T047,6716,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T048,6096,comment,targetName,people group,male,male,consensus_differs_from_corpus,male,male
+random_sample,T048,6096,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T049,24957,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T049,24957,comment,languageName,english,english,english,unflagged,,english
+random_sample,T050,6356,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T050,6356,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T051,23581,comment,targetName,male,male,male,unflagged,,male
+random_sample,T051,23581,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T052,22594,comment,targetName,male,male,male,unflagged,,male
+random_sample,T052,22594,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T053,39658,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T053,39658,comment,languageName,english,english,english,unflagged,,english
+random_sample,T054,17372,comment,targetName,male,male,male,unflagged,,male
+random_sample,T054,17372,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T055,2851,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T055,2851,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T056,47940,comment,targetName,male,male,male,unflagged,,male
+random_sample,T056,47940,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T057,30175,comment,targetName,male,male,male,unflagged,,male
+random_sample,T057,30175,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T058,35222,comment,targetName,organization,general people,organization,validator_disagreement,organization,organization
+random_sample,T058,35222,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T059,8199,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T059,8199,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T060,24866,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T060,24866,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T061,5173,reply,targetName,male,male,male,unflagged,,male
+random_sample,T061,5173,reply,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T062,36260,comment,targetName,male,male,male,unflagged,,male
+random_sample,T062,36260,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T063,19256,comment,targetName,male,general people,organization,validator_disagreement,male,male
+random_sample,T063,19256,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T064,41297,reply,targetName,male,male,male,unflagged,,male
+random_sample,T064,41297,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T065,40632,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T065,40632,comment,languageName,english,english,english,unflagged,,english
+random_sample,T066,23755,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T066,23755,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T067,37926,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T067,37926,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T068,12628,comment,targetName,female,female,female,unflagged,,female
+random_sample,T068,12628,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T069,46286,comment,targetName,male,male,male,unflagged,,male
+random_sample,T069,46286,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T070,4566,comment,targetName,female,female,female,unflagged,,female
+random_sample,T070,4566,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T071,3007,comment,targetName,male,male,male,unflagged,,male
+random_sample,T071,3007,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T072,43440,comment,targetName,male,male,male,unflagged,,male
+random_sample,T072,43440,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T073,14965,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T073,14965,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T074,19007,comment,targetName,male,male,male,unflagged,,male
+random_sample,T074,19007,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T075,5238,comment,targetName,male,male,male,unflagged,,male
+random_sample,T075,5238,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T076,15289,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T076,15289,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T077,6637,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T077,6637,comment,languageName,english,english,english,unflagged,,english
+random_sample,T078,24970,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T078,24970,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T079,18257,comment,targetName,male,male,male,unflagged,,male
+random_sample,T079,18257,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T080,29781,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T080,29781,comment,languageName,english,english,english,unflagged,,english
+random_sample,T081,41760,comment,targetName,male,male,male,unflagged,,male
+random_sample,T081,41760,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T082,23966,comment,targetName,male,male,male,unflagged,,male
+random_sample,T082,23966,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T083,10685,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T083,10685,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T084,24317,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T084,24317,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T085,23338,comment,targetName,male,male,male,unflagged,,male
+random_sample,T085,23338,comment,languageName,english,english,english,unflagged,,english
+random_sample,T086,13758,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T086,13758,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T087,44025,comment,targetName,male,male,male,unflagged,,male
+random_sample,T087,44025,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T088,17534,reply,targetName,male,male,male,unflagged,,male
+random_sample,T088,17534,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T089,46106,comment,targetName,female,female,female,unflagged,,female
+random_sample,T089,46106,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T090,44907,comment,targetName,female,female,female,unflagged,,female
+random_sample,T090,44907,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T091,42570,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T091,42570,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T092,4688,comment,targetName,male,male,male,unflagged,,male
+random_sample,T092,4688,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T093,40014,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T093,40014,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T094,41713,comment,targetName,male,male,male,unflagged,,male
+random_sample,T094,41713,comment,languageName,english,english,english,unflagged,,english
+random_sample,T095,11242,comment,targetName,female,female,female,unflagged,,female
+random_sample,T095,11242,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T096,35085,comment,targetName,male,male,male,unflagged,,male
+random_sample,T096,35085,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T097,47901,comment,targetName,male,male,male,unflagged,,male
+random_sample,T097,47901,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T098,16077,comment,targetName,male,male,male,unflagged,,male
+random_sample,T098,16077,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T099,10734,comment,targetName,individual,individual,individual,unflagged,,individual
+random_sample,T099,10734,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T100,30362,comment,targetName,male,people group,organization,validator_disagreement,people group,people group
+random_sample,T100,30362,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T101,24926,comment,targetName,male,male,male,unflagged,,male
+random_sample,T101,24926,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T102,17730,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T102,17730,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T103,42043,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T103,42043,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T104,45211,comment,targetName,people group,people group,female,validator_disagreement,people group,people group
+random_sample,T104,45211,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T105,36582,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T105,36582,comment,languageName,english,english,english,unflagged,,english
+random_sample,T106,14420,comment,targetName,male,male,male,unflagged,,male
+random_sample,T106,14420,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T107,44977,reply,targetName,individual,individual,individual,unflagged,,individual
+random_sample,T107,44977,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T108,21301,comment,targetName,male,male,male,unflagged,,male
+random_sample,T108,21301,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T109,3670,comment,targetName,male,male,male,unflagged,,male
+random_sample,T109,3670,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T110,15041,comment,targetName,general people,general people,male,validator_disagreement,general people,general people
+random_sample,T110,15041,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T111,2107,reply,targetName,individual,individual,individual,unflagged,,individual
+random_sample,T111,2107,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T112,20720,comment,targetName,male,male,male,unflagged,,male
+random_sample,T112,20720,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T113,26353,comment,targetName,male,male,male,unflagged,,male
+random_sample,T113,26353,comment,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+random_sample,T114,17584,comment,targetName,male,male,male,unflagged,,male
+random_sample,T114,17584,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T115,4344,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T115,4344,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T116,13854,comment,targetName,male,male,male,unflagged,,male
+random_sample,T116,13854,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T117,37255,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T117,37255,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T118,47166,comment,targetName,male,male,male,unflagged,,male
+random_sample,T118,47166,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T119,20668,comment,targetName,male,male,male,unflagged,,male
+random_sample,T119,20668,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T120,13962,comment,targetName,male,male,male,unflagged,,male
+random_sample,T120,13962,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T121,43056,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T121,43056,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T122,32793,comment,targetName,male,male,male,unflagged,,male
+random_sample,T122,32793,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T123,25991,reply,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T123,25991,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T124,42229,comment,targetName,male,male,male,unflagged,,male
+random_sample,T124,42229,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T125,30138,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T125,30138,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T126,9388,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T126,9388,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T127,17396,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T127,17396,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T128,9174,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T128,9174,comment,languageName,english,english,english,unflagged,,english
+random_sample,T129,16196,comment,targetName,male,male,male,unflagged,,male
+random_sample,T129,16196,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T130,48940,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T130,48940,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T131,36872,comment,targetName,general people,male,male,consensus_differs_from_corpus,general people,general people
+random_sample,T131,36872,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T132,35403,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T132,35403,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T133,17256,comment,targetName,male,male,male,unflagged,,male
+random_sample,T133,17256,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T134,49073,comment,targetName,male,male,male,unflagged,,male
+random_sample,T134,49073,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T135,38400,comment,targetName,male,male,male,unflagged,,male
+random_sample,T135,38400,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T136,28141,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T136,28141,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T137,38331,comment,targetName,male,male,male,unflagged,,male
+random_sample,T137,38331,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T138,26238,comment,targetName,male,male,male,unflagged,,male
+random_sample,T138,26238,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T139,23778,reply,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T139,23778,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T140,14401,comment,targetName,male,male,male,unflagged,,male
+random_sample,T140,14401,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T141,9088,reply,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T141,9088,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T142,33470,reply,targetName,male,male,male,unflagged,,male
+random_sample,T142,33470,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T143,32416,comment,targetName,male,male,male,unflagged,,male
+random_sample,T143,32416,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T144,5975,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T144,5975,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T145,49647,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T145,49647,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T146,3091,reply,targetName,organization,individual,individual,consensus_differs_from_corpus,organization,organization
+random_sample,T146,3091,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T147,7203,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T147,7203,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T148,10042,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T148,10042,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T149,41219,reply,targetName,male,male,male,unflagged,,male
+random_sample,T149,41219,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T150,10510,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T150,10510,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T151,44707,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T151,44707,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T152,27730,comment,targetName,male,male,male,unflagged,,male
+random_sample,T152,27730,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T153,39176,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T153,39176,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T154,4169,comment,targetName,male,male,male,unflagged,,male
+random_sample,T154,4169,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T155,25277,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T155,25277,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T156,25068,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T156,25068,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T157,39142,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T157,39142,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T158,30744,comment,targetName,male,male,male,unflagged,,male
+random_sample,T158,30744,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T159,34755,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T159,34755,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T160,16512,comment,targetName,male,male,male,unflagged,,male
+random_sample,T160,16512,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T161,36338,comment,targetName,male,male,male,unflagged,,male
+random_sample,T161,36338,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T162,753,comment,targetName,male,male,male,unflagged,,male
+random_sample,T162,753,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T163,44694,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T163,44694,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T164,47350,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T164,47350,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T165,7525,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T165,7525,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T166,44787,reply,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T166,44787,reply,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T167,35270,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T167,35270,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T168,49326,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T168,49326,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T169,17524,comment,targetName,male,male,male,unflagged,,male
+random_sample,T169,17524,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T170,42106,reply,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T170,42106,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T171,22345,comment,targetName,female,female,female,unflagged,,female
+random_sample,T171,22345,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T172,7328,comment,targetName,male,male,male,unflagged,,male
+random_sample,T172,7328,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T173,19277,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T173,19277,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T174,28557,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T174,28557,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T175,10391,reply,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T175,10391,reply,languageName,english,english,english,unflagged,,english
+random_sample,T176,29802,comment,targetName,male,male,male,unflagged,,male
+random_sample,T176,29802,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T177,213,comment,targetName,male,male,male,unflagged,,male
+random_sample,T177,213,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T178,47440,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T178,47440,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T179,47281,comment,targetName,male,male,male,unflagged,,male
+random_sample,T179,47281,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T180,17298,reply,targetName,individual,individual,individual,unflagged,,individual
+random_sample,T180,17298,reply,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T181,32882,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T181,32882,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T182,50052,comment,targetName,male,male,male,unflagged,,male
+random_sample,T182,50052,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T183,11735,comment,targetName,female,female,female,unflagged,,female
+random_sample,T183,11735,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T184,33348,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T184,33348,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T185,6991,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T185,6991,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T186,41078,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T186,41078,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T187,19602,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T187,19602,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T188,41974,comment,targetName,male,male,male,unflagged,,male
+random_sample,T188,41974,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T189,33347,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T189,33347,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T190,40003,comment,targetName,male,male,male,unflagged,,male
+random_sample,T190,40003,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T191,13063,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T191,13063,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T192,24561,comment,targetName,male,male,male,unflagged,,male
+random_sample,T192,24561,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T193,50088,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T193,50088,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T194,10613,comment,targetName,male,male,male,unflagged,,male
+random_sample,T194,10613,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T195,35429,reply,targetName,individual,individual,individual,unflagged,,individual
+random_sample,T195,35429,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T196,34837,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T196,34837,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T197,38,comment,targetName,male,male,male,unflagged,,male
+random_sample,T197,38,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T198,39344,comment,targetName,male,male,male,unflagged,,male
+random_sample,T198,39344,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T199,21292,comment,targetName,male,male,male,unflagged,,male
+random_sample,T199,21292,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T200,32094,comment,targetName,male,male,male,unflagged,,male
+random_sample,T200,32094,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T201,1279,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T201,1279,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T202,7349,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T202,7349,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T203,23843,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T203,23843,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T204,20198,comment,targetName,male,male,male,unflagged,,male
+random_sample,T204,20198,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T205,15725,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T205,15725,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T206,3801,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T206,3801,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T207,15818,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T207,15818,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T208,37267,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T208,37267,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T209,5170,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T209,5170,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T210,5629,comment,targetName,male,male,male,unflagged,,male
+random_sample,T210,5629,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T211,48083,comment,targetName,male,male,male,unflagged,,male
+random_sample,T211,48083,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T212,31922,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T212,31922,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T213,4542,comment,targetName,male,male,male,unflagged,,male
+random_sample,T213,4542,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T214,49963,comment,targetName,general people,male,male,consensus_differs_from_corpus,general people,general people
+random_sample,T214,49963,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T215,34991,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T215,34991,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T216,50306,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T216,50306,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T217,8260,comment,targetName,male,male,male,unflagged,,male
+random_sample,T217,8260,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T218,8436,comment,targetName,male,male,male,unflagged,,male
+random_sample,T218,8436,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T219,43341,comment,targetName,male,male,male,unflagged,,male
+random_sample,T219,43341,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T220,31220,comment,targetName,male,male,male,unflagged,,male
+random_sample,T220,31220,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T221,36113,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T221,36113,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T222,10847,comment,targetName,female,female,female,unflagged,,female
+random_sample,T222,10847,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T223,17407,reply,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T223,17407,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T224,34660,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T224,34660,comment,languageName,english,english,english,unflagged,,english
+random_sample,T225,39846,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T225,39846,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T226,27794,comment,targetName,male,male,male,unflagged,,male
+random_sample,T226,27794,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T227,13908,comment,targetName,male,male,male,unflagged,,male
+random_sample,T227,13908,comment,languageName,english,english,english,unflagged,,english
+random_sample,T228,35424,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T228,35424,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T229,49614,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T229,49614,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T230,47953,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T230,47953,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T231,45323,comment,targetName,female,female,female,unflagged,,female
+random_sample,T231,45323,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T232,13210,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T232,13210,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T233,46839,comment,targetName,male,male,male,unflagged,,male
+random_sample,T233,46839,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T234,20474,comment,targetName,male,male,male,unflagged,,male
+random_sample,T234,20474,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T235,26211,comment,targetName,male,male,male,unflagged,,male
+random_sample,T235,26211,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T236,44125,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T236,44125,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T237,24529,reply,targetName,male,male,male,unflagged,,male
+random_sample,T237,24529,reply,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T238,28776,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T238,28776,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T239,33997,comment,targetName,male,male,male,unflagged,,male
+random_sample,T239,33997,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T240,29655,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T240,29655,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T241,7948,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T241,7948,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T242,16280,comment,targetName,male,male,male,unflagged,,male
+random_sample,T242,16280,comment,languageName,english,english,english,unflagged,,english
+random_sample,T243,14754,comment,targetName,people group,people group,male,validator_disagreement,people group,people group
+random_sample,T243,14754,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T244,4202,comment,targetName,male,male,male,unflagged,,male
+random_sample,T244,4202,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T245,22208,comment,targetName,female,people group,people group,consensus_differs_from_corpus,female,female
+random_sample,T245,22208,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T246,1381,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T246,1381,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T247,38645,comment,targetName,male,male,male,unflagged,,male
+random_sample,T247,38645,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T248,36383,comment,targetName,male,male,male,unflagged,,male
+random_sample,T248,36383,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T249,15112,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T249,15112,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T250,38654,comment,targetName,male,male,male,unflagged,,male
+random_sample,T250,38654,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T251,14460,comment,targetName,female,female,female,unflagged,,female
+random_sample,T251,14460,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T252,472,comment,targetName,male,male,male,unflagged,,male
+random_sample,T252,472,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T253,4660,comment,targetName,male,male,male,unflagged,,male
+random_sample,T253,4660,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T254,46501,comment,targetName,male,male,male,unflagged,,male
+random_sample,T254,46501,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T255,41458,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T255,41458,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T256,3863,comment,targetName,general people,male,male,consensus_differs_from_corpus,general people,general people
+random_sample,T256,3863,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T257,15033,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T257,15033,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T258,4424,reply,targetName,male,male,male,unflagged,,male
+random_sample,T258,4424,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T259,2062,comment,targetName,male,male,male,unflagged,,male
+random_sample,T259,2062,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T260,21705,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T260,21705,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T261,4651,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T261,4651,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T262,33773,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T262,33773,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T263,15630,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T263,15630,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T264,18290,comment,targetName,male,male,male,unflagged,,male
+random_sample,T264,18290,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T265,43946,comment,targetName,male,male,male,unflagged,,male
+random_sample,T265,43946,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T266,31885,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T266,31885,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T267,14068,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T267,14068,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T268,35420,comment,targetName,individual,individual,individual,unflagged,,individual
+random_sample,T268,35420,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T269,8693,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T269,8693,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T270,47522,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T270,47522,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T271,37509,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T271,37509,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T272,37850,reply,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T272,37850,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T273,31048,comment,targetName,male,male,male,unflagged,,male
+random_sample,T273,31048,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T274,15958,comment,targetName,male,male,male,unflagged,,male
+random_sample,T274,15958,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T275,31068,reply,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T275,31068,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T276,26740,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T276,26740,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T277,12505,comment,targetName,male,male,male,unflagged,,male
+random_sample,T277,12505,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T278,6199,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T278,6199,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T279,6370,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T279,6370,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T280,43291,comment,targetName,male,male,male,unflagged,,male
+random_sample,T280,43291,comment,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+random_sample,T281,28313,comment,targetName,male,male,male,unflagged,,male
+random_sample,T281,28313,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T282,23274,comment,targetName,male,male,male,unflagged,,male
+random_sample,T282,23274,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T283,27823,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T283,27823,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T284,27004,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T284,27004,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T285,30676,comment,targetName,male,male,male,unflagged,,male
+random_sample,T285,30676,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T286,47897,comment,targetName,male,male,male,unflagged,,male
+random_sample,T286,47897,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T287,3555,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T287,3555,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T288,44235,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T288,44235,comment,languageName,emoji-only,emoji-only,emoji-only,unflagged,,emoji-only
+random_sample,T289,42926,comment,targetName,male,male,male,unflagged,,male
+random_sample,T289,42926,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T290,42449,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T290,42449,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T291,6467,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T291,6467,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T292,3977,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T292,3977,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T293,26449,comment,targetName,male,male,male,unflagged,,male
+random_sample,T293,26449,comment,languageName,romanized bengali,romanized bengali,romanized bengali,unflagged,,romanized bengali
+random_sample,T294,47841,comment,targetName,people group,people group,people group,unflagged,,people group
+random_sample,T294,47841,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T295,22288,reply,targetName,individual,individual,individual,unflagged,,individual
+random_sample,T295,22288,reply,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T296,7179,comment,targetName,organization,organization,organization,unflagged,,organization
+random_sample,T296,7179,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T297,16330,comment,targetName,male,male,male,unflagged,,male
+random_sample,T297,16330,comment,languageName,bengali,code-mix,code-mix,consensus_differs_from_corpus,code-mix,code-mix
+random_sample,T298,12583,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T298,12583,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T299,12492,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T299,12492,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+random_sample,T300,35226,comment,targetName,general people,general people,general people,unflagged,,general people
+random_sample,T300,35226,comment,languageName,bengali,bengali,bengali,unflagged,,bengali
+caption_census,V001,18803,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V001,18803,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V001,18803,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V002,34056,caption,targetName,male,male,male,unflagged,,male
+caption_census,V002,34056,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V002,34056,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V003,16101,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V003,16101,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V003,16101,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V004,17077,caption,targetName,female,female,female,unflagged,,female
+caption_census,V004,17077,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V004,17077,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V005,1,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V005,1,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V005,1,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V006,7129,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V006,7129,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V006,7129,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V007,26190,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V007,26190,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V007,26190,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V008,36008,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V008,36008,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V008,36008,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V009,31797,caption,targetName,male,male,male,unflagged,,male
+caption_census,V009,31797,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V009,31797,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V010,45512,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V010,45512,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V010,45512,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V011,13840,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V011,13840,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V011,13840,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V012,21710,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V012,21710,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V012,21710,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V013,14506,caption,targetName,female,female,female,unflagged,,female
+caption_census,V013,14506,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V013,14506,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V014,22564,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V014,22564,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V014,22564,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V015,47531,caption,targetName,general people,organization,organization,consensus_differs_from_corpus,general people,general people
+caption_census,V015,47531,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V015,47531,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V016,695,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V016,695,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V016,695,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V017,38586,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V017,38586,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V017,38586,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V018,14654,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V018,14654,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V018,14654,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V019,37932,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V019,37932,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V019,37932,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V020,4264,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V020,4264,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V020,4264,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V021,16730,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V021,16730,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V021,16730,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V022,26559,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V022,26559,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V022,26559,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V023,45182,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V023,45182,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V023,45182,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V024,36921,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V024,36921,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V024,36921,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V025,20009,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V025,20009,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V025,20009,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V026,43179,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V026,43179,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V026,43179,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V027,34571,caption,targetName,general people,organization,organization,consensus_differs_from_corpus,general people,general people
+caption_census,V027,34571,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V027,34571,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V028,28182,caption,targetName,male,male,male,unflagged,,male
+caption_census,V028,28182,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V028,28182,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V029,34687,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V029,34687,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V029,34687,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V030,42984,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V030,42984,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V030,42984,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V031,49877,caption,targetName,general people,male,general people,validator_disagreement,general people,general people
+caption_census,V031,49877,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V031,49877,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V032,23077,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V032,23077,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V032,23077,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V033,42840,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V033,42840,caption,languageName,bengali,bengali,bengali,unflagged,,bengali
+caption_census,V033,42840,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V034,2563,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V034,2563,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V034,2563,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V035,3157,caption,targetName,male,male,male,unflagged,,male
+caption_census,V035,3157,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V035,3157,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V036,27341,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V036,27341,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V036,27341,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V037,15161,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V037,15161,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V037,15161,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V038,41378,caption,targetName,female,female,female,unflagged,,female
+caption_census,V038,41378,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V038,41378,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V039,23373,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V039,23373,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V039,23373,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V040,12229,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V040,12229,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V040,12229,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V041,15565,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V041,15565,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V041,15565,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V042,33248,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V042,33248,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V042,33248,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V043,43928,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V043,43928,caption,languageName,bengali,bengali,bengali,unflagged,,bengali
+caption_census,V043,43928,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V044,28031,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V044,28031,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V044,28031,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V045,22691,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V045,22691,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V045,22691,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V046,23888,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V046,23888,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V046,23888,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V047,22452,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V047,22452,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V047,22452,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V048,48937,caption,targetName,male,male,general people,validator_disagreement,male,male
+caption_census,V048,48937,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V048,48937,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V049,2727,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V049,2727,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V049,2727,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V050,20799,caption,targetName,people group,general people,people group,validator_disagreement,people group,people group
+caption_census,V050,20799,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V050,20799,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V051,17642,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V051,17642,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V051,17642,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V052,31206,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V052,31206,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V052,31206,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V053,9683,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V053,9683,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V053,9683,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V054,49048,caption,targetName,male,male,male,unflagged,,male
+caption_census,V054,49048,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V054,49048,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V055,4546,caption,targetName,male,male,male,unflagged,,male
+caption_census,V055,4546,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V055,4546,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V056,27119,caption,targetName,male,male,male,unflagged,,male
+caption_census,V056,27119,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V056,27119,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V057,46564,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V057,46564,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V057,46564,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V058,5226,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V058,5226,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V058,5226,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V059,30401,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V059,30401,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V059,30401,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V060,19414,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V060,19414,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V060,19414,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V061,1867,caption,targetName,male,male,male,unflagged,,male
+caption_census,V061,1867,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V061,1867,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V062,50020,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V062,50020,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V062,50020,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V063,13575,caption,targetName,male,male,male,unflagged,,male
+caption_census,V063,13575,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V063,13575,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V064,13262,caption,targetName,female,female,female,unflagged,,female
+caption_census,V064,13262,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V064,13262,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V065,18626,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V065,18626,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V065,18626,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V066,32560,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V066,32560,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V066,32560,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V067,24959,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V067,24959,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V067,24959,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V068,8423,caption,targetName,general people,organization,organization,consensus_differs_from_corpus,general people,general people
+caption_census,V068,8423,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V068,8423,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V069,45902,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V069,45902,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V069,45902,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V070,48339,caption,targetName,general people,general people,male,validator_disagreement,general people,general people
+caption_census,V070,48339,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V070,48339,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V071,12073,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V071,12073,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V071,12073,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V072,47333,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V072,47333,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V072,47333,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V073,11863,caption,targetName,male,male,male,unflagged,,male
+caption_census,V073,11863,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V073,11863,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V074,24838,caption,targetName,male,male,male,unflagged,,male
+caption_census,V074,24838,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V074,24838,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V075,8009,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V075,8009,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V075,8009,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V076,6171,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V076,6171,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V076,6171,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V077,2813,caption,targetName,general people,organization,male,validator_disagreement,general people,general people
+caption_census,V077,2813,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V077,2813,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V078,12576,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V078,12576,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V078,12576,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V079,25488,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V079,25488,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V079,25488,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V080,44638,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V080,44638,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V080,44638,caption,partyShortName,BNP,BNP,BNP,unflagged,,BNP
+caption_census,V081,35863,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V081,35863,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V081,35863,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V082,42195,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V082,42195,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V082,42195,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V083,48757,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V083,48757,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V083,48757,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V084,37173,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V084,37173,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V084,37173,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V085,27917,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V085,27917,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V085,27917,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V086,32692,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V086,32692,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V086,32692,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V087,1687,caption,targetName,female,female,female,unflagged,,female
+caption_census,V087,1687,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V087,1687,caption,partyShortName,Jamaat,Jamaat,Jamaat,unflagged,,Jamaat
+caption_census,V088,40062,caption,targetName,people group,people group,people group,unflagged,,people group
+caption_census,V088,40062,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V088,40062,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V089,32212,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V089,32212,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V089,32212,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V090,39484,caption,targetName,male,male,male,unflagged,,male
+caption_census,V090,39484,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V090,39484,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V091,28348,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V091,28348,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V091,28348,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V092,5911,caption,targetName,male,male,male,unflagged,,male
+caption_census,V092,5911,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V092,5911,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V093,49476,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V093,49476,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V093,49476,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V094,45018,caption,targetName,male,male,male,unflagged,,male
+caption_census,V094,45018,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V094,45018,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V095,24598,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V095,24598,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V095,24598,caption,partyShortName,Other,Other,Other,unflagged,,Other
+caption_census,V096,29391,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V096,29391,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V096,29391,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa
+caption_census,V097,10809,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V097,10809,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V097,10809,caption,partyShortName,NCP,NCP,NCP,unflagged,,NCP
+caption_census,V098,46114,caption,targetName,general people,general people,general people,unflagged,,general people
+caption_census,V098,46114,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V098,46114,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V099,19231,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V099,19231,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V099,19231,caption,partyShortName,AL,AL,AL,unflagged,,AL
+caption_census,V100,2227,caption,targetName,organization,organization,organization,unflagged,,organization
+caption_census,V100,2227,caption,languageName,code-mix,code-mix,code-mix,unflagged,,code-mix
+caption_census,V100,2227,caption,partyShortName,JaPa,JaPa,JaPa,unflagged,,JaPa

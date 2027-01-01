@@ -1,0 +1,13 @@
+subset,split_seed,n,not_bully_n,bully_n
+all,0,9966,4040,5926
+all,42,10097,3935,6162
+all,85,9958,3917,6041
+level2_changed,0,704,372,332
+level2_changed,42,595,370,225
+level2_changed,85,799,553,246
+no_text_overlap,0,8866,3148,5718
+no_text_overlap,42,9134,3195,5939
+no_text_overlap,85,8814,3103,5711
+replies,0,1034,448,586
+replies,42,1101,491,610
+replies,85,1047,412,635

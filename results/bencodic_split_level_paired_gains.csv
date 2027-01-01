@@ -1,0 +1,19 @@
+model,split_seed,mean_delta_macro_f1,run_count
+BanglaBERT,0,0.0077667,3
+BanglaBERT,42,0.0110667,3
+BanglaBERT,85,0.0038667,3
+Bangla-Bert-Base,0,0.0054667,3
+Bangla-Bert-Base,42,0.0039333,3
+Bangla-Bert-Base,85,0.0050000,3
+BanglishBERT,0,0.0046667,3
+BanglishBERT,42,0.0109333,3
+BanglishBERT,85,0.0046333,3
+IndicBERT v2,0,0.0053333,3
+IndicBERT v2,42,0.0099333,3
+IndicBERT v2,85,0.0058333,3
+mBERT,0,0.0050000,3
+mBERT,42,0.0116667,3
+mBERT,85,0.0084000,3
+XLM-R-base,0,0.0056333,3
+XLM-R-base,42,0.0061333,3
+XLM-R-base,85,0.0065667,3
