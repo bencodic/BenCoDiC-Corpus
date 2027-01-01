@@ -6,6 +6,10 @@ This document summarizes the context-aware guideline used to assign the binary l
 
 Annotators evaluated each target text with its available conversational context. The seven categories below were used as annotation criteria, not as mutually exclusive class labels. A sample was labeled `bully` when at least one criterion was satisfied. Otherwise, it was labeled `not bully`. A sample could satisfy multiple criteria, with no precedence among them. Only the final binary label was retained.
 
+The binary labels represent contextually interpreted, target-directed bullying-related content rather than verified cyberbullying episodes. An identifiable target is required, whereas repetition, power imbalance, and interpersonal relationships between participants are not systematically assessed. Intent is not inferred beyond observable textual and contextual evidence.
+
+The target-directed requirement was applied during the original human annotation process. The wording of Cat1, Cat3, and Cat5 in this public summary was subsequently clarified to reflect the existing target-directed requirement. These documentation clarifications did not introduce new annotation criteria, and no labels were reassessed or changed as a result.
+
 ## 2. Training and Context
 
 The guideline was developed in consultation with a sociolinguistics expert, who conducted three one-hour training sessions on the guideline, contextual interpretation, and the distinction between `bully` and `not bully`.
@@ -20,7 +24,7 @@ Available context was used as follows:
 
 ### Cat1. Profanity or Slurs
 
-Vulgar expressions, profane words, swearing, or slurs are labeled `bully`.
+Target-directed vulgar expressions, profane words, swearing, or slurs are labeled `bully` when they function as derogatory attacks against an identifiable person, group, or organization, considering the available conversational context. Profanity used as a general exclamation, without a targeted attack, is not sufficient on its own for a `bully` label.
 
 **Example:** কানকির পুত কি বলে  
 **Translation:** What does the son of a prostitute say?
@@ -36,7 +40,7 @@ Explicit threats, insults, demeaning expressions, or disparagement directed at a
 
 ### Cat3. Indirect Personal Attack
 
-Implicit mocking, provocation, irritation, or disparagement of an individual without explicit abusive language is labeled `bully` when supported by context.
+Implicit mocking or disparagement of an individual without explicit abusive language is labeled `bully` when the available context supports this interpretation.
 
 **Target text:** এত খিদা  
 **Translation:** So much hunger.
@@ -55,7 +59,7 @@ Explicit insults, demeaning expressions, dehumanization, or threats directed at 
 
 ### Cat5. Indirect Group or Organizational Attack
 
-Implicit mocking, provocation, irritation, or disparagement of a group or organization without explicit abusive language is labeled `bully` when supported by context.
+Implicit mocking or disparagement of a group or organization without explicit abusive language is labeled `bully` when the available context supports this interpretation.
 
 **Target text:** জাতীয় পার্টির নতুন ভার্সন  
 **Translation:** New version of the National Party.
@@ -83,4 +87,34 @@ Derogatory emojis, such as shoe or dog emojis, are labeled `bully` when the targ
 
 ## 4. Edge Cases
 
-Neutral expressions, agreement replies, emojis, and sarcasm were interpreted using the available conversational context, as illustrated in Cat3, Cat5, Cat6, and Cat7. Romanized Bengali and Bengali-English code-mixed texts posed different linguistic challenges because of non-standard Romanized spelling and language mixing. These variations were considered during interpretation before applying the same seven annotation criteria.
+For indirect attacks, contextual evidence of target-directed mockery or disparagement was required, rather than merely the possibility that an expression might provoke or irritate its recipient. Neutral expressions, agreement replies, emojis, and sarcasm were interpreted using the available conversational context, as illustrated in Cat3, Cat5, Cat6, and Cat7. Romanized Bengali and code-mixed texts posed different linguistic challenges because of non-standard Romanized spelling and script mixing. These variations were considered during interpretation before applying the same seven annotation criteria.
+
+## 5. Boundary Between Targeted Attacks and Political Criticism
+
+The following examples are actual labeled comments from BenCoDiC. Both are associated with the same source-video caption (`slno = 26190`), which discusses a state minister's statements about sensitive social-media content.
+
+### Example 1: Legitimate Political Criticism
+
+**Corpus ID:** `slno = 26204`  
+**Text:** আপনার সকল বক্তব্যই প্রত্যাখ্যান করলাম!  
+**Translation:** I reject all your statements!  
+**Label:** `not bully`
+
+**Explanation:** The comment expresses disagreement with the public figure's statements without a personal insult or threat.
+
+### Example 2: Target-Directed Profanity
+
+**Corpus ID:** `slno = 26321`  
+**Text:** খানকি**পোলা  
+**Translation:** Son of a prostitute  
+**Label:** `bully`
+
+**Explanation:** The comment uses a derogatory, profane expression. Although the individual is not explicitly named in the comment, the associated source-video context supports its interpretation as a targeted personal insult.
+
+These examples illustrate the distinction between legitimate criticism and contextually targeted derogatory attacks. Their original texts and binary labels are available in the released corpus.
+
+## Retrospective Criterion-Level Assessment
+
+The seven categories are non-mutually exclusive annotation criteria used to operationalize contextually interpreted target-directed abusive or aggressive content. Legitimate political criticism, disagreement, neutral comparisons, and calls for lawful accountability do not independently satisfy these criteria.
+
+A blinded retrospective assessment of 300 randomly selected instances was conducted to examine the frequency and overlap of Cat1–Cat7. The original binary labels were retained. The assessment procedure, aggregate findings, and limitations are documented in [CRITERION_AUDIT.md](CRITERION_AUDIT.md).
