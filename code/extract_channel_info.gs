@@ -5,7 +5,7 @@ function extractChannelInfo() {
   // Replace with your YouTube Data API key.
   var apiKey = 'YOUR_YOUTUBE_API_KEY';
 
-  // The first column of the source sheet should contain YouTube channel handles.
+  // The first column contains display-name-derived lookup values obtained during Stage 1.
   // Adjust the row range as needed.
   var startRow = 1;
   var endRow = 50;
